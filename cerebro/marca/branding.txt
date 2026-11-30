@@ -1,0 +1,27 @@
+🎨 COLORES (HEX)
+Azul principal: #1F3A5F
+Azul CTA (botones): #4F7CAC
+Azul hover (botón): #2C5282
+Celeste fondo: #DCE6F2
+Blanco: #FFFFFF
+Gris texto: #4A5568
+Gris bordes: #E5E7EB
+
+🎯 USO DE COLORES
+Fondo general → #FFFFFF
+Secciones → #DCE6F2
+Títulos → #1F3A5F
+Texto → #4A5568
+Botones → #4F7CAC
+Hover botón → #2C5282
+
+🔤 TIPOGRAFÍA
+Principal: Poppins
+🧩 PESOS
+Títulos → Poppins Bold / SemiBold
+Texto → Poppins Regular / Medium
+
+🔘 BOTÓN CTA
+Fondo: #4F7CAC
+Texto: #FFFFFF
+Hover: #2C5282
