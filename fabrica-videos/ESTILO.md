@@ -19,6 +19,11 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 - Máximo 2 líneas cortas. Aparecen y desaparecen con un fundido suave (0,12 s).
 - **Prohibido:** textos gigantes, cajas sólidas grandes, varios colores, mayúsculas gritadas.
 
+## Gancho vs. subtítulos (aclaración del dueño, 30/11)
+- La referencia minimalista es para los **subtítulos de la voz en off**: mantener ese estilo (chico, blanco, minúscula) y jugar con eso.
+- **El gancho (primer frame / primeros 3 s) puede usar OTRA tipografía**, con más personalidad, para frenar el scroll. Tiene que seguir siendo prolijo y no grotesco: probar distintas fuentes y tamaños por tanda y anotar cuál funciona.
+- Las dos versiones minimalistas (plano y caja) quedan aprobadas tal como están. No rehacerlas.
+
 ## Cierre
 - Últimos ~3,5 s: `placa-final.png`: panel blanco chico con logo horizontal, botón "Pedilo hoy" (`#4F7CAC`) y "envío a todo el país". Fundido de 0,4 s.
 
