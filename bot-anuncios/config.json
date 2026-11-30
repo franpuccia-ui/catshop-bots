@@ -8,6 +8,11 @@
     "cpa_objetivo": 18900,
     "compras_minimas_para_juzgar": 3,
     "gasto_sin_venta_alerta_x_cpa": 1.5,
-    "frecuencia_fatiga": 2.5
+    "frecuencia_fatiga": 2.5,
+    "escala_min_pct": 20,
+    "escala_max_pct": 30,
+    "campania_principal": "3/09 CBO Madre Guantes",
+    "dias_fuertes": ["sábado", "domingo", "lunes"],
+    "dia_para_escalar": "viernes (programado para las 00:00 del sábado)"
   }
 }
