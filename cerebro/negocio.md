@@ -61,8 +61,38 @@ Margen = precio − costo − comisión Pago Nube al momento (7,3%). No incluye 
 El ticket promedio (~$37.700) indica que muchos pedidos llevan al menos un upsell. Con un costo por venta de ~$17.300, el guante solo deja ~$2.900 y guante + cepillo ~$14.000: **la ganancia está en los upsells**.
 
 ## Pendiente de completar
-- Costo promedio de Envío Nube en pedidos con envío gratis.
 - Porcentaje de pedidos con upsell (conectar Tiendanube).
 - Unidades promedio por pedido y mix de productos (ideal: conectar la API de Tiendanube).
 - Mix de medios de pago y comisión de 6 cuotas.
 - Costo de packaging y costo real del envío gratis.
+
+## Datos reales de Tiendanube — últimos 30 días (al 30/11/2026)
+Fuente: `python3 cerebro/tiendanube.py --dias 30` (costos en `cerebro/costos.json`).
+
+- **1.186 pedidos pagos** (~40 por día). Meta se atribuye 1.145 en el mismo período: casi todas las ventas vienen de Meta.
+- Ticket cobrado **$37.755** (incluye envío) · productos con descuento **$31.016** · **1,87 unidades por pedido**.
+- **El valor de compra que informa Meta incluye el envío** (coincide con el ticket cobrado). El envío lo paga casi siempre el cliente: es plata que entra y sale.
+- **Ganancia bruta por pedido: ~$21.959** (antes de publicidad y costos fijos; los productos fuera del embudo del guante todavía no tienen costo cargado).
+- **ROAS de equilibrio real (sobre el valor de Meta): ~1,72.**
+- Ganancia del mes: ganancia bruta $26,0 M − publicidad $20,4 M ≈ **$5,6 M antes de costos fijos** (~$4.800 por pedido).
+
+| Retorno en Meta | Publicidad por pedido | Ganancia por pedido |
+|---|---|---|
+| 1,72 | $21.950 | $0 |
+| 2,0 | $18.900 | ~$3.100 |
+| 2,3 | $16.400 | ~$5.500 |
+| 2,5 | $15.100 | ~$6.900 |
+| 3,0 | $12.600 | ~$9.400 |
+
+### Qué compran
+- 99,7% lleva guante. **47% lleva 2 o más guantes.** Cepillo: 11,6%. Huellitas: 5,1%. Otros productos: 6,2%.
+- Más comunes: 1 guante (502), 2 guantes (347), 3 guantes (69), cepillo + guante (58), cepillo + 2 guantes (37).
+- **Pack 2 guantes: $49.980 − 40% = $29.988.** El segundo guante sale ~$5.000: el pack sube el ticket pero casi no suma ganancia (~$1.200 más que 1 guante).
+- Descuentos del mes: **$16,5 M (31% del precio de lista)** → $14,7 M de promos de packs, $1,8 M por medio de pago (transferencia), $30 mil de cupones.
+- Envío gratis: solo 7,8% de los pedidos (el pack de 2 con descuento queda debajo del mínimo). Costo para Cat Shop en el mes: ~$0,9 M.
+
+### Medios de pago
+3 cuotas 36,5% · transferencia 30,3% · billetera (Mercado Pago) 17,1% · 1 cuota 11,6% · 2 cuotas 2,7% · débito 1,5% · 6 cuotas 0,3%.
+
+### Pedidos reales por día de la semana (promedio, 30 días)
+Lun 38,4 · Mar 40,2 · **Mié 44,0** · Jue 35,5 · **Vie 33,5** · Sáb 35,2 · **Dom 41,0**. Con solo ~4 semanas es poca muestra: seguir midiendo.

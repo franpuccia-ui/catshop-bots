@@ -1,0 +1,14 @@
+{
+  "_nota": "Costos unitarios por producto (la clave se busca dentro del nombre del producto, en minúscula). Comisiones en %. Actualizar cuando cambien.",
+  "productos": {
+    "guante": {"costo": 2975, "nombre": "Guante Quitapelos CatShop"},
+    "cepillo": {"costo": 2700, "nombre": "Cepillo a Vapor"},
+    "huellitas": {"costo": 2399, "nombre": "X2 Huellitas Quitapelos para Lavarropas"}
+  },
+  "comisiones": {
+    "transferencia": 1.5,
+    "cuotas": {"1": 7.3, "3": 12.6, "6": 12.6}
+  },
+  "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido.",
+  "packaging_por_pedido": 0
+}

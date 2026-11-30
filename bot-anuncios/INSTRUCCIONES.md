@@ -16,6 +16,7 @@ El reporte corre **todas las noches a las ~20:00**. El dueño programa los cambi
 
 1. Leé `cerebro/negocio.md`, este archivo y `aprendizajes.md` (las correcciones del dueño mandan sobre todo lo demás).
 2. Corré `python3 bot-anuncios/meta_report.py --stdout`. Trae: hoy hasta ahora (parcial), ayer, últimos 7 días completos vs. 7 anteriores, campañas y anuncios activos.
+2b. Corré `python3 cerebro/tiendanube.py --dias 7` para ver las **ventas reales** (pedidos, ganancia bruta, mix). Compará pedidos reales vs. compras que se atribuye Meta, y calculá la ganancia real: ganancia bruta − gasto en Meta.
 3. Si hay reportes anteriores en `reportes/`, usalos para comparar.
 4. Tu mensaje final del chat es el reporte con el formato de abajo (es lo que el dueño ve en el celular).
 5. En la corrida automática no hace falta commit. En sesiones de trabajo con el dueño, sí guardá reportes y aprendizajes en el repo.
