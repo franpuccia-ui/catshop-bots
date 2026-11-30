@@ -41,5 +41,9 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 - 30/11: entre gancho "problema" (A) y gancho "momento satisfactorio" (B), **gustó más B** (empezar con la bola de pelos saliendo del guante).
 - 30/11: **no gustó** la versión con textos grandes en caja azul sólida y naranja: "muy grotesca". Pidió subtítulos minimalistas.
 
+## Material
+- Solo material **propio** (grabado por el dueño) o con permiso (proveedor/fabricante, sin marcas ajenas).
+- Los videos de otras marcas o creadores se usan **solo como referencia** (`REFERENCIAS.md`), no se reutilizan en los anuncios.
+
 ## Reglas de testeo (del dueño)
 - **No subir dos variantes casi iguales del mismo video al mismo tiempo**: Meta las toma como el mismo anuncio. Del mismo material se sube UNA versión por tanda; las otras quedan de reserva para cuando se canse. La diversidad real viene de **material distinto** (otras tomas, otros ángulos: ropa, auto, cama, regalo).
