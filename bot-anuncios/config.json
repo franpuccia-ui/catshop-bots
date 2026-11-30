@@ -8,6 +8,7 @@
     "cpa_objetivo": 16400,
     "compras_minimas_para_juzgar": 3,
     "dias_decision_anuncios": 5,
+    "gasto_minimo_nuevo_3d": 10000,
     "gasto_sin_venta_alerta_x_cpa": 1.5,
     "frecuencia_fatiga": 2.5,
     "escala_min_pct": 20,

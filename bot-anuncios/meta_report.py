@@ -108,6 +108,23 @@ def main():
         ads.append({"campania": r.get("campaign_name"), "anuncio": r.get("ad_name"), "ad_id": r.get("ad_id"),
                     **m, "etiquetas": flags(m, c)})
     ads.sort(key=lambda a: -a["gasto"])
+
+    # Anuncios nuevos (subidos hace <= 7 días): gasto desde que se subieron.
+    # Sirve para la prueba acordada: si a los 3 días gastaron < umbral, pasar a campañas de testeo de $30k.
+    desde = today - timedelta(days=7)
+    nuevos = []
+    for ad in get(f"{ACT}/ads", fields="id,name,created_time,campaign{name}", filtering=ACTIVE, limit=200):
+        creado = datetime.strptime(ad["created_time"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).astimezone(ART)
+        if creado.date() < desde:
+            continue
+        ins = get(f"{ad['id']}/insights", date_preset="maximum", fields=FIELDS)
+        m = metrics(ins[0] if ins else {})
+        dias = (datetime.now(ART) - creado).days
+        nuevos.append({"anuncio": ad["name"], "campania": ad.get("campaign", {}).get("name"), "creado": str(creado.date()),
+                       "dias": dias, **m,
+                       "sin_presupuesto": dias >= 3 and m["gasto"] < c.get("gasto_minimo_nuevo_3d", 10000)})
+    nuevos.sort(key=lambda a: a["creado"])
+    data["anuncios_nuevos"] = nuevos
     data["anuncios_activos"] = ads
 
     md = render(data, c)
@@ -146,6 +163,11 @@ def render(d, c):
           "| Anuncio | Campaña | Gasto | Compras | ROAS | CPA | CTR | Frec. | Etiquetas |", "|---|---|---|---|---|---|---|---|---|"]
     for x in d["anuncios_activos"]:
         L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
+    L += ["", f"## Anuncios nuevos (últimos 7 días) — gasto desde que se subieron", "",
+          f"Condición acordada: si a los 3 días un anuncio nuevo gastó menos de {money(c.get('gasto_minimo_nuevo_3d', 10000))}, Meta no le da presupuesto → pasar a campañas de testeo de $30k.", "",
+          "| Anuncio | Campaña | Subido | Días | Gasto | Compras | ROAS | CTR | Alerta |", "|---|---|---|---|---|---|---|---|---|"]
+    for x in d.get("anuncios_nuevos", []):
+        L.append(f"| {x['anuncio']} | {x['campania']} | {x['creado']} | {x['dias']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {x['ctr']} | {'SIN PRESUPUESTO' if x['sin_presupuesto'] else ''} |")
     return "\n".join(L)
 
 
