@@ -1,23 +1,30 @@
 # Fábrica de videos — estilo Cat Shop
 
-Definido con el dueño el 30/11/2026. Marca completa en `cerebro/marca/` (logos y `branding.txt`).
+Definido con el dueño el 30/11/2026. Marca en `cerebro/marca/` (logos y `branding.txt`).
+
+## Regla de oro: MINIMALISTA
+Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no como un cartel. Se puede variar, pero siempre sobrio.
 
 ## Marca
-- Colores: azul principal `#1F3A5F` · azul CTA `#4F7CAC` · celeste `#DCE6F2` · gris texto `#4A5568` · naranja SALE `#FD450D` (solo para remarcar lo negativo o las ofertas).
-- Tipografía: **Poppins** (ExtraBold para textos en video). Los archivos están en `fabrica-videos/fuentes/` (licencia OFL). Instalar con `cp fabrica-videos/fuentes/*.ttf ~/.fonts/ && fc-cache -f`, o pasar `fontsdir` al filtro `ass` de ffmpeg.
+- Colores: azul principal `#1F3A5F` · azul CTA `#4F7CAC` · celeste `#DCE6F2` · gris texto `#4A5568` · blanco.
+- **No usar naranja ni el logo "SALE"** (eran de la semana de descuentos, ya terminó).
+- Tipografía: **Poppins Medium** para los textos del video (Regular para textos secundarios). Archivos en `fabrica-videos/fuentes/` (licencia OFL). Instalar con `cp fabrica-videos/fuentes/*.ttf ~/.fonts/ && fc-cache -f`, o pasar `fontsdir` al filtro `ass` de ffmpeg.
 
 ## Textos en pantalla (plantilla: `plantilla-subtitulos.ass`, video 720×1280)
-- **Gancho (0-3 s):** Poppins ExtraBold 84, blanco sobre caja azul `#1F3A5F`, arriba.
-- **Texto normal:** Poppins ExtraBold 74, blanco con borde azul `#1F3A5F`, abajo-centro.
-- **Remate negativo** ("no saca nada"): naranja `#FD450D` con borde blanco.
-- **Remate positivo** ("lo deja como nuevo"): blanco sobre caja azul CTA `#4F7CAC`.
-- Frases cortas: máximo 2 líneas y ~4 palabras por línea.
+- Poppins Medium, **blanco**, todo en **minúscula** y en tono de charla ("mirá todo el pelo que saca en una sola pasada").
+- Tamaño: gancho 50, resto 46 (en la escala 720×1280). Centrado, a media altura (~y=520-560).
+- Dos variantes de fondo aprobadas:
+  - **plano**: blanco con sombra suave, sin caja (como la referencia del dueño).
+  - **caja**: fondo azul `#1F3A5F` semitransparente (~65%) detrás de cada línea.
+- Máximo 2 líneas cortas. Aparecen y desaparecen con un fundido suave (0,12 s).
+- **Prohibido:** textos gigantes, cajas sólidas grandes, varios colores, mayúsculas gritadas.
 
 ## Cierre
-- Últimos ~3,5 s: `placa-final.png` (panel blanco con logo + botón "PEDILO HOY" + "Envío a todo el país"), con fade-in de 0,4 s.
+- Últimos ~3,5 s: `placa-final.png`: panel blanco chico con logo horizontal, botón "Pedilo hoy" (`#4F7CAC`) y "envío a todo el país". Fundido de 0,4 s.
 
-## Lo que gustó
-- 30/11/2026: entre A (gancho con el problema: "¿Tu sillón también está así?") y B (gancho con el momento satisfactorio: la bola de pelos saliendo del guante), **gustó más B**.
+## Lo que gustó / no gustó
+- 30/11: entre gancho "problema" (A) y gancho "momento satisfactorio" (B), **gustó más B** (empezar con la bola de pelos saliendo del guante).
+- 30/11: **no gustó** la versión con textos grandes en caja azul sólida y naranja: "muy grotesca". Pidió subtítulos minimalistas.
 
 ## Reglas de testeo (del dueño)
-- **No subir dos variantes casi iguales del mismo video al mismo tiempo**: Meta las toma como el mismo anuncio. Del mismo material se elige UNA versión por tanda. La diversidad real viene de **material distinto** (otras tomas, otros ángulos: ropa, auto, cama, regalo).
+- **No subir dos variantes casi iguales del mismo video al mismo tiempo**: Meta las toma como el mismo anuncio. Del mismo material se sube UNA versión por tanda; las otras quedan de reserva para cuando se canse. La diversidad real viene de **material distinto** (otras tomas, otros ángulos: ropa, auto, cama, regalo).
