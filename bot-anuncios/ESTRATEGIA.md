@@ -41,6 +41,8 @@
 - Plan propuesto: **subir el viernes a las 00:00 del sábado, sostener sábado y domingo, evaluar el lunes a la noche y bajar el martes si el retorno cae.**
 
 ## Surfeo de presupuesto (en evaluación, 30/11/2026)
+
+**Decisión del dueño (30/11/2026): primero conectar Tiendanube; el surfeo se prueba después.** No proponer arrancar el surfeo hasta que el ROAS de equilibrio real esté calculado con datos de Tiendanube.
 "Surfear" = subir el presupuesto durante el día cuando viene bien y volver a la base a la noche.
 
 Datos por hora, últimos 30 días (hora de la impresión):
