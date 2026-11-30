@@ -41,8 +41,28 @@ URL: https://catshop.com.ar/productos/guante-quitapelos-catshop-1d8g9/
 - Packs, complementos y upsells: se cargan al agregar al carrito (no se ven en el HTML). **Pendiente: lista con precios y costos.**
 - Otros productos: Alfombra Atrapa Piedritas $39.940 · Dona Antiestrés $53.990 · Pelota Inteligente $17.990 · Rascador Inteligente $19.940.
 
+## Productos del embudo del guante (30/11/2026)
+Margen = precio − costo − comisión Pago Nube al momento (7,3%). No incluye packaging ni envío.
+
+| Producto | Precio | Costo | Margen |
+|---|---|---|---|
+| Guante Quitapelos | $24.990 | $2.975 | ~$20.200 |
+| Cepillo a Vapor (upsell) | $14.990 | $2.700 | ~$11.200 |
+| X2 Huellitas para lavarropas (upsell) | $7.990 | $2.399 | ~$5.000 |
+
+| Pedido típico | Total | Margen | Envío gratis (≥ ~$45.000) |
+|---|---|---|---|
+| Guante solo | $24.990 | ~$20.200 | no |
+| Guante + huellitas | $32.980 | ~$25.200 | no |
+| Guante + cepillo | $39.980 | ~$31.400 | no (le faltan ~$5.000) |
+| Guante + cepillo + huellitas | $47.970 | ~$36.400 − envío | sí |
+| 2 guantes | $49.980 | ~$40.400 − envío | sí |
+
+El ticket promedio (~$37.700) indica que muchos pedidos llevan al menos un upsell. Con un costo por venta de ~$17.300, el guante solo deja ~$2.900 y guante + cepillo ~$14.000: **la ganancia está en los upsells**.
+
 ## Pendiente de completar
-- Packs / upsells / complementos: precio y costo de cada uno.
+- Costo promedio de Envío Nube en pedidos con envío gratis.
+- Porcentaje de pedidos con upsell (conectar Tiendanube).
 - Unidades promedio por pedido y mix de productos (ideal: conectar la API de Tiendanube).
 - Mix de medios de pago y comisión de 6 cuotas.
 - Costo de packaging y costo real del envío gratis.
