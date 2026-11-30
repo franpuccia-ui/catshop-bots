@@ -40,6 +40,25 @@
 - Hipótesis a validar con Tiendanube: la gente ve el anuncio durante el finde y compra domingo/lunes.
 - Plan propuesto: **subir el viernes a las 00:00 del sábado, sostener sábado y domingo, evaluar el lunes a la noche y bajar el martes si el retorno cae.**
 
+## Surfeo de presupuesto (en evaluación, 30/11/2026)
+"Surfear" = subir el presupuesto durante el día cuando viene bien y volver a la base a la noche.
+
+Datos por hora, últimos 30 días (hora de la impresión):
+- Meta gasta rápido a la mañana: **28% del presupuesto a las 9 h, 46% a las 11 h, 67% a las 14 h.**
+- **6 a 8 h son las peores horas:** ~15% del gasto con retorno 1,2-1,5.
+- De 9 a 21 h el retorno anda entre 2,0 y 2,7 (mejores: 11 h, 14 h y 18 h).
+- Los datos del día a media tarde son poco confiables, porque Meta atribuye compras con demora (ej. el 30/11 a las 15 h marcaba retorno 0,88).
+
+Postura acordada para charlar con el dueño:
+- **Sí, pero como prueba controlada y no todavía:** primero estabilizar la base y confirmar el punto de equilibrio.
+- Hacerlo con **reglas automáticas de Meta** (el bot está en etapa 1 y no puede tocar presupuestos):
+  - **Subida:** en la Madre, a las 12 h y a las 15 h: si el retorno del día es ≥ 2,5 y ya hay ≥ 8 compras → +20% de presupuesto, con tope de +50% sobre la base.
+  - **Reset:** a la noche, volver al presupuesto base (bajada con mínimo igual a la base).
+- **Idea alternativa a probar:** "surfeo inverso" para no regalar plata de 6 a 8 h: base más baja a las 00:00 y subida automática a las 9 h.
+- Probar primero **sábado, domingo y lunes** (los días fuertes) durante 2-3 semanas, y comparar contra semanas sin surfeo.
+- El reporte de las 20 h tiene que decir si las reglas se dispararon y cómo terminó el día.
+- No surfear para abajo con datos del mediodía (la demora en la atribución engaña).
+
 ## Opinión del bot sobre la estructura (para charlar con el dueño)
 - **A favor:** un solo conjunto con muchos creativos va en línea con cómo optimiza Meta hoy. Concentra el aprendizaje y simplifica.
 - **Riesgos detectados:**
