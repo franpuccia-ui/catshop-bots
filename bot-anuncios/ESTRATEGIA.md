@@ -93,7 +93,9 @@ Postura acordada para charlar con el dueño:
 ## Decidido 30/11/2026 (noche) — reemplaza lo de abajo
 - **A las 00:00 del 1/12:** se apaga **AD46** en la Madre. **AD88 sigue.** La Madre queda en **$230.000/día**.
 - Los **3-4 anuncios nuevos de hoy van a la Madre**, no a una campaña de $30k. Al dueño **no le convencen las campañas de $30k** para testear.
-- Seguimiento del bot: a los 3 días, revisar si Meta les dio gasto a los anuncios nuevos dentro de la Madre. Si casi no gastan (< ~$10.000 cada uno), avisarle al dueño. Mañana mirar cómo responde AD01 con el presupuesto que libera AD46.
+- **Prueba acordada:** seguir subiendo anuncios a la Madre y **apagar lo que realmente está mal** (según las reglas de 5 días), para que Meta reparta el presupuesto entre los demás.
+- **Condición para pasar a campañas de $30k:** si los anuncios nuevos de la Madre **no reciben presupuesto** (menos de ~$10.000 cada uno a los 3 días de subidos), se empiezan a crear las campañas de testeo de $30k.
+- Seguimiento del bot: en cada reporte, mostrar cuánto gastó cada anuncio nuevo de la Madre desde que se subió y si se cumple la condición. Mañana mirar cómo responde AD01 con el presupuesto que libera AD46.
 
 ## (Superado) Primera decisión 30/11/2026: volver a testear con campañas de $30k
 - El dueño **vuelve a las CBO de $30.000/día** para testear. Hoy (30/11) crea una campaña nueva de $30k con los 3-4 anuncios que está editando.
