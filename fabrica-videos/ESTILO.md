@@ -24,6 +24,12 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 - **El gancho (primer frame / primeros 3 s) puede usar OTRA tipografía**, con más personalidad, para frenar el scroll. Tiene que seguir siendo prolijo y no grotesco: probar distintas fuentes y tamaños por tanda y anotar cuál funciona.
 - Las dos versiones minimalistas (plano y caja) quedan aprobadas tal como están. No rehacerlas.
 
+## Voz en off (30/11)
+- **Lo más argentina posible** (solo se pauta en Argentina): acento rioplatense, voseo ("mirá", "probalo", "tenés") y palabras de acá. Nada de español neutro.
+- **Dos voces, una masculina y una femenina**, para ir alternando entre anuncios. Las elige el dueño de la biblioteca de ElevenLabs (candidatas escuchadas: Valeria, Malena, Lucía, Agustín, Tomás).
+- ElevenLabs: las voces de la biblioteca **solo funcionan por API con plan pago** (Starter). Con el plan gratis no se pueden usar. Además, para publicar hace falta licencia comercial (Starter).
+- Guiones cortos y naturales, como si lo contara un cliente.
+
 ## Cierre
 - Últimos ~3,5 s: `placa-final.png`: panel blanco chico con logo horizontal, botón "Pedilo hoy" (`#4F7CAC`) y "envío a todo el país". Fundido de 0,4 s.
 
