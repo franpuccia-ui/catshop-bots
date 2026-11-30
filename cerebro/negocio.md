@@ -32,8 +32,17 @@ Supuestos: ~1,3 guantes por pedido (costo ~$3.900), comisión promedio ~9%.
 - Escalar cuando el ROAS de 3-7 días sea **≥ 2,3** con volumen.
 - No incluye costos fijos (packaging, reenvíos, herramientas, sueldos): el margen real es menor.
 
+## Landing del guante (leída el 30/11/2026)
+URL: https://catshop.com.ar/productos/guante-quitapelos-catshop-1d8g9/
+- Precio **$24.990** (tachado $29.999). Por transferencia $21.241,50 (15% off).
+- **3 y 6 cuotas sin interés** (la comisión de 6 cuotas falta confirmarla).
+- **Envío gratis superando $44.970** → con 2 guantes ($49.980) el envío lo paga Cat Shop. El "el envío lo paga el cliente" vale solo para pedidos de 1 unidad.
+- Garantía: 60 días de devolución del dinero. Despacho en 48 h hábiles, entrega 3-7 días hábiles.
+- Packs, complementos y upsells: se cargan al agregar al carrito (no se ven en el HTML). **Pendiente: lista con precios y costos.**
+- Otros productos: Alfombra Atrapa Piedritas $39.940 · Dona Antiestrés $53.990 · Pelota Inteligente $17.990 · Rascador Inteligente $19.940.
+
 ## Pendiente de completar
-- Precio de venta y promociones (2x, 3x, etc.).
-- Unidades promedio por pedido.
-- Mix de medios de pago.
-- Costo de packaging y otros costos por pedido.
+- Packs / upsells / complementos: precio y costo de cada uno.
+- Unidades promedio por pedido y mix de productos (ideal: conectar la API de Tiendanube).
+- Mix de medios de pago y comisión de 6 cuotas.
+- Costo de packaging y costo real del envío gratis.

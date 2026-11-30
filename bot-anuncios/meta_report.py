@@ -84,6 +84,7 @@ def main():
     today = datetime.now(ART).date()
     data = {"fecha": str(today), "cuenta": ACT}
 
+    data["hoy_parcial"] = metrics((get(f"{ACT}/insights", date_preset="today", fields=FIELDS) or [{}])[0])
     data["ayer"] = [metrics(r) for r in get(f"{ACT}/insights", date_preset="yesterday", fields=FIELDS)] or [metrics({})]
     data["ult_7d"] = metrics((get(f"{ACT}/insights", date_preset="last_7d", fields=FIELDS) or [{}])[0])
     prev_until = today - timedelta(days=8)
@@ -124,17 +125,17 @@ def money(x):
 
 
 def render(d, c):
-    a, w, p = d["ayer"][0], d["ult_7d"], d["7d_anteriores"]
+    h, a, w, p = d["hoy_parcial"], d["ayer"][0], d["ult_7d"], d["7d_anteriores"]
 
     def delta(new, old):
         return f"{(new - old) / old * 100:+.0f}%" if old else "n/d"
 
     L = [f"# Datos Meta Ads — {d['fecha']}", "",
          f"Criterios: ROAS equilibrio {c['roas_equilibrio']} · objetivo {c['roas_objetivo']} · escalar {c['roas_escalar']} · CPA objetivo {money(c['cpa_objetivo'])}", "",
-         "| | Ayer | Últ. 7 días | 7 días anteriores | Cambio |", "|---|---|---|---|---|"]
+         "| | Hoy (parcial) | Ayer | Últ. 7 días | 7 días anteriores | Cambio 7d |", "|---|---|---|---|---|---|"]
     for k, lab, f in [("gasto", "Gasto", money), ("compras", "Compras", str), ("facturacion", "Facturación", money),
                       ("roas", "ROAS", str), ("cpa", "Costo por venta", money), ("ctr", "CTR %", str), ("cpm", "CPM", money)]:
-        L.append(f"| {lab} | {f(a[k])} | {f(w[k])} | {f(p[k])} | {delta(w[k] or 0, p[k] or 0)} |")
+        L.append(f"| {lab} | {f(h[k])} | {f(a[k])} | {f(w[k])} | {f(p[k])} | {delta(w[k] or 0, p[k] or 0)} |")
     L += ["", "## Campañas activas", ""]
     for x in d["campanias_activas"]:
         L.append(f"- {x['nombre']} — presupuesto diario {money(x['presupuesto_diario'])}")
