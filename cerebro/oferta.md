@@ -1,5 +1,7 @@
 # Oferta del guante — análisis y propuesta (30/11/2026)
 
+> **Decisión del dueño (30/11/2026): la oferta actual NO se cambia.** Esta propuesta queda solo como referencia.
+
 ## Idea del dueño
 Como hace la competencia, el precio de 1 guante tiene que estar muy pegado al de 2, para que **todos se lleven 2**. La ganancia se mira **por pedido**, no por unidad.
 

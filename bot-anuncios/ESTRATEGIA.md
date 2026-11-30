@@ -112,3 +112,22 @@ Propuesta del bot, pendiente de aprobación:
 2. **Escala:** pasar los ganadores del testeo (≥3 ventas con costo ≤ $13k) a una campaña de escala con **cost cap ~$13.000-14.000** (o tope de retorno, como la "M. ROAS", que fue la que mejor aguantó gastando mucho). Usar el mismo ID de publicación.
 3. **Madre:** mantenerla como está sin pasar los ~$250-300k/día. Sacar los anuncios que no rinden (AD46).
 4. **Medir por ganancia diaria**, no por retorno solo. Escalar mientras la ganancia total suba.
+
+## Historia de la cuenta: por qué se encareció la venta (análisis 30/11/2026)
+Meta por mes + pedidos reales de Tiendanube. "Ganancia aprox." = pedidos reales × $21.960 − gasto en Meta (con costos actuales, aproximado).
+
+| Mes | Gasto Meta | Pedidos reales | Costo por venta (Meta) | CPM | CTR link | Guantes/pedido | Ganancia aprox. |
+|---|---|---|---|---|---|---|---|
+| Jun | $5,6 M | 545 | $10.600 | $6.550 | 2,12% | 1,52 | — |
+| Jul | $8,1 M | 988 | $8.700 | $5.170 | 2,04% | 0,68 (mucho contenedor, ticket $61k) | — |
+| Ago | $4,4 M | 400 | $11.600 | $5.830 | 1,89% | 0,86 | — |
+| Sep | $6,3 M | 581 | $11.300 | $5.430 | 2,32% | 1,59 | ~$6,5 M |
+| **Oct** | $15,9 M | **1.191** | $13.800 | **$3.820** | 1,85% | 1,46 | **~$10,3 M** |
+| Nov | $19,3 M | 1.145 | **$17.500** | **$5.750** | **1,51%** | 1,63 | ~$5,9 M |
+
+Conclusiones:
+1. Los meses de $8-9k por venta (julio) tenían otra mezcla: mucho contenedor y ticket de ~$61k. Con el guante como producto principal, el mejor costo fue ~$10-11k (junio, septiembre).
+2. **Noviembre gastó $3,4 M más que octubre y vendió 46 pedidos menos: esa plata extra no trajo ventas.** Octubre fue el mes más rentable.
+3. Causas en noviembre: **CPM +50%** (temporada alta de subastas), **CTR en baja** (2,3% en sep → 1,5% en nov: los creativos se cansaron) y escala de 3× desde septiembre.
+4. Prioridades: (a) **creativos nuevos** para recuperar CTR ≥ 2%; (b) no escalar mientras el costo por venta esté arriba de ~$14.000 y el CPM alto; (c) volver a escalar cuando el retorno de 7 días esté ≥ `roas_escalar`.
+5. Meta de referencia: costo por venta de **$10.000-12.000** (ya logrado con el guante). Con eso la ganancia sería ~$10-12k por pedido (~30% del ticket).
