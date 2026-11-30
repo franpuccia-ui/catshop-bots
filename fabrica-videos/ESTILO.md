@@ -26,7 +26,11 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 
 ## Voz en off (30/11)
 - **Lo más argentina posible** (solo se pauta en Argentina): acento rioplatense, voseo ("mirá", "probalo", "tenés") y palabras de acá. Nada de español neutro.
-- **Dos voces, una masculina y una femenina**, para ir alternando entre anuncios. Las elige el dueño de la biblioteca de ElevenLabs (candidatas escuchadas: Valeria, Malena, Lucía, Agustín, Tomás).
+- **Voces elegidas por el dueño (30/11): Valeria, Malena y Tomás.** Ir variando entre las tres (no repetir la misma voz en dos anuncios seguidos de la misma tanda).
+  - Valeria (mujer, alegre, juvenil) — `9oPKasc15pfAbMr7N6Gs`
+  - Malena (mujer, cálida, dinámica) — `p7AwDmKvTdoHTBuueGvP`
+  - Tomás (hombre, joven, rioplatense) — `QK4xDwo9ESPHA4JNUpX3`
+  - Modelo: `eleven_multilingual_v2`; ajustes de partida: stability 0,45 · similarity 0,8 · style 0,2.
 - ElevenLabs: las voces de la biblioteca **solo funcionan por API con plan pago** (Starter). Con el plan gratis no se pueden usar. Además, para publicar hace falta licencia comercial (Starter).
 - Guiones cortos y naturales, como si lo contara un cliente.
 
