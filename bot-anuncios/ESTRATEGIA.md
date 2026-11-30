@@ -96,6 +96,7 @@ Postura acordada para charlar con el dueño:
 ## Decidido 30/11/2026 (noche) — reemplaza lo de abajo
 - **A las 00:00 del 1/12:** se apaga **AD46** en la Madre. **AD88 sigue.** La Madre queda en **$230.000/día**.
 - Los **3-4 anuncios nuevos de hoy van a la Madre**, no a una campaña de $30k. Al dueño **no le convencen las campañas de $30k** para testear.
+- **Hecho por el dueño (30/11, noche):** AD46 apagado. Suben **AD95, AD96 y AD97** a la Madre. Se apaga la campaña **"25/11 Guantes"** ($30k; desde el inicio retorno 1,70 y venta a $22.700, debajo del equilibrio). La "25/11 Guantes 2" ya estaba pausada. Quedan activas la Madre ($230k) y "2/9 CBO Guantes Renov. 13" ($30k, AD43) → **~$260k/día en total**.
 - **Prueba acordada:** seguir subiendo anuncios a la Madre y **apagar lo que realmente está mal** (según las reglas de 5 días), para que Meta reparta el presupuesto entre los demás.
 - **Condición para pasar a campañas de $30k:** si los anuncios nuevos de la Madre **no reciben presupuesto** (menos de ~$10.000 cada uno a los 3 días de subidos), se empiezan a crear las campañas de testeo de $30k.
 - Seguimiento del bot: en cada reporte, mostrar cuánto gastó cada anuncio nuevo de la Madre desde que se subió y si se cumple la condición. Mañana mirar cómo responde AD01 con el presupuesto que libera AD46.
