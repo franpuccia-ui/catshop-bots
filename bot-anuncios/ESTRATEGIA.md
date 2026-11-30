@@ -1,9 +1,10 @@
 # Bot de anuncios — estrategia acordada con el dueño
 
-Última actualización: 30/11/2026. Esto es lo que el dueño quiere; el bot lo respeta y propone mejoras con datos.
+Última actualización: 30/11/2026 (noche). Esto es lo que el dueño quiere; el bot lo respeta y propone mejoras con datos.
 
 ## Objetivo
 **Escalar ventas manteniendo el margen.** No vender más a cualquier costo: cada aumento de presupuesto tiene que sostener el retorno por encima del objetivo.
+- El dueño **no tiene problema en invertir más mientras el margen acompañe y la ganancia total aumente** (30/11/2026). El criterio final es la **ganancia diaria** (facturación × margen − gasto), no el retorno por sí solo.
 
 ## Estructura actual de la cuenta
 - **"3/09 CBO Madre Guantes"**: la campaña principal, con el mayor presupuesto (~$230.000/día al 30/11). **Un solo conjunto.** El dueño sube anuncios nuevos ahí **todos los días**; no crea conjuntos ni campañas nuevas para testear.
@@ -50,3 +51,28 @@
   2. Apagar dentro de la Madre los anuncios que, después de gastar 1,5× el costo por venta objetivo, no vendieron.
   3. Cuando un anuncio pruebe ser ganador, **duplicarlo en una campaña de escala con cost cap** cerca del costo por venta objetivo (~$15.000-18.000), usando el mismo ID de publicación para conservar comentarios y likes.
   4. Usar las campañas de $30.000 como **campaña de testeo** para forzar gasto en creativos nuevos que la Madre no le da a nadie.
+
+## Historia de la cuenta (contada por el dueño + datos de Meta, 30/11/2026)
+- **Antes de la Madre:** campañas CBO de **$30.000/día con 3 anuncios**, renovadas todos los días o día por medio ("Renov. N"). Según el dueño, el costo por venta era de ~$7.000-8.000 al arrancar.
+- **Con la Madre (desde 3/9)** empezó a escalar y el costo por venta fue subiendo. A mediados de noviembre el dueño **bajó el presupuesto** porque el retorno estaba muy mal, y mejoró un poco.
+- **Lo que muestran los datos de Meta (solo campañas de guantes, por semana):**
+
+| Período | Gasto/día guantes | Costo por venta | Retorno |
+|---|---|---|---|
+| Jun-jul (solo Renov. de $30k) | $75-195k | $10-14k | 2,6-3,8 |
+| Ago (gasto bajo) | $42-60k | **$7,4-7,8k** | 5,0-5,2 |
+| Sep-mitad oct (Madre + M. ROAS + Renov.) | $170-360k | $9-13k | 2,9-4,0 |
+| Fin oct-nov (Madre a $450-720k/día) | $560-970k | **$16,6-19,1k** | 2,0-2,2 |
+| Última semana (bajado) | $400k | $17,3k | 2,3 |
+
+- Por tipo de campaña: las **Renov. de $30k** se sostuvieron casi siempre en **$9-12k** por venta; la **Madre** estuvo en $9-12k mientras gastó hasta ~$250k/día y se fue a $18-20k cuando pasó los $450k; la **"12/9 M. ROAS Guantes"** (objetivo de retorno) aguantó **$10-15k** gastando $100-220k/día y está apagada desde mediados de noviembre.
+- Conclusión: el salto del costo por venta vino sobre todo de **escalar la Madre por encima de ~$300k/día**. Ganancia estimada (margen ~65% de la facturación): ~$490k/día con $400k de gasto (semana del 12/10) contra ~$390k/día con $970k (semana del 26/10). **Gastar más del doble dejó menos ganancia.**
+- Aunque se bajó el presupuesto, la Madre no volvió a $12k: probablemente pese la fatiga de anuncios viejos (AD46 es del 5/9 y CTR −15% en la semana).
+
+## En discusión: estructura de testeo y escala (30/11/2026, sin decidir)
+El dueño plantea: **testear con campañas de $30k** (el formato con el que le iba mejor) y **escalar los ganadores** en una CBO Winners o con cost cap y presupuestos más grandes.
+Propuesta del bot, pendiente de aprobación:
+1. **Testeo:** volver a las CBO de $30k con 3 anuncios nuevos, renovadas cada 1-2 días. Dejar de subir anuncios todos los días a la Madre.
+2. **Escala:** pasar los ganadores del testeo (≥3 ventas con costo ≤ $13k) a una campaña de escala con **cost cap ~$13.000-14.000** (o tope de retorno, como la "M. ROAS", que fue la que mejor aguantó gastando mucho). Usar el mismo ID de publicación.
+3. **Madre:** mantenerla como está sin pasar los ~$250-300k/día. Sacar los anuncios que no rinden (AD46).
+4. **Medir por ganancia diaria**, no por retorno solo. Escalar mientras la ganancia total suba.
