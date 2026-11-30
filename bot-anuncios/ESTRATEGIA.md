@@ -90,7 +90,12 @@ Postura acordada para charlar con el dueño:
 - Conclusión: el salto del costo por venta vino sobre todo de **escalar la Madre por encima de ~$300k/día**. Ganancia estimada (margen ~65% de la facturación): ~$490k/día con $400k de gasto (semana del 12/10) contra ~$390k/día con $970k (semana del 26/10). **Gastar más del doble dejó menos ganancia.**
 - Aunque se bajó el presupuesto, la Madre no volvió a $12k: probablemente pese la fatiga de anuncios viejos (AD46 es del 5/9 y CTR −15% en la semana).
 
-## Decidido 30/11/2026: volvemos a testear con campañas de $30k
+## Decidido 30/11/2026 (noche) — reemplaza lo de abajo
+- **A las 00:00 del 1/12:** se apaga **AD46** en la Madre. **AD88 sigue.** La Madre queda en **$230.000/día**.
+- Los **3-4 anuncios nuevos de hoy van a la Madre**, no a una campaña de $30k. Al dueño **no le convencen las campañas de $30k** para testear.
+- Seguimiento del bot: a los 3 días, revisar si Meta les dio gasto a los anuncios nuevos dentro de la Madre. Si casi no gastan (< ~$10.000 cada uno), avisarle al dueño. Mañana mirar cómo responde AD01 con el presupuesto que libera AD46.
+
+## (Superado) Primera decisión 30/11/2026: volver a testear con campañas de $30k
 - El dueño **vuelve a las CBO de $30.000/día** para testear. Hoy (30/11) crea una campaña nueva de $30k con los 3-4 anuncios que está editando.
 - Ya **no se suben anuncios nuevos todos los días a la Madre**; los creativos nuevos van a las campañas de $30k.
 - Hoy a las 20 h se decide qué anuncios caros se apagan en la Madre.
