@@ -4,6 +4,9 @@
 
 ## Objetivo
 **Escalar ventas manteniendo el margen.** No vender más a cualquier costo: cada aumento de presupuesto tiene que sostener el retorno por encima del objetivo.
+- **Meta del dueño (30/11/2026): repetir días como el 29/11**: retorno 2,4 con ~$380k de gasto dejó ~$120k de ganancia real. Los días con retorno 2,4-2,85 dejaron $120-175k; la semana del 17-21/11 (retorno 1,8-1,95 gastando $430-730k) dejó ~$70k/día.
+- **Regla de bolsillo:** ganancia real del día ≈ gasto × (0,55 × retorno − 1). Con retorno 2,0 queda ~10% del gasto; con 2,4, ~32%; con 2,8, ~54%. **El retorno pesa más que el presupuesto**: escalar de $300k a $500k y bajar de 2,4 a 2,0 hace caer la ganancia de ~$96k a ~$50k.
+- Por eso: **mantener el retorno de 3 días ≥ 2,4** y recién ahí subir de a 20%. Si al subir el retorno de 3 días baja de 2,3, volver al presupuesto anterior.
 - El dueño **no tiene problema en invertir más mientras el margen acompañe y la ganancia total aumente** (30/11/2026). El criterio final es la **ganancia diaria** (facturación × margen − gasto), no el retorno por sí solo.
 
 ## Estructura actual de la cuenta
