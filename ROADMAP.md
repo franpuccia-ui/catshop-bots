@@ -8,3 +8,15 @@
 | 4 | **Finanzas** (`bot-finanzas/`) | ⚪ Pendiente | Comprobante por foto → gasto categorizado. Dashboard ventas/gastos/ganancia (reemplazo simple de Scalafy). |
 | 5 | **Envíos** (`bot-envios/`) | ⚪ Pendiente | Aviso "en sucursal" + recordatorios + reenvíos (producto oculto "Reenvío de pedido"). Probar app "llega" primero. |
 | 6 | **CEO / resumen semanal** | ⚪ Más adelante | Coordina al resto y manda un resumen los lunes. |
+
+## Prioridad acordada (30/11/2026): conectar Tiendanube
+El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar bien el retorno (ROAS) de equilibrio.
+- **Qué sale de la API de pedidos (solo lectura):** productos y cantidades de cada pedido, descuentos, medio de pago (comisión real), cuánto pagó el cliente de envío y cuánto pagó Cat Shop (envío gratis), pedidos cancelados/devueltos.
+- **Qué calculamos:** ganancia real por pedido, % de pedidos con upsell, mix de medios de pago, costo real del envío gratis → **ROAS de equilibrio real** (reemplaza los escenarios A/B de `cerebro/negocio.md`) y actualización de `config.json`.
+- **Extra:** comparar las ventas reales de Tiendanube por día con las que se atribuye Meta.
+- **Pasos:**
+  1. El dueño crea una app propia en el portal de Partners de Tiendanube con permisos solo de lectura (pedidos y productos), la instala en su tienda y obtiene el token de acceso y el ID de la tienda.
+  2. Se agrega `api.tiendanube.com` a la red del entorno y el token como secreto de red en la configuración del entorno (header `Authentication`, valor `bearer <token>`). El token nunca va al repo.
+  3. El bot arma `cerebro/tiendanube.py` (solo lectura) y calcula los números de arriba.
+  4. Pendiente igual: costo de packaging por pedido y costo de los productos que no son el guante (contenedor, etc.).
+
