@@ -98,14 +98,17 @@ def main():
         for x in get(f"{ACT}/campaigns", fields="name,daily_budget,effective_status",
                      filtering=json.dumps([{"field": "effective_status", "operator": "IN", "value": ["ACTIVE"]}]))
     ]
+    n = c.get("dias_decision_anuncios", 5)
+    ads_range = json.dumps({"since": str(today - timedelta(days=n)), "until": str(today - timedelta(days=1))})
+    data["dias_anuncios"] = n
     ads = []
-    for r in get(f"{ACT}/insights", level="ad", date_preset="last_7d", filtering=ACTIVE, limit=100,
+    for r in get(f"{ACT}/insights", level="ad", time_range=ads_range, filtering=ACTIVE, limit=100,
                  fields="campaign_name,ad_id,ad_name," + FIELDS):
         m = metrics(r)
         ads.append({"campania": r.get("campaign_name"), "anuncio": r.get("ad_name"), "ad_id": r.get("ad_id"),
                     **m, "etiquetas": flags(m, c)})
     ads.sort(key=lambda a: -a["gasto"])
-    data["anuncios_activos_7d"] = ads
+    data["anuncios_activos"] = ads
 
     md = render(data, c)
     if "--stdout" in sys.argv:
@@ -139,9 +142,9 @@ def render(d, c):
     L += ["", "## Campañas activas", ""]
     for x in d["campanias_activas"]:
         L.append(f"- {x['nombre']} — presupuesto diario {money(x['presupuesto_diario'])}")
-    L += ["", "## Anuncios activos (últimos 7 días)", "",
+    L += ["", f"## Anuncios activos (últimos {d['dias_anuncios']} días completos)", "",
           "| Anuncio | Campaña | Gasto | Compras | ROAS | CPA | CTR | Frec. | Etiquetas |", "|---|---|---|---|---|---|---|---|---|"]
-    for x in d["anuncios_activos_7d"]:
+    for x in d["anuncios_activos"]:
         L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
     return "\n".join(L)
 

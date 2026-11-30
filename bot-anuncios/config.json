@@ -7,6 +7,7 @@
     "roas_escalar": 2.3,
     "cpa_objetivo": 18900,
     "compras_minimas_para_juzgar": 3,
+    "dias_decision_anuncios": 5,
     "gasto_sin_venta_alerta_x_cpa": 1.5,
     "frecuencia_fatiga": 2.5,
     "escala_min_pct": 20,

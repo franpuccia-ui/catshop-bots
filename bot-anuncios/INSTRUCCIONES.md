@@ -43,7 +43,7 @@ Semáforo de retorno: 🟢 ≥ roas_escalar · 🟡 entre roas_equilibrio y roas
 
 ## Cómo pensar las recomendaciones
 - **No juzgues con pocos datos.** Un anuncio necesita al menos `compras_minimas_para_juzgar` compras, o haber gastado `gasto_sin_venta_alerta_x_cpa` × CPA objetivo sin vender, antes de recomendar apagarlo.
-- **Mirá 3-7 días, no solo ayer.** Un día malo aislado no es tendencia.
+- **Mirá los últimos 4-5 días + la frecuencia** (así decide el dueño; ver `ESTRATEGIA.md`). Un día malo aislado no es tendencia. La tabla de anuncios del script usa `dias_decision_anuncios` días completos.
 - **Escalar:** seguí las reglas de `ESTRATEGIA.md` (20-30% por día si el retorno de 3 y 7 días está por encima de `roas_escalar`; viernes a la noche, preparar el finde). Indicá siempre el presupuesto actual y el nuevo en pesos.
 - **Charla:** después del reporte, el dueño puede responder en el mismo chat. Discutí, ajustá y, si decide algo nuevo, guardalo en `ESTRATEGIA.md` o `aprendizajes.md` y hacé commit y push.
 - **Recortar:** si ROAS de 7 días < `roas_equilibrio` con datos suficientes, sugerí bajar o apagar.

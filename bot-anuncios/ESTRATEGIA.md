@@ -69,7 +69,22 @@
 - Conclusión: el salto del costo por venta vino sobre todo de **escalar la Madre por encima de ~$300k/día**. Ganancia estimada (margen ~65% de la facturación): ~$490k/día con $400k de gasto (semana del 12/10) contra ~$390k/día con $970k (semana del 26/10). **Gastar más del doble dejó menos ganancia.**
 - Aunque se bajó el presupuesto, la Madre no volvió a $12k: probablemente pese la fatiga de anuncios viejos (AD46 es del 5/9 y CTR −15% en la semana).
 
-## En discusión: estructura de testeo y escala (30/11/2026, sin decidir)
+## Decidido 30/11/2026: volvemos a testear con campañas de $30k
+- El dueño **vuelve a las CBO de $30.000/día** para testear. Hoy (30/11) crea una campaña nueva de $30k con los 3-4 anuncios que está editando.
+- Ya **no se suben anuncios nuevos todos los días a la Madre**; los creativos nuevos van a las campañas de $30k.
+- Hoy a las 20 h se decide qué anuncios caros se apagan en la Madre.
+- La campaña de escala para ganadores (cost cap o tope de retorno) queda para después, cuando salgan ganadores del testeo.
+
+## Cómo decide el dueño sobre los anuncios (30/11/2026)
+- Mira los **últimos 4-5 días** (no solo ayer, no 7 días) y la **frecuencia**.
+- Su criterio: **si un anuncio tiene frecuencia baja y vende un poco caro, hay que dejarlo**, porque está llegando a público nuevo; si no, nunca se llega a gente nueva.
+- Regla acordada para recomendar, con datos de 5 días completos:
+  - **Dejar** si el retorno es ≥ 1,7 (equilibrio) y la frecuencia está baja, aunque sea caro.
+  - **Apagar** si el retorno es < 1,7 con 3 ventas o más, o si gastó 1,5 × el costo por venta objetivo (~$28.000) sin vender.
+  - **Caso a charlar:** anuncios en zona media (retorno 1,7-2,0) que se llevan una parte grande del presupuesto de la Madre. Ganan algo, pero en una CBO le sacan plata a anuncios más baratos.
+  - **Fatiga:** frecuencia subiendo y CTR bajando varios días seguidos → hace falta reemplazo.
+
+## Propuesta original del bot (30/11/2026)
 El dueño plantea: **testear con campañas de $30k** (el formato con el que le iba mejor) y **escalar los ganadores** en una CBO Winners o con cost cap y presupuestos más grandes.
 Propuesta del bot, pendiente de aprobación:
 1. **Testeo:** volver a las CBO de $30k con 3 anuncios nuevos, renovadas cada 1-2 días. Dejar de subir anuncios todos los días a la Madre.
