@@ -1,0 +1,13 @@
+{
+  "api_version": "v21.0",
+  "ad_account_id": "act_1387768889073714",
+  "criterios": {
+    "roas_equilibrio": 1.7,
+    "roas_objetivo": 2.0,
+    "roas_escalar": 2.3,
+    "cpa_objetivo": 18900,
+    "compras_minimas_para_juzgar": 3,
+    "gasto_sin_venta_alerta_x_cpa": 1.5,
+    "frecuencia_fatiga": 2.5
+  }
+}

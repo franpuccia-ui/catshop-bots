@@ -1,0 +1,17 @@
+# Cat Shop — equipo de bots
+
+Este repositorio es la "empresa" de bots de Cat Shop (tienda online de productos para gatos en Tiendanube).
+Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se escribe en español rioplatense (voseo).
+
+## Estructura
+- `cerebro/` — información del negocio que comparten todos los bots (productos, costos, comisiones, políticas). Leer `cerebro/negocio.md` antes de cualquier tarea.
+- `bot-anuncios/` — analista de Meta Ads (etapa 1: solo lectura + reporte diario).
+- `bot-atencion/`, `bot-finanzas/`, `bot-envios/`, `fabrica-videos/` — pendientes (ver `ROADMAP.md`).
+
+## Reglas para todos los bots
+1. **Leé primero las instrucciones del bot** (`<bot>/INSTRUCCIONES.md`) y su memoria (`<bot>/aprendizajes.md`).
+2. **Todo queda escrito.** Cada corrección del dueño se agrega a `aprendizajes.md` del bot (fecha + qué estuvo mal + regla nueva) y se commitea.
+3. **Primero mostrar, después hacer.** Ningún bot ejecuta cambios externos (pausar anuncios, cambiar presupuestos, responder clientes, publicar) sin aprobación explícita del dueño, salvo que sus instrucciones digan que ya tiene autonomía para esa acción.
+4. **Nunca guardar secretos en el repo** (tokens, contraseñas, claves). Las credenciales viven en el entorno de Claude Code y el proxy las inyecta (por ejemplo, el token de Meta para `graph.facebook.com`).
+5. Nada irreversible (borrar campañas, borrar datos) sin confirmación.
+6. Commits en `main`, mensajes cortos en español.

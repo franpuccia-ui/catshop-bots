@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Bot de anuncios — extrae datos de Meta Ads y genera un resumen en Markdown + JSON.
+
+No contiene ningún token: el proxy del entorno inyecta la credencial en los pedidos a
+graph.facebook.com. Solo lectura (permiso ads_read).
+
+Uso:
+    python3 bot-anuncios/meta_report.py            # escribe bot-anuncios/reportes/datos-AAAA-MM-DD.{md,json}
+    python3 bot-anuncios/meta_report.py --stdout   # solo imprime
+"""
+import json
+import os
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone, timedelta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CONFIG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+BASE = f"https://graph.facebook.com/{CONFIG['api_version']}"
+ACT = CONFIG["ad_account_id"]
+ART = timezone(timedelta(hours=-3))
+
+
+def get(path, **params):
+    url = f"{BASE}/{path}?{urllib.parse.urlencode(params)}"
+    out = []
+    while url:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            d = json.load(r)
+        if "error" in d:
+            raise RuntimeError(d["error"])
+        out.extend(d.get("data", []))
+        url = d.get("paging", {}).get("next")
+    return out
+
+
+def metrics(row):
+    acts = {a["action_type"]: float(a["value"]) for a in row.get("actions", [])}
+    vals = {a["action_type"]: float(a["value"]) for a in row.get("action_values", [])}
+    spend = float(row.get("spend", 0))
+    purchases = acts.get("purchase", 0.0)
+    value = vals.get("purchase", 0.0)
+    return {
+        "gasto": round(spend),
+        "compras": int(purchases),
+        "facturacion": round(value),
+        "roas": round(value / spend, 2) if spend else 0,
+        "cpa": round(spend / purchases) if purchases else None,
+        "ctr": round(float(row.get("ctr", 0)), 2),
+        "cpm": round(float(row.get("cpm", 0))),
+        "frecuencia": round(float(row.get("frequency", 0)), 2),
+        "carrito": int(acts.get("add_to_cart", 0)),
+        "inicio_pago": int(acts.get("initiate_checkout", 0)),
+    }
+
+
+FIELDS = "spend,actions,action_values,ctr,cpm,frequency"
+ACTIVE = json.dumps([{"field": "ad.effective_status", "operator": "IN", "value": ["ACTIVE"]}])
+
+
+def flags(m, c):
+    """Etiquetas automáticas según criterios de config.json."""
+    out = []
+    target_cpa = c["cpa_objetivo"]
+    if m["compras"] == 0 and m["gasto"] >= c["gasto_sin_venta_alerta_x_cpa"] * target_cpa:
+        out.append("GASTA SIN VENDER")
+    elif m["compras"] >= c["compras_minimas_para_juzgar"]:
+        if m["roas"] < c["roas_equilibrio"]:
+            out.append("PIERDE PLATA")
+        elif m["roas"] < c["roas_objetivo"]:
+            out.append("BAJO OBJETIVO")
+        elif m["roas"] >= c["roas_escalar"]:
+            out.append("GANADOR")
+    else:
+        out.append("POCOS DATOS")
+    if m["frecuencia"] >= c["frecuencia_fatiga"]:
+        out.append("FATIGA")
+    return out
+
+
+def main():
+    c = CONFIG["criterios"]
+    today = datetime.now(ART).date()
+    data = {"fecha": str(today), "cuenta": ACT}
+
+    data["ayer"] = [metrics(r) for r in get(f"{ACT}/insights", date_preset="yesterday", fields=FIELDS)] or [metrics({})]
+    data["ult_7d"] = metrics((get(f"{ACT}/insights", date_preset="last_7d", fields=FIELDS) or [{}])[0])
+    prev_until = today - timedelta(days=8)
+    prev_since = today - timedelta(days=14)
+    data["7d_anteriores"] = metrics((get(f"{ACT}/insights", fields=FIELDS,
+                                         time_range=json.dumps({"since": str(prev_since), "until": str(prev_until)})) or [{}])[0])
+    data["diario_14d"] = [dict(fecha=r["date_start"], **metrics(r)) for r in
+                          get(f"{ACT}/insights", date_preset="last_14d", time_increment=1, fields=FIELDS)]
+    data["campanias_activas"] = [
+        {"id": x["id"], "nombre": x["name"], "presupuesto_diario": int(x["daily_budget"]) // 100 if x.get("daily_budget") else None}
+        for x in get(f"{ACT}/campaigns", fields="name,daily_budget,effective_status",
+                     filtering=json.dumps([{"field": "effective_status", "operator": "IN", "value": ["ACTIVE"]}]))
+    ]
+    ads = []
+    for r in get(f"{ACT}/insights", level="ad", date_preset="last_7d", filtering=ACTIVE, limit=100,
+                 fields="campaign_name,ad_id,ad_name," + FIELDS):
+        m = metrics(r)
+        ads.append({"campania": r.get("campaign_name"), "anuncio": r.get("ad_name"), "ad_id": r.get("ad_id"),
+                    **m, "etiquetas": flags(m, c)})
+    ads.sort(key=lambda a: -a["gasto"])
+    data["anuncios_activos_7d"] = ads
+
+    md = render(data, c)
+    if "--stdout" in sys.argv:
+        print(md)
+        return
+    outdir = os.path.join(HERE, "reportes")
+    os.makedirs(outdir, exist_ok=True)
+    base = os.path.join(outdir, f"datos-{today}")
+    json.dump(data, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(base + ".md", "w", encoding="utf-8").write(md)
+    print(md)
+    print(f"\n[guardado en {base}.md/.json]")
+
+
+def money(x):
+    return "-" if x is None else "$" + f"{x:,.0f}".replace(",", ".")
+
+
+def render(d, c):
+    a, w, p = d["ayer"][0], d["ult_7d"], d["7d_anteriores"]
+
+    def delta(new, old):
+        return f"{(new - old) / old * 100:+.0f}%" if old else "n/d"
+
+    L = [f"# Datos Meta Ads — {d['fecha']}", "",
+         f"Criterios: ROAS equilibrio {c['roas_equilibrio']} · objetivo {c['roas_objetivo']} · escalar {c['roas_escalar']} · CPA objetivo {money(c['cpa_objetivo'])}", "",
+         "| | Ayer | Últ. 7 días | 7 días anteriores | Cambio |", "|---|---|---|---|---|"]
+    for k, lab, f in [("gasto", "Gasto", money), ("compras", "Compras", str), ("facturacion", "Facturación", money),
+                      ("roas", "ROAS", str), ("cpa", "Costo por venta", money), ("ctr", "CTR %", str), ("cpm", "CPM", money)]:
+        L.append(f"| {lab} | {f(a[k])} | {f(w[k])} | {f(p[k])} | {delta(w[k] or 0, p[k] or 0)} |")
+    L += ["", "## Campañas activas", ""]
+    for x in d["campanias_activas"]:
+        L.append(f"- {x['nombre']} — presupuesto diario {money(x['presupuesto_diario'])}")
+    L += ["", "## Anuncios activos (últimos 7 días)", "",
+          "| Anuncio | Campaña | Gasto | Compras | ROAS | CPA | CTR | Frec. | Etiquetas |", "|---|---|---|---|---|---|---|---|---|"]
+    for x in d["anuncios_activos_7d"]:
+        L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
+    return "\n".join(L)
+
+
+if __name__ == "__main__":
+    main()

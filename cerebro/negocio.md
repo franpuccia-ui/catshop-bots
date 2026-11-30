@@ -1,0 +1,39 @@
+# Cat Shop — datos del negocio
+
+## General
+- Marca: **Cat Shop** — productos para gatos. Producto principal: **guante sacapelo** (casi toda la publicidad es de guantes).
+- Tienda: **Tiendanube**. Envíos: **Envío Nube** (Correo Argentino).
+- Medios de pago: **Pago Nube** y transferencia.
+- Cuenta publicitaria de Meta: **"Cuenta publicitaria de Royal Pets"** (nombre del negocio anterior, es la de Cat Shop) — `act_1387768889073714`, moneda ARS, zona horaria America/Argentina/Buenos_Aires.
+
+## Costos y comisiones (actualizado 30/11/2026)
+| Concepto | Valor |
+|---|---|
+| Costo del guante | $2.975 por unidad |
+| Envío | lo paga el cliente (~$8.000 promedio) |
+| Pago Nube, retiro al momento | 7,3% |
+| Pago Nube, 3 cuotas sin interés | 12,6% |
+| Transferencia | 1,5% de comisión + **15% de descuento** al cliente = **16,5% de costo efectivo** |
+
+> Ojo: la transferencia es hoy el medio de pago **más caro** para el negocio (16,5%), más que 3 cuotas sin interés (12,6%).
+
+## Margen y punto de equilibrio de publicidad (estimado 30/11/2026)
+Ticket promedio según Meta (últimos 30 días): **~$37.700**. Falta confirmar: precio de venta del guante, unidades promedio por pedido, y si el valor que informa el píxel incluye el envío.
+
+Supuestos: ~1,3 guantes por pedido (costo ~$3.900), comisión promedio ~9%.
+
+| Escenario | Margen por pedido antes de publicidad | Retorno (ROAS) de equilibrio | Costo por venta máximo |
+|---|---|---|---|
+| A: el valor del píxel NO incluye envío | ~$29.700 | **~1,3** | ~$29.700 |
+| B: el valor del píxel SÍ incluye envío | ~$22.400 | **~1,7** | ~$22.400 |
+
+**Criterios que usa el bot de anuncios (conservadores, hasta confirmar los datos):**
+- ROAS objetivo mínimo: **2,0** (costo por venta ≤ ~$18.900). Por debajo de 1,7 se considera que pierde plata.
+- Escalar cuando el ROAS de 3-7 días sea **≥ 2,3** con volumen.
+- No incluye costos fijos (packaging, reenvíos, herramientas, sueldos): el margen real es menor.
+
+## Pendiente de completar
+- Precio de venta y promociones (2x, 3x, etc.).
+- Unidades promedio por pedido.
+- Mix de medios de pago.
+- Costo de packaging y otros costos por pedido.
