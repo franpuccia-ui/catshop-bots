@@ -1,0 +1,21 @@
+/* ============================================================
+   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · 01/12/2026
+   Dónde va: Diseño → Personalizar → Edición avanzada de CSS (pegar al final).
+   El botón original es un <input> (no acepta texto por CSS):
+   se vuelve transparente su texto y se pone el nuevo encima.
+   El clic sigue yendo al botón original. Colores: los de la marca.
+   ============================================================ */
+#ajax-cart-submit-div { position: relative; margin-bottom: 0.5rem; }
+#ajax-cart-submit-div input[name="go_to_checkout"] { color: transparent !important; margin-bottom: 0 !important; }
+#ajax-cart-submit-div::after {
+  content: "INICIAR COMPRA SEGURA 🔒";
+  position: absolute;
+  inset: 0; /* ocupa justo el botón */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  pointer-events: none;
+}
