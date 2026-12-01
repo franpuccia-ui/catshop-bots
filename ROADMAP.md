@@ -3,7 +3,7 @@
 | # | Bot | Estado | Notas |
 |---|---|---|---|
 | 1 | **Anuncios** (`bot-anuncios/`) | 🟢 Etapa 1: análisis + reporte diario | Etapa 2: ejecutar cambios con aprobación (requiere token con `ads_management`). Etapa 3: crear campañas. TikTok Ads más adelante. |
-| 2 | **Fábrica de videos** (`fabrica-videos/`) | ⚪ Pendiente | Variantes de los creativos ganadores (AD43, AD34). Voz en off en español + subtítulos + gancho. Videos propios grabados con el celular. |
+| 2 | **Fábrica de videos** (`fabrica-videos/`) | 🟢 Armada (01/12): herramienta, estilo y canal con el bot de anuncios | Variantes de los creativos ganadores (AD43, AD34). Voz en off en español + subtítulos + gancho. Videos propios grabados con el celular. |
 | 3 | **Atención al cliente** (`bot-atencion/`) | ⚪ Pendiente | WhatsApp + Instagram + Facebook (ManyChat Pro como opción inicial). Necesita chats exportados y políticas. |
 | 4 | **Finanzas** (`bot-finanzas/`) | ⚪ Pendiente | Comprobante por foto → gasto categorizado. Dashboard ventas/gastos/ganancia (reemplazo simple de Scalafy). |
 | 5 | **Envíos** (`bot-envios/`) | ⚪ Pendiente | Aviso "en sucursal" + recordatorios + reenvíos (producto oculto "Reenvío de pedido"). Probar app "llega" primero. |
@@ -20,3 +20,9 @@ El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar b
   3. El bot arma `cerebro/tiendanube.py` (solo lectura) y calcula los números de arriba.
   4. Pendiente igual: costo de packaging por pedido y costo de los productos que no son el guante (contenedor, etc.).
 
+
+## Sesiones (chats fijos de cada bot)
+| Bot | Sesión | Notas |
+|---|---|---|
+| 🤖 Bot de anuncios | `session_01D8Edzqh4ZQynUeF9wyPUqe` | Reporte nocturno 19:47 (tarea programada) |
+| 🎬 Fábrica de videos | `session_01D8EdzpjBXnrmutqy2YxLjM` | Se comunican por `fabrica-videos/RESULTADOS.md` y `REGISTRO.md` |
