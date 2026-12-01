@@ -1,0 +1,74 @@
+/* ============================================================
+   Cat Shop — Beneficios bajo el precio (chips) · v1 · 01/12/2026
+   Dónde va: Diseño → Personalizar → Edición avanzada de CSS
+   (pegar al final de lo que ya haya). Usa los textos que pone
+   Tiendanube solo (cuotas, descuento, envío gratis), así que si
+   cambian las promos, los chips se actualizan solos.
+   ============================================================ */
+
+/* Contenedor de cuotas + descuento: en fila, como chips */
+.js-product-payments-container {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px !important;
+}
+.js-product-payments-container .js-max-installments-container,
+.js-product-payments-container .js-product-discount-container {
+  margin: 0 !important;
+}
+
+/* Estilo de chip (celeste de la marca, texto azul) */
+.js-product-payments-container .product-installments,
+.js-product-payments-container .js-product-discount-container,
+.js-product-payments-container::after {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #DCE6F2;
+  color: #1F3A5F;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.js-product-payments-container .js-product-discount-container .text-accent {
+  color: #1F3A5F !important;
+  font-weight: 600;
+}
+.js-product-payments-container .product-installment-amount,
+.js-product-payments-container .product-installment-value {
+  font-weight: 600;
+}
+
+/* Chip extra: envío a todo el país */
+.js-product-payments-container::after {
+  content: "Envío a todo el país";
+  order: 5;
+}
+
+/* "Ver más detalles" en su propia línea, discreto */
+.js-product-payments-container #btn-installments {
+  order: 10;
+  flex-basis: 100%;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Mensaje de envío gratis con el mismo estilo */
+.free-shipping-message {
+  display: inline-flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  background: #DCE6F2;
+  color: #1F3A5F;
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.free-shipping-message .float-left { float: none !important; margin: 0 !important; display: inline-flex; }
+.free-shipping-message .text-accent { color: #1F3A5F !important; font-weight: 600; }
+.free-shipping-message .js-free-shipping-discount-not-combinable { flex-basis: 100%; margin: 0 !important; }
