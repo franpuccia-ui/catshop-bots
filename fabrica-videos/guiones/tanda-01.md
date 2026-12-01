@@ -1,4 +1,4 @@
-# Tanda 01 — guiones para la voz del dueño (30/11/2026)
+# Tanda 01 — guiones (DESCARTADOS el 01/12/2026: no usar salvo pedido del dueño)
 
 Datos reales que se pueden decir: 3 cuotas sin interés · llevando 2 sale más barato · +6.000 vendidos · se lava, sin repuestos · envío a todo el país.
 No decir descuentos ni porcentajes que no estén vigentes.

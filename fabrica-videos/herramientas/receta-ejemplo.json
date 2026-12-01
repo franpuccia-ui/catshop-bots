@@ -1,0 +1,19 @@
+{
+  "nombre": "CS-20261201-satisfactorio-01",
+  "_nota": "Rutas relativas a este archivo o absolutas. Tiempos en segundos.",
+  "clips": [
+    {"src": "/ruta/al/video-sillon.mp4", "desde": 28.3, "hasta": 31.3},
+    {"src": "/ruta/al/video-sillon.mp4", "desde": 0, "hasta": 31}
+  ],
+  "voz": {
+    "src": "/ruta/al/audio-whatsapp.mp4",
+    "tramos": [[1.40, 19.55], [37.90, 49.65]],
+    "retraso": 1.0,
+    "pausa_entre_tramos": 0.3
+  },
+  "subtitulos": "auto",
+  "gancho": {"texto": "pará un segundo", "hasta": 3.0, "tipografia": "inter-black-italica"},
+  "estilo": "plano",
+  "volumen_fondo": 0.12,
+  "placa": true
+}

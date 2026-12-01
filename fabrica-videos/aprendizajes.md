@@ -1,0 +1,9 @@
+# Fábrica de videos — aprendizajes
+
+Correcciones del dueño y reglas nuevas. Tienen prioridad sobre `INSTRUCCIONES.md`. Lo visual va en `ESTILO.md`.
+
+| Fecha | Qué pasó | Regla nueva |
+|---|---|---|
+| 30/11/2026 | Textos grandes en caja azul y naranja: "muy grotesco". | Minimalista siempre (ver ESTILO.md). Sin naranja ni logo SALE. |
+| 30/11/2026 | Grabó su voz con errores, insultos y el timbre de fondo. | Es normal: transcribir, elegir los tramos buenos y cortar el resto. Usar la última toma buena de cada frase. |
+| 01/12/2026 | Los 6 guiones de la tanda 01 quedaron de lado. | No usar `guiones/tanda-01.md` salvo que el dueño lo pida. Primero ver qué material y audios trae. |

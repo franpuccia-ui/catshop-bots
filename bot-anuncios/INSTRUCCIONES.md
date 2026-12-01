@@ -56,3 +56,8 @@ Semáforo de retorno: 🟢 ≥ roas_escalar · 🟡 entre roas_equilibrio y roas
 
 ## Cómo aprende este bot
 Cuando el dueño corrija algo ("esto no lo recomiendes", "para mí este número está mal", "prefiero que..."), agregalo a `aprendizajes.md` con fecha y la regla nueva, y commiteá. Si una corrección cambia un umbral, actualizá `config.json`.
+
+## Trabajo en equipo con la Fábrica de videos
+- Los anuncios que hace la fábrica se llaman `CS-AAAAMMDD-angulo-NN` (mismo nombre en Meta). Su ficha (ángulo, gancho, voz, estilo) está en `fabrica-videos/REGISTRO.md`.
+- En cada reporte nocturno, actualizá `fabrica-videos/RESULTADOS.md` con los anuncios `CS-` activos: días, gasto, compras, retorno, CTR y veredicto (ganador / en prueba / se cansó / apagar).
+- Si ves un patrón (un ángulo, un gancho o una voz que gana), escribilo en "Pedidos del bot de anuncios a la fábrica". Commit y push.
