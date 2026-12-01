@@ -6,6 +6,8 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 ## Estructura
 - `cerebro/` — información del negocio que comparten todos los bots (productos, costos, comisiones, políticas). Leer `cerebro/negocio.md` antes de cualquier tarea.
 - `bot-anuncios/` — analista de Meta Ads (etapa 1: solo lectura + reporte diario).
+- `fabrica-videos/` — edición de anuncios (ver su INSTRUCCIONES.md).
+- `tienda/` — bot de tienda/landings: código para Tiendanube, vistas previas y medición.
 - `bot-atencion/`, `bot-finanzas/`, `bot-envios/`, `fabrica-videos/` — pendientes (ver `ROADMAP.md`).
 
 ## Reglas para todos los bots
