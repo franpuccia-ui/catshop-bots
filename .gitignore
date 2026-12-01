@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .env
 fabrica-videos/salidas/
+fabrica-videos/banco-libre/
