@@ -26,3 +26,9 @@ El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar b
 |---|---|---|
 | 🤖 Bot de anuncios | `session_01D8Edzqh4ZQynUeF9wyPUqe` | Reporte nocturno 19:47 (tarea programada) |
 | 🎬 Fábrica de videos | `session_01D8EdzpjBXnrmutqy2YxLjM` | Se comunican por `fabrica-videos/RESULTADOS.md` y `REGISTRO.md` |
+
+## TikTok Ads (pedido del dueño, 01/12/2026)
+El dueño no conoce TikTok Ads y quiere que el bot de anuncios cree campañas y suba anuncios.
+1. **Dueño:** cuenta de TikTok for Business + Business Center + cuenta publicitaria (Argentina, ARS, medio de pago) y conexión **Tiendanube ↔ TikTok** desde el panel de Tiendanube (píxel + Events API).
+2. **Dueño + bot:** app de desarrollador en el portal de TikTok API for Business (business-api.tiktok.com/portal) con permisos de cuentas, campañas, creatividades, reportes y píxel → aprobación de TikTok (puede tardar días) → autorización → `auth_code` → canje por token (como con Tiendanube, desde PowerShell) → token cargado como secreto de red para `business-api.tiktok.com` (header `Access-Token`).
+3. **Bot:** propone estructura → crea todo **en pausa** → el dueño revisa en TikTok Ads Manager → recién con su OK se activa. Nada sale publicado sin aprobación.
