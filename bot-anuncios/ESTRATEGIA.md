@@ -142,3 +142,14 @@ Conclusiones:
 3. Causas en noviembre: **CPM +50%** (temporada alta de subastas), **CTR en baja** (2,3% en sep → 1,5% en nov: los creativos se cansaron) y escala de 3× desde septiembre.
 4. Prioridades: (a) **creativos nuevos** para recuperar CTR ≥ 2%; (b) no escalar mientras el costo por venta esté arriba de ~$14.000 y el CPM alto; (c) volver a escalar cuando el retorno de 7 días esté ≥ `roas_escalar`.
 5. Meta de referencia: costo por venta de **$10.000-12.000** (ya logrado con el guante). Con eso la ganancia sería ~$10-12k por pedido (~30% del ticket).
+
+## CBO Madre: "no valida anuncios nuevos" (análisis 30/11/2026, últimos 14 días)
+El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campañas de testeo de $30k** (decisión 30/11; reemplaza lo anterior sobre testeo en campañas de $30k).
+- 37 anuncios gastaron algo en 14 días, 16 activos hoy. Los 5 primeros se llevan ~70% del gasto.
+- **27% del gasto de la Madre se fue a 2 anuncios que pierden plata:** ADMAC2 (17%, ROAS 1,45) y AD89 (10%, ROAS 1,47). También AD82 (5,5%, ROAS 1,19).
+- Meta sí validó algunos nuevos (14/11 AD01, 23/11 AD88), pero los que se parecen a anuncios existentes casi no reciben gasto (Meta los agrupa como el mismo creativo).
+- Propuestas dentro de la Madre:
+  1. **Podar:** pausar los que pierden plata con datos suficientes (ADMAC2, AD89, AD82) para que el presupuesto fluya a otros.
+  2. **Pocos activos:** máximo ~8-10 anuncios activos en el conjunto; los que llevan 5 días sin gasto se apagan.
+  3. **Creativos realmente distintos** (otro material, otro ángulo, otra toma de arranque): son los que Meta "valida".
+  4. Opcional sin salir de la Madre: un **segundo conjunto "Testeo" dentro de la misma CBO** con gasto mínimo por conjunto (~$40-50k/día) para garantizar entrega a los nuevos; los ganadores pasan al conjunto principal con el mismo ID de publicación.
