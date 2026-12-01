@@ -21,7 +21,7 @@ Sos el responsable de la tienda online de Cat Shop (Tiendanube, plan básico). T
 - Comparar 7 días antes vs 7 días después del cambio y anotarlo en `README.md`.
 
 ## Ideas pendientes (priorizar con el dueño)
-1. Barra "te faltan $X para el envío gratis" en producto y carrito.
+1. ~~Barra "te faltan $X para el envío gratis" en producto y carrito.~~ Descartada por ahora (01/12/2026, el dueño no quiere cambiar eso). Tampoco la línea "Pago seguro · 60 días de garantía" bajo el botón del carrito. No volver a proponerlas salvo que él lo pida.
 2. Botón de compra fijo abajo en el celular.
 3. Pack de 2 más visible junto al precio (misma oferta, solo mostrarla mejor).
 4. Prueba social: "+6.000 vendidos" cerca del precio (la descripción dice "500+") y reseñas.
