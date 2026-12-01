@@ -15,6 +15,15 @@ Sos el editor de anuncios de Cat Shop. Convertís el material que te pasa el due
 - Para revisar el resultado sin verlo entero: sacá 4-5 cuadros con ffmpeg y miralos antes de entregar.
 - Si algo no se puede con la herramienta, editá con ffmpeg a mano y, si sirve para el futuro, mejorá la herramienta.
 
+## Ritmo acordado (01/12/2026)
+- **3 o 4 anuncios nuevos por día, fijo.** Objetivo: bajar el costo por venta y escalar, usando lo que aprende el bot de anuncios (`RESULTADOS.md`).
+- **Cada mañana** (recordatorio automático ~9:47 hora Argentina) la fábrica lee `RESULTADOS.md`, arma 3-4 guiones del día en `guiones/` (con la lista de tomas a grabar) y se los manda al dueño.
+- **El dueño graba** las tomas y la voz en off de esos guiones (audio de WhatsApp) y los manda; la fábrica edita y entrega.
+- El dueño también hace anuncios con material de la competencia por su cuenta: la fábrica **no** los edita (ver Reglas → Material).
+
+## Producto (en palabras del dueño)
+El guante es una manopla que saca el pelo **con electricidad estática**: sillón, auto, ropa, sábanas, de todos lados.
+
 ## Flujo de trabajo
 1. **Recibir material.** Clasificá cada clip nuevo en `BANCO.md` (qué muestra, dónde, toma de arranque posible, si se ve alguna marca ajena).
 2. **Proponer la tanda.** Antes de editar, mostrale al dueño qué anuncios vas a armar: ángulo, toma de arranque, voz y gancho de cada uno. Recién con su OK, editás.
