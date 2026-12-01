@@ -14,6 +14,28 @@
 - **Esta semana: ver TikTok Ads** como segunda fuente de tráfico, para no depender solo de Meta y compensar los días malos. Pendiente: definir presupuesto de prueba, conectar la API de TikTok Ads (solo lectura) y reutilizar los videos verticales de la fábrica.
 - Más adelante se les pone nombre a los bots.
 
+## Meta de ganancia y plan de escala con cost cap (01/12/2026)
+**Lo que quiere el dueño:** escalar en ventas **y** en margen. Prefiere vender menos y ganar **$180-200k por día** que vender 70 y ganar $100k.
+
+**Cuentas (ganancia bruta ~$22.000 por pedido):** ganancia del día = pedidos × ($22.000 − costo por venta).
+| Costo por venta | Ganancia por pedido | Pedidos/día para $200k | Gasto/día |
+|---|---|---|---|
+| $12.000 | $10.000 | 20 | ~$240k |
+| $14.000 | $8.000 | 25 | ~$350k |
+| $16.000 | $6.000 | 33 | ~$530k |
+| $17.000 | $5.000 | 40 | ~$680k |
+→ El camino a $200k/día es **costo por venta de $12-14k con $250-350k de gasto**, no gastar más con venta a $17k.
+
+**Diagnóstico del bot:** la Madre no está "rota". Hizo $9-12k por venta en sep-oct gastando hasta ~$250k/día. Se encareció por (1) escalarla a $450-720k, (2) creativos cansados (CTR de 2,3% a 1,5%) y (3) CPM de noviembre +50% (Black Friday). Diciembre sigue caro hasta Navidad; enero suele abaratar.
+
+**Propuesta del bot (pendiente de aprobación del dueño):**
+1. **Fase 1 — recuperar la Madre (próximos ~7 días):** Madre fija en $230k, creativos nuevos de la fábrica, poda con la regla de 5 días. Objetivo: costo por venta de 3 días ≤ $14.000.
+2. **Fase 2 — campaña de escala con cost cap:** una CBO nueva con los ganadores (AD01, AD43, AD88 y los que vayan saliendo), **mismo ID de publicación**, **cost cap de ~$13.000** (deja ~$9.000 por pedido). Presupuesto amplio (~$100-150k): con cost cap Meta gasta solo si consigue ventas a ese costo.
+   - **Cost cap y no tope de retorno:** el 2º guante suma muy poca ganancia (~$1.200), así que la ganancia por pedido es casi fija → controlar el **costo por venta** protege mejor el margen que controlar el retorno.
+   - **Cost cap y no bid cap** para empezar: es más estable y no frena la entrega tanto. El bid cap queda como opción si el cost cap se pasa.
+   - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
+3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
+
 ## Estructura actual de la cuenta
 - **"3/09 CBO Madre Guantes"**: la campaña principal, con el mayor presupuesto (~$230.000/día al 30/11). **Un solo conjunto.** El dueño sube anuncios nuevos ahí **todos los días**; no crea conjuntos ni campañas nuevas para testear.
 - Campañas de **$30.000/día** ("2/9 CBO Guantes Renov. 13", "25/11 Guantes"): pruebas. Si rinden mal, se apagan sin problema.
