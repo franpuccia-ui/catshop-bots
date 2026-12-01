@@ -1,0 +1,77 @@
+/* ============================================================
+   Cat Shop — Beneficios bajo el precio (TARJETA) + botón del carrito · v3 · 01/12/2026
+   Dónde va: Diseño → Personalizar → Edición avanzada de CSS (al final).
+   ============================================================ */
+/* Filas: una por beneficio, con emoji */
+.js-product-payments-container { display: block !important; margin-top: 6px !important; }
+.js-product-payments-container .js-max-installments-container,
+.js-product-payments-container .js-product-discount-container { margin: 0 !important; }
+.js-product-payments-container .product-installments,
+.js-product-payments-container .js-product-discount-container,
+.js-product-payments-container::after {
+  display: block;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #1F3A5F;
+  padding: 3px 0;
+}
+.js-product-payments-container .product-installments::before { content: "💳"; margin-right: 8px; }
+.js-product-payments-container .js-product-discount-container::before { content: "💸"; margin-right: 8px; }
+.js-product-payments-container::after { content: "🚚  Envío a todo el país"; }
+.js-product-payments-container .product-installment-amount,
+.js-product-payments-container .product-installment-value,
+.js-product-payments-container .js-product-discount-container .text-accent { color: #1F3A5F !important; font-weight: 600; }
+.js-product-payments-container #btn-installments { display: inline-block; font-size: 12px; opacity: 0.7; margin-top: 2px; }
+.free-shipping-message { font-size: 14px; color: #1F3A5F; }
+.free-shipping-message .float-left { display: none !important; }
+.free-shipping-message::before { content: "🎁"; margin-right: 8px; }
+.free-shipping-message .text-accent { color: #1F3A5F !important; font-weight: 600; }
+
+/* Todo dentro de una tarjeta suave */
+.js-product-payments-container {
+  display: flex !important;
+  flex-direction: column;
+  background: #F4F8FC;
+  border: 1px solid #DCE6F2;
+  border-radius: 12px;
+  padding: 10px 14px !important;
+}
+.js-product-payments-container::after { order: 5; }
+.js-product-payments-container #btn-installments { order: 10; align-self: flex-start; }
+.free-shipping-message {
+  background: #F4F8FC;
+  border: 1px solid #DCE6F2;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+
+/* Texto del descuento más corto ("10% de descuento con transferencia"),
+   manteniendo el porcentaje que pone Tiendanube */
+.js-product-payments-container .js-product-discount-container { font-size: 0 !important; }
+.js-product-payments-container .js-product-discount-container::before,
+.js-product-payments-container .js-product-discount-container .text-accent,
+.js-product-payments-container .js-product-discount-container::after { font-size: 14px; }
+.js-product-payments-container .js-product-discount-container::after { content: "\00a0 con transferencia"; }
+
+/* ============================================================
+   Botón del carrito: "INICIAR COMPRA SEGURA 🔒"
+   El botón original es un <input> (no acepta texto por CSS):
+   se vuelve transparente su texto y se pone el nuevo encima.
+   El clic sigue yendo al botón original.
+   ============================================================ */
+#ajax-cart-submit-div { position: relative; }
+#ajax-cart-submit-div input[name="go_to_checkout"] { color: transparent !important; }
+#ajax-cart-submit-div::after {
+  content: "INICIAR COMPRA SEGURA 🔒";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: calc(100% - 0.5rem); /* el botón tiene margen inferior (mb-2) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  pointer-events: none;
+}
