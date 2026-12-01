@@ -52,8 +52,8 @@ Resultados (Madre): 7 días retorno 2,31 y venta a ~$16.900; en 5 días bajó a 
 
 **Para copiar (diciembre):** abrir con **regalo / unboxing navideño** + 2-3 antes y después rápidos en ropa y sillón + cierre con la tira de pelo. Probar la versión con subtítulos ("el regalo ideal si tenés gato") y otra sin texto.
 
-## Video "estafa total" (subido por el dueño 01/12/2026; probablemente AD01 o AD97, falta confirmar)
-AD01 y AD97 usan el mismo texto ("Descubrí el Combo Chau Pelos"), que encaja con la oferta del video. AD01: retorno 7 días 2,81, venta ~$15.000. AD97: primer día $50k de gasto, retorno 2,11.
+## AD01 — "estafa total" (confirmado por el dueño, 01/12/2026)
+Resultados (Madre): retorno 7 días 2,81, venta a ~$15.000, CTR ~1,5%. Uno de los dos mejores anuncios de la cuenta junto con AD43. AD97 usa el mismo texto del anuncio ("Descubrí el Combo Chau Pelos").
 
 **Ficha:** 30 s · vertical 720×1280 · **voz en off + subtítulos blancos chicos al centro** · cortes cada ~1,5 s · mezcla de clips (guante, gato blanco, chica en el auto, ropa, alfombra, aspiradora).
 
