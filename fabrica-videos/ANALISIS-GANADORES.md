@@ -76,7 +76,7 @@ Resultados (Madre): retorno 7 días 2,81, venta a ~$15.000, CTR ~1,5%. Uno de lo
 
 **Ojo:**
 - Se ve la marca **X MASTER** en el guante → usar el guante Cat Shop en las variantes.
-- **"Llevate un cepillo a vapor de regalo"**: solo usarlo si esa oferta está vigente en la tienda (hoy el cepillo es un upsell de $14.990). Si no, cambiar el cierre por "3 cuotas sin interés" o "últimas unidades".
+- **"Llevate un cepillo a vapor de regalo"**: esa promo **ya no está vigente** (01/12/2026). El dueño decide dejar AD01 como está y se ocupa él (no hubo quejas). **En los anuncios nuevos no prometer el cepillo de regalo**: cerrar con "3 cuotas sin interés" o "últimas unidades", salvo que el dueño vuelva a activar la promo.
 
 **Para copiar:** gancho de "crítica" que se da vuelta (otras versiones: "No compres este guante si…", "Me arrepiento de haber comprado esto… tarde") + comparación con aspiradora o rodillo + 3-4 superficies + oferta al cierre.
 
