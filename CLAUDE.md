@@ -8,7 +8,7 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 - `bot-anuncios/` — analista de Meta Ads (etapa 1: solo lectura + reporte diario).
 - `fabrica-videos/` — edición de anuncios (ver su INSTRUCCIONES.md).
 - `tienda/` — bot de tienda/landings: código para Tiendanube, vistas previas y medición.
-- `bot-atencion/`, `bot-finanzas/`, `bot-envios/`, `fabrica-videos/` — pendientes (ver `ROADMAP.md`).
+- `bot-atencion/`, `bot-finanzas/`, `bot-envios/` — pendientes (ver `ROADMAP.md`).
 
 ## Reglas para todos los bots
 1. **Leé primero las instrucciones del bot** (`<bot>/INSTRUCCIONES.md`) y su memoria (`<bot>/aprendizajes.md`).
