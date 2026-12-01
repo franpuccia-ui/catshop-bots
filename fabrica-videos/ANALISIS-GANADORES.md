@@ -52,5 +52,33 @@ Resultados (Madre): 7 días retorno 2,31 y venta a ~$16.900; en 5 días bajó a 
 
 **Para copiar (diciembre):** abrir con **regalo / unboxing navideño** + 2-3 antes y después rápidos en ropa y sillón + cierre con la tira de pelo. Probar la versión con subtítulos ("el regalo ideal si tenés gato") y otra sin texto.
 
+## Video "estafa total" (subido por el dueño 01/12/2026; probablemente AD01 o AD97, falta confirmar)
+AD01 y AD97 usan el mismo texto ("Descubrí el Combo Chau Pelos"), que encaja con la oferta del video. AD01: retorno 7 días 2,81, venta ~$15.000. AD97: primer día $50k de gasto, retorno 2,11.
+
+**Ficha:** 30 s · vertical 720×1280 · **voz en off + subtítulos blancos chicos al centro** · cortes cada ~1,5 s · mezcla de clips (guante, gato blanco, chica en el auto, ropa, alfombra, aspiradora).
+
+**Guion (de los subtítulos):**
+| Seg. | Texto |
+|---|---|
+| 0-3 | **"Este guante es una estafa total"** (primer plano del guante) |
+| 3-7 | "Solo saca pelos del sillón, los asientos del auto, la ropa y literalmente de todo lo demás" |
+| 7-12 | "Así que si te encanta pasar la aspiradora 5 veces por el mismo lugar y seguir viendo pelos, no lo compres" |
+| 12-15 | "Pero si en realidad querés los muebles [limpios]… ponételo" |
+| 15-20 | "Pasalo una vez y mirá cómo los pelos incrustados se levantan de un solo golpe. Sin ruido, sin recarga, sin volver a la aspiradora" |
+| 20-25 | "Resulta que hace exactamente lo que todas esas otras herramientas prometen" (comparación lado a lado con aspiradora) |
+| 25-30 | **"Comprá uno y llevate un cepillo a vapor de regalo"** · "Te vas a arrepentir de no haberlo comprado antes" |
+
+**Por qué funciona (hipótesis):**
+1. **Gancho de psicología inversa** ("es una estafa total"): frena el scroll porque parece una crítica, y en realidad es un elogio irónico.
+2. **Enemigo claro: la aspiradora** (ruido, recarga, pasar 5 veces).
+3. **Muchas superficies** (sillón, auto, ropa, alfombra) → "sirve para todo".
+4. **Oferta concreta al final**: regalo (cepillo a vapor) + frase de arrepentimiento.
+
+**Ojo:**
+- Se ve la marca **X MASTER** en el guante → usar el guante Cat Shop en las variantes.
+- **"Llevate un cepillo a vapor de regalo"**: solo usarlo si esa oferta está vigente en la tienda (hoy el cepillo es un upsell de $14.990). Si no, cambiar el cierre por "3 cuotas sin interés" o "últimas unidades".
+
+**Para copiar:** gancho de "crítica" que se da vuelta (otras versiones: "No compres este guante si…", "Me arrepiento de haber comprado esto… tarde") + comparación con aspiradora o rodillo + 3-4 superficies + oferta al cierre.
+
 ## AD34
 Pendiente: el archivo pesa demasiado para subirlo por el chat.
