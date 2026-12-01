@@ -13,6 +13,7 @@ visibles y sin personas reconocibles en situaciones raras.
 import json, os, sys, urllib.parse, urllib.request
 
 API = "https://pixabay.com/api/videos/"
+UA = {"User-Agent": "catshop-fabrica/1.0"}  # sin esto Pixabay devuelve 403
 DESTINO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "banco-libre")
 
 
@@ -25,7 +26,7 @@ def clave():
 
 def pedir(params):
     params = dict(params, key=clave())
-    with urllib.request.urlopen(API + "?" + urllib.parse.urlencode(params), timeout=30) as r:
+    with urllib.request.urlopen(urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers=UA), timeout=30) as r:
         return json.load(r)
 
 
@@ -57,7 +58,8 @@ def bajar(ids):
         h = data["hits"][0]
         v = mejor_archivo(h)
         ruta = os.path.join(DESTINO, f"pixabay-{i}.mp4")
-        urllib.request.urlretrieve(v["url"], ruta)
+        with urllib.request.urlopen(urllib.request.Request(v["url"], headers=UA), timeout=120) as r, open(ruta, "wb") as f:
+            f.write(r.read())
         print(f'{i}: {os.path.relpath(ruta)}  ({h["duration"]}s, {v["width"]}x{v["height"]}, {h["tags"]})')
 
 
