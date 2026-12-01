@@ -13,7 +13,7 @@
 | Envío | lo paga el cliente (~$8.000 promedio) |
 | Pago Nube, retiro al momento | 7,3% |
 | Pago Nube, 3 cuotas sin interés | 12,6% |
-| Transferencia | 1,5% de comisión + **15% de descuento** al cliente = **16,5% de costo efectivo** |
+| Transferencia | 1,5% de comisión + **10% de descuento** al cliente = **11,5% de costo efectivo** (hasta el 30/11 era 15% → 16,5%) |
 
 > Ojo: la transferencia es hoy el medio de pago **más caro** para el negocio (16,5%), más que 3 cuotas sin interés (12,6%).
 
@@ -96,3 +96,5 @@ Fuente: `python3 cerebro/tiendanube.py --dias 30` (costos en `cerebro/costos.jso
 
 ### Pedidos reales por día de la semana (promedio, 30 días)
 Lun 38,4 · Mar 40,2 · **Mié 44,0** · Jue 35,5 · **Vie 33,5** · Sáb 35,2 · **Dom 41,0**. Con solo ~4 semanas es poca muestra: seguir midiendo.
+
+- **30/11/2026:** el descuento por transferencia bajó de 15% a 10% (visto en los pedidos). Antes, ~29% de los pedidos pagaban por transferencia (promedio 17-29/11). Medir durante 2 semanas si baja esa proporción y cuánto mejora la ganancia por pedido.
