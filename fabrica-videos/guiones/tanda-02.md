@@ -1,5 +1,7 @@
 # Tanda 02 — guiones para grabar (propuesta del 01/12/2026)
 
+> Borrador. Se ajusta el martes 01/12 a la noche con lo que pida el bot de anuncios; se produce desde el miércoles 02/12.
+
 Cada guion = un anuncio. Ángulos y tomas de arranque distintos (regla de variedad).
 Grabá cada guion como audio de WhatsApp, 2 o 3 veces seguidas, con tus palabras si te sale más natural. Los errores los corto yo.
 Datos usados: solo los de `cerebro/negocio.md` (estática, reutilizable, 60 días de garantía, envío a todo el país).
