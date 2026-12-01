@@ -98,7 +98,7 @@ Postura acordada para charlar con el dueño:
 - Los **3-4 anuncios nuevos de hoy van a la Madre**, no a una campaña de $30k. Al dueño **no le convencen las campañas de $30k** para testear.
 - **Hecho por el dueño (30/11, noche):** AD46 apagado. Suben **AD95, AD96 y AD97** a la Madre. Se apaga la campaña **"25/11 Guantes"** ($30k; desde el inicio retorno 1,70 y venta a $22.700, debajo del equilibrio). La "25/11 Guantes 2" ya estaba pausada. Quedan activas la Madre ($230k) y "2/9 CBO Guantes Renov. 13" ($30k, AD43) → **~$260k/día en total**.
 - **Prueba acordada:** seguir subiendo anuncios a la Madre y **apagar lo que realmente está mal** (según las reglas de 5 días), para que Meta reparta el presupuesto entre los demás.
-- **Condición para pasar a campañas de $30k:** si los anuncios nuevos de la Madre **no reciben presupuesto** (menos de ~$10.000 cada uno a los 3 días de subidos), se empiezan a crear las campañas de testeo de $30k.
+- ~~Condición para pasar a campañas de $30k~~ **Anulada (1/12/2026):** el dueño sigue **solo con la CBO Madre, aunque Meta no les dé presupuesto a los anuncios nuevos, por ahora**. No proponer campañas de $30k ni conjunto de testeo. El bot igual muestra en el reporte cuánto gasta cada anuncio nuevo, solo como dato.
 - Seguimiento del bot: en cada reporte, mostrar cuánto gastó cada anuncio nuevo de la Madre desde que se subió y si se cumple la condición. Mañana mirar cómo responde AD01 con el presupuesto que libera AD46.
 
 ## (Superado) Primera decisión 30/11/2026: volver a testear con campañas de $30k
