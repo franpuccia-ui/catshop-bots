@@ -164,7 +164,7 @@ def render(d, c):
     for x in d["anuncios_activos"]:
         L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
     L += ["", f"## Anuncios nuevos (últimos 7 días) — gasto desde que se subieron", "",
-          f"Dato: anuncios que a los 3 días gastaron menos de {money(c.get("gasto_minimo_nuevo_3d", 10000))} (Meta casi no les da presupuesto). Por decisión del dueño, todo sigue en la Madre.", "",
+          f"Dato: anuncios que a los 3 días gastaron menos de {money(c.get('gasto_minimo_nuevo_3d', 10000))} (Meta casi no les da presupuesto). Por decisión del dueño, todo sigue en la Madre.", "",
           "| Anuncio | Campaña | Subido | Días | Gasto | Compras | ROAS | CTR | Alerta |", "|---|---|---|---|---|---|---|---|---|"]
     for x in d.get("anuncios_nuevos", []):
         L.append(f"| {x['anuncio']} | {x['campania']} | {x['creado']} | {x['dias']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {x['ctr']} | {'SIN PRESUPUESTO' if x['sin_presupuesto'] else ''} |")
