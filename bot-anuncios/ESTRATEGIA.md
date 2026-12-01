@@ -9,6 +9,11 @@
 - Por eso: **mantener el retorno de 3 días ≥ 2,4** y recién ahí subir de a 20%. Si al subir el retorno de 3 días baja de 2,3, volver al presupuesto anterior.
 - El dueño **no tiene problema en invertir más mientras el margen acompañe y la ganancia total aumente** (30/11/2026). El criterio final es la **ganancia diaria** (facturación × margen − gasto), no el retorno por sí solo.
 
+## Prioridades del dueño (1/12/2026)
+- **Los anuncios son hoy la pata más importante del negocio.** El bot tiene que estar muy atento, ser eficaz y **dialogar mucho con la Fábrica de videos** (pedidos concretos en `fabrica-videos/RESULTADOS.md` cada noche).
+- **Esta semana: ver TikTok Ads** como segunda fuente de tráfico, para no depender solo de Meta y compensar los días malos. Pendiente: definir presupuesto de prueba, conectar la API de TikTok Ads (solo lectura) y reutilizar los videos verticales de la fábrica.
+- Más adelante se les pone nombre a los bots.
+
 ## Estructura actual de la cuenta
 - **"3/09 CBO Madre Guantes"**: la campaña principal, con el mayor presupuesto (~$230.000/día al 30/11). **Un solo conjunto.** El dueño sube anuncios nuevos ahí **todos los días**; no crea conjuntos ni campañas nuevas para testear.
 - Campañas de **$30.000/día** ("2/9 CBO Guantes Renov. 13", "25/11 Guantes"): pruebas. Si rinden mal, se apagan sin problema.
