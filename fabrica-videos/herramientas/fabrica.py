@@ -78,7 +78,7 @@ def emoji_img(emoji, alto):
     return im.resize((int(im.width * alto / im.height), alto), Image.LANCZOS)
 
 
-def cartel_png(texto, estilo, destino, tam=24, y=200, emoji=None):
+def cartel_png(texto, estilo, destino, tam=24, y=290, emoji=None):
     """PNG 720x1280 transparente con una píldora redondeada arriba al centro (y un emoji pegado afuera, opcional)."""
     from PIL import Image, ImageDraw, ImageFont
     c = CARTELES[estilo]
@@ -298,7 +298,7 @@ def armar(receta_path):
     cartel = r.get("cartel")
     if cartel and cartel.get("texto"):
         png = os.path.join(tmp, "cartel.png")
-        cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 200), cartel.get("emoji"))
+        cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 290), cartel.get("emoji"))
         k = inputs.count("-i")
         inputs += ["-loop", "1", "-i", png]
         hasta = cartel.get("hasta", fin_contenido)

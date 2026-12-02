@@ -56,3 +56,4 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 - **Música de fondo bajita**: que la voz se escuche clara. El audio original de los clips va en 0 (puede tener música con derechos).
 - **Diversificar todo**: clips, audios, tipografías, carteles, música. No repetir la misma combinación.
 - **Corrección 02/12 (después de ver la prueba):** arriba va **una sola cosa: o el gancho de texto o el cartel de oferta, nunca los dos**. El gancho de texto se hace **con el diseño de la píldora** (no texto suelto al centro, que se pierde), **un poco más grande que los subtítulos** (tam ~40) y con **un emoji pegado afuera de la píldora** (campo `emoji` de `cartel`). Queda fijo durante el video, como el sticker de sus ganadores.
+- **02/12:** la píldora va **más abajo, centrada en y≈290** (borde de arriba ~250 px, ~20 % de la altura) para que no la tape la interfaz de Historias en el celular.
