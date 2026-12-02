@@ -27,6 +27,7 @@ El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar b
 | 🤖 Bot de anuncios | `session_01D8Edzqh4ZQynUeF9wyPUqe` | Reporte nocturno 19:47 (tarea programada) |
 | 🎬 Fábrica de videos | `session_01D8EdzpjBXnrmutqy2YxLjM` | Se comunican por `fabrica-videos/RESULTADOS.md` y `REGISTRO.md` |
 | 🛍️ Bot de tienda (landings) | `session_01D8EdzqJdgvGptp45Xwkbsx` | Código para Tiendanube en `tienda/`, mide conversión antes/después |
+| 🔎 Bot de productos | `session_01D8EdzqUci3RXQaEk2dWozi` | Busca ~3 productos por semana; circuito de test con tienda, fábrica y anuncios |
 
 ## TikTok Ads (pedido del dueño, 01/12/2026)
 El dueño no conoce TikTok Ads y quiere que el bot de anuncios cree campañas y suba anuncios.
