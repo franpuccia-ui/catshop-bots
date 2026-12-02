@@ -65,8 +65,21 @@ CARTELES = {
 }
 
 
-def cartel_png(texto, estilo, destino, tam=24, y=200):
-    """PNG 720x1280 transparente con una píldora redondeada chica arriba al centro."""
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+
+
+def emoji_img(emoji, alto):
+    """Emoji a color (Noto Color Emoji solo se dibuja a 109 px; después se escala)."""
+    from PIL import Image, ImageDraw, ImageFont
+    f = ImageFont.truetype(EMOJI_FONT, 109)
+    im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((10, 10), emoji, font=f, embedded_color=True)
+    im = im.crop(im.getbbox())
+    return im.resize((int(im.width * alto / im.height), alto), Image.LANCZOS)
+
+
+def cartel_png(texto, estilo, destino, tam=24, y=200, emoji=None):
+    """PNG 720x1280 transparente con una píldora redondeada arriba al centro (y un emoji pegado afuera, opcional)."""
     from PIL import Image, ImageDraw, ImageFont
     c = CARTELES[estilo]
     font = ImageFont.truetype(os.path.join(FUENTES, "Poppins-SemiBold.ttf"), tam)
@@ -86,6 +99,9 @@ def cartel_png(texto, estilo, destino, tam=24, y=200):
         d = ImageDraw.Draw(img)
         d.line([(W // 2 - tw // 4, by1 + 2), (W // 2 + tw // 4, by1 + 2)], fill=c["texto"], width=2)
     d.text(((W - tw) // 2 - x0, y - th // 2 - y0), texto, font=font, fill=c["texto"])
+    if emoji:
+        e = emoji_img(emoji, int((by1 - by0) * 1.05)).rotate(12, resample=3, expand=True)
+        img.alpha_composite(e, (bx1 - e.width // 3, by0 - e.height // 3))
     img.save(destino)
 
 
@@ -282,7 +298,7 @@ def armar(receta_path):
     cartel = r.get("cartel")
     if cartel and cartel.get("texto"):
         png = os.path.join(tmp, "cartel.png")
-        cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 200))
+        cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 200), cartel.get("emoji"))
         k = inputs.count("-i")
         inputs += ["-loop", "1", "-i", png]
         hasta = cartel.get("hasta", fin_contenido)

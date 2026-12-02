@@ -44,6 +44,16 @@
   },
   "subtitulos": [
     [
+      0.4,
+      1.75,
+      "está en 3 cuotas sin interés"
+    ],
+    [
+      1.8,
+      2.9,
+      "y te llega a tu casa"
+    ],
+    [
       3.05,
       4.75,
       "parece demasiado bueno para ser verdad"
@@ -81,17 +91,12 @@
   ],
   "estilo": "mini",
   "altura_subtitulos": 730,
-  "gancho": {
-    "texto": "¿sirve o es puro verso?",
-    "hasta": 2.85,
-    "tipografia": "inter-light",
-    "altura": 600
-  },
   "cartel": {
-    "texto": "3 cuotas sin interés",
+    "texto": "¿sirve o es puro verso?",
     "estilo": "celeste",
-    "tam": 24,
-    "altura": 205
+    "tam": 40,
+    "altura": 215,
+    "emoji": "🤔"
   },
   "volumen_fondo": 0.0,
   "placa": true
