@@ -5,7 +5,7 @@ Uso:
     python3 fabrica-videos/herramientas/ingresar.py ARCHIVO [ARCHIVO ...] [--desc "pasada-sillon"] [--origen "dueño"]
 
 Para cada archivo:
-  1. Lo comprime a un tamaño de trabajo (lado mayor 1280, H.264 CRF 23, audio AAC 96k) para que
+  1. Lo comprime a un tamaño de trabajo (lado mayor 1280, H.264 CRF 26, audio AAC 96k) para que
      entre en git sin inflar el repo (~1-4 MB por clip). El original no se guarda.
   2. Lo nombra clip-NNN-desc.mp4 (numeración correlativa, nunca se reutiliza un número).
   3. Arma una hoja de contacto (6 cuadros) en el scratchpad para mirarlo y describirlo.
@@ -54,7 +54,7 @@ def ingresar(archivo, desc, origen):
     salida = os.path.join(CLIPS, nombre)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", archivo,
            "-vf", "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))',fps=30",
-           "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+           "-c:v", "libx264", "-preset", "slow", "-crf", "26", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
     cmd += ["-c:a", "aac", "-b:a", "96k"] if tiene_audio(archivo) else ["-an"]
     subprocess.run(cmd + [salida], check=True)
     dur = duracion(salida)
