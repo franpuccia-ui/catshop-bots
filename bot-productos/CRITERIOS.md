@@ -13,6 +13,7 @@ Versión inicial (02/12/2026). El dueño la va a ajustar.
 | **Riesgo bajo** | 1 | Sin marca registrada/patente, sin habilitaciones, sin alta tasa de devolución esperable |
 
 - Ticket objetivo: $20.000-50.000 (o que permita pack/upsell).
+- **Regla del dueño (02/12/2026): no importa que sea de ticket bajo** como el guante, mientras deje **la misma ganancia por pedido después de publicidad** que el guante (hoy ~$4.700 con un costo por venta de ~$17.300). El objetivo es **duplicar la ganancia** sumando un segundo producto.
 - Estacionalidad: anotar (verano: calor, agua, pulgas; invierno: camas, abrigo; fiestas: regalo).
 
 ## Reglas de corte del test (propuesta, a confirmar con el dueño)

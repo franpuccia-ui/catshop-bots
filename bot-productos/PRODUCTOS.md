@@ -7,5 +7,10 @@
 | — | X2 Huellitas lavarropas | — | upsell | — | 5,1% de los pedidos |
 | — | Contenedor plegable | — | vendido antes | — | Julio 2026: ticket ~$61k, CPA ~$8.700 (con el guante en la mezcla) |
 | — | Pelota inteligente, rascador, alfombra, cama cueva, dona | — | en catálogo | — | ventas bajas; costos sin cargar |
+| 02/12/2026 | Alfombra rascadora autoadhesiva (sillón) | 8 | propuesto — **recomendado para el primer test** | [ficha](fichas/2026-12-02-alfombra-rascadora-sillon.md) | Idea del dueño. Falta el costo de China |
+| 02/12/2026 | Sticks de Matatabi | 7 (upsell) | propuesto como upsell | [ficha](fichas/2026-12-02-sticks-matatabi.md) | Idea del dueño (Mascotillas lo vende bien). Ojo con SENASA si se importa |
+| 02/12/2026 | Rascador Interactivo 3 en 1 | 6 | en catálogo ($29.900) — guardar | [ficha](fichas/2026-12-02-rascador-interactivo-3en1.md) | 1 venta en 180 días, sin anuncios. ML ~$13-14k. Testear solo si el costo puesto es ≤ ~$8.000 |
+
+Ventas reales de 180 días (al 02/12/2026, 4.818 pedidos): guante 3.852 · contenedor plegable ~1.028 (779 solo, **ya se vendió como producto principal**) · cepillo ~506 · pelota inteligente 193 · huellitas 67 · alfombra piedritas 51 · rascador inteligente 48 · dona 17 · cama cueva 7 · rascador 3 en 1: 1.
 
 Estados: propuesto → elegido → en test → validado / descartado.

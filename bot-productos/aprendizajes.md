@@ -16,3 +16,4 @@
 | Biblioteca de anuncios de Meta (API `ads_archive`) | ❌ el token actual no tiene permiso (hay que verificar identidad en facebook.com/ads/library/api; igual para Argentina solo muestra anuncios políticos) |
 
 Para habilitar: agregar hosts en la red del entorno (lo pide el bot con una tarjeta de aprobación cuando el dueño diga que sí). Mínimo recomendado: `api.mercadolibre.com`, `listado.mercadolibre.com.ar`, `www.mercadolibre.com.ar`.
+| 02/12/2026 | El dueño pasó sus primeras ideas: rascador interactivo 3 en 1 (ya está en la tienda; tiene la marca y 350 anuncios de la competencia guardados, pero le sale caro y en ML se vende a ~$13-14k), sticks de Matatabi (Mascotillas los vende muy bien) y alfombra rascadora para el sillón. Tiene "muchos productos en vista". | Ticket bajo está bien si deja la misma ganancia por pedido que el guante (anotado en CRITERIOS). Objetivo: duplicar la ganancia con un segundo producto. Los permisos de Mercado Libre se ven más adelante. |
