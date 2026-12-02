@@ -79,7 +79,8 @@ def emoji_img(emoji, alto):
 
 
 def cartel_png(texto, estilo, destino, tam=24, y=290, emoji=None):
-    """PNG 720x1280 transparente con una píldora redondeada arriba al centro (y un emoji pegado afuera, opcional)."""
+    """PNG 720x1280 transparente con una píldora redondeada arriba. Si lleva emoji, va pegado a la derecha
+    (apenas montado sobre el borde) y el conjunto píldora + emoji queda centrado en pantalla."""
     from PIL import Image, ImageDraw, ImageFont
     c = CARTELES[estilo]
     font = ImageFont.truetype(os.path.join(FUENTES, "Poppins-SemiBold.ttf"), tam)
@@ -88,20 +89,24 @@ def cartel_png(texto, estilo, destino, tam=24, y=290, emoji=None):
     x0, y0, x1, y1 = d.textbbox((0, 0), texto, font=font)
     tw, th = x1 - x0, y1 - y0
     px, py = int(tam * 0.9), int(tam * 0.5)
-    bx0, by0 = (W - tw) // 2 - px, y - th // 2 - py
-    bx1, by1 = (W + tw) // 2 + px, y + th // 2 + py
+    pw, ph = tw + 2 * px, th + 2 * py
+    e = emoji_img(emoji, int(ph * 0.95)) if emoji else None
+    sobra = int(e.width * 0.75) if e else 0          # lo que el emoji sobresale a la derecha
+    bx0 = (W - (pw + sobra)) // 2
+    by0 = y - ph // 2
+    bx1, by1 = bx0 + pw, by0 + ph
+    tx, ty = bx0 + px - x0, by0 + py - y0
     if c["fondo"]:
-        d.rounded_rectangle([bx0, by0, bx1, by1], radius=(by1 - by0) // 2, fill=c["fondo"])
+        d.rounded_rectangle([bx0, by0, bx1, by1], radius=ph // 2, fill=c["fondo"])
     else:
         sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(sombra).text(((W - tw) // 2 - x0 + 1, y - th // 2 - y0 + 2), texto, font=font, fill=(0, 0, 0, 110))
+        ImageDraw.Draw(sombra).text((tx + 1, ty + 2), texto, font=font, fill=(0, 0, 0, 110))
         img = Image.alpha_composite(img, sombra)
         d = ImageDraw.Draw(img)
-        d.line([(W // 2 - tw // 4, by1 + 2), (W // 2 + tw // 4, by1 + 2)], fill=c["texto"], width=2)
-    d.text(((W - tw) // 2 - x0, y - th // 2 - y0), texto, font=font, fill=c["texto"])
-    if emoji:
-        e = emoji_img(emoji, int((by1 - by0) * 1.05)).rotate(12, resample=3, expand=True)
-        img.alpha_composite(e, (bx1 - e.width // 3, by0 - e.height // 3))
+        d.line([(bx0 + pw // 2 - tw // 4, by1 + 2), (bx0 + pw // 2 + tw // 4, by1 + 2)], fill=c["texto"], width=2)
+    d.text((tx, ty), texto, font=font, fill=c["texto"])
+    if e:
+        img.alpha_composite(e, (bx1 - e.width // 4, by0 + (ph - e.height) // 2))
     img.save(destino)
 
 
@@ -304,8 +309,10 @@ def armar(receta_path):
         cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 290), cartel.get("emoji"))
         k = inputs.count("-i")
         inputs += ["-loop", "1", "-i", png]
-        hasta = cartel.get("hasta", fin_contenido)
-        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={cartel.get('desde', 0)}:d=0.3:alpha=1[ct]")
+        # 02/12: el gancho dura los primeros 3 s y se va con un fundido; un cartel de oferta puede quedar todo el video
+        hasta = cartel.get("hasta", 3.0 if cartel.get("tipo", "gancho") == "gancho" else fin_contenido)
+        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={cartel.get('desde', 0)}:d=0.25:alpha=1,"
+                  f"fade=t=out:st={max(hasta - 0.3, 0)}:d=0.3:alpha=1[ct]")
         fc.append(f"{vlast}[ct]overlay=0:0:shortest=1:enable='between(t,{cartel.get('desde', 0)},{hasta})'[vc]")
         vlast = "[vc]"
     # Audio: clip original (normalmente 0: la música de los clips puede tener derechos) + música propia bajita + voz
