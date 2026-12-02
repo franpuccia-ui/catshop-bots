@@ -36,6 +36,9 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Recordatorios con fecha
+- **CS-20261202-regalo-01** dice "llega para las fiestas": **avisar al dueño en el reporte del 13/12 o 14/12** para pausarlo o cambiar el texto antes del ~15/12.
+
 ## Estructura actual de la cuenta
 - **"3/09 CBO Madre Guantes"**: la campaña principal, con el mayor presupuesto (~$230.000/día al 30/11). **Un solo conjunto.** El dueño sube anuncios nuevos ahí **todos los días**; no crea conjuntos ni campañas nuevas para testear.
 - Campañas de **$30.000/día** ("2/9 CBO Guantes Renov. 13", "25/11 Guantes"): pruebas. Si rinden mal, se apagan sin problema.
