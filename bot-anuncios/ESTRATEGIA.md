@@ -36,6 +36,16 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Ritmo de anuncios nuevos (02/12/2026, decisión del dueño transmitida por la Fábrica)
+- **4 anuncios nuevos por día**, subiendo de a poco hasta **10-15 por día** para tener volumen y escalar más rápido. Todos a la Madre, conjunto "ABIERTO".
+- Reglas del bot para ese ritmo (propuesta, a confirmar con el dueño):
+  - **Límite de Meta: 50 anuncios por conjunto.** Mantener como máximo ~20-25 activos: por cada tanda nueva, apagar los que ya no arrancaron.
+  - **Día 3 sin arrancar** (menos de ~$5.000 gastados): Meta no lo eligió → apagar para hacer lugar.
+  - **Primer control al llegar a ~$16.000** (1 costo por venta objetivo): sigue si tiene CTR ≥ 1,2% o algún carrito/venta.
+  - **Apagar a los ~$25.000 sin ventas**, o con 3+ ventas y retorno < 1,75 (regla de 5 días).
+  - **Ganador:** 3+ ventas con costo ≤ $14.000 → candidato a la campaña de escala con cost cap.
+  - Con 10-15 por día y $230k de presupuesto, muchos no van a recibir gasto: si pasa seguido, mostrarle al dueño los números (conjunto de testeo o más presupuesto), sin insistir.
+
 ## Recordatorios con fecha
 - **CS-20261202-regalo-01** dice "llega para las fiestas": **avisar al dueño en el reporte del 13/12 o 14/12** para pausarlo o cambiar el texto antes del ~15/12.
 
