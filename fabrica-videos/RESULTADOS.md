@@ -42,7 +42,7 @@ El bot solo ve los textos de AD01 y AD88, no los videos: si el dueño le pasa es
 Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). La tabla de arriba se empieza a llenar cuando estén activos.
 
 **Qué ángulo replicar (por prioridad):**
-1. **"Estafa total" / contra la aspiradora (AD01)**: AD01 retorno 3,44 en 5 días (venta $12.700) y AD97, con el mismo ángulo, $83.000 gastados, 6 ventas, retorno 2,65. **Es el ángulo que más confirma.** Más variantes con otros ganchos de "crítica que se da vuelta".
+1. **"Estafa total" / contra la aspiradora (AD01)**: AD01 retorno 3,44 en 5 días (venta $12.700). AD97 usa el mismo texto del anuncio (testimonial) y va $83.000, 6 ventas, retorno 2,65; su video no lo vi, así que no sé si repite el gancho "estafa total". **Es el ángulo con mejores números.** Más variantes con otros ganchos de "crítica que se da vuelta".
 2. **"Chau rollos adhesivos" + prueba social (AD07)**: retorno 6,2 con poco gasto ($34.000). Vale la pena 1-2 variantes: comparación contra el rodillo + "+4000 vendidos, 4,9★".
 3. **Regalo navideño (AD88)**: retorno 2,41, estable. Seguir con la versión CS-regalo hasta el ~15/12.
 4. **UGC + oferta primero (AD43)**: retorno 2,66, CTR 2,5% (el más alto). Sigue funcionando, pero el CTR viene bajando.
