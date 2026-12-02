@@ -37,6 +37,10 @@ ESTILOS = {
     # Subtítulos minimalistas (Poppins Medium blanca). "plano" = sombra suave; "caja" = fondo azul #1F3A5F semitransparente.
     "plano": "Style: Txt,Poppins Medium,46,&H00FFFFFF,&H00FFFFFF,&H96000000,&H96000000,0,0,0,0,100,100,0,0,1,0,2,5,60,60,0,1",
     "caja": "Style: Txt,Poppins Medium,46,&H00FFFFFF,&H00FFFFFF,&H5A5F3A1F,&H96000000,0,0,0,0,100,100,0,0,3,10,0,5,60,60,0,1",
+    # 02/12: el dueño pidió subtítulos chicos, al centro un poco abajo, sin bloques. Estos son los preferidos.
+    "mini": "Style: Txt,Poppins Medium,38,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0,0,1,1.2,1.5,5,70,70,0,1",
+    "mini-inter": "Style: Txt,Inter Medium,38,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0,0,1,1.2,1.5,5,70,70,0,1",
+    "mini-semibold": "Style: Txt,Poppins SemiBold,36,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0.5,0,1,1.2,1.5,5,70,70,0,1",
 }
 GANCHOS = {
     # Tipografías para el gancho (rotar entre tandas y anotar cuál funciona).
@@ -44,7 +48,45 @@ GANCHOS = {
     "poppins-extrabold": "Style: Hook,Poppins ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,0,3,8,60,60,230,1",
     "poppins-caja-azul": "Style: Hook,Poppins SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H005F3A1F,&H005F3A1F,0,0,0,0,100,100,0,0,3,14,0,8,60,60,230,1",
     "inter-light-grande": "Style: Hook,Inter Display Medium,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,-1,0,1,0,3,8,60,60,230,1",
+    # 02/12 minimalistas (se ubican con "altura" en el centro, no arriba: arriba va el cartel)
+    "inter-light": "Style: Hook,Inter Display Light,52,&H00FFFFFF,&H00FFFFFF,&H50000000,&H70000000,0,0,0,0,100,100,0,0,1,1.6,2.5,5,60,60,0,1",
+    "inter-semibold": "Style: Hook,Inter Display SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,-0.5,0,1,1,2,5,60,60,0,1",
+    "poppins-semibold": "Style: Hook,Poppins SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0,0,1,1,2,5,60,60,0,1",
+    "serif-italica": "Style: Hook,Caladea,56,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,1,0,0,100,100,0,0,1,1,2,5,60,60,0,1",
 }
+
+# Cartel fijo arriba, dentro de la zona segura de Reels (debajo del 14 % superior). Colores de marca, chico y prolijo.
+CARTELES = {
+    "celeste": {"fondo": (220, 230, 242, 235), "texto": (31, 58, 95, 255)},
+    "azul": {"fondo": (79, 124, 172, 235), "texto": (255, 255, 255, 255)},
+    "blanco": {"fondo": (255, 255, 255, 225), "texto": (31, 58, 95, 255)},
+    "azul-oscuro": {"fondo": (31, 58, 95, 215), "texto": (255, 255, 255, 255)},
+    "linea": {"fondo": None, "texto": (255, 255, 255, 255)},
+}
+
+
+def cartel_png(texto, estilo, destino, tam=24, y=200):
+    """PNG 720x1280 transparente con una píldora redondeada chica arriba al centro."""
+    from PIL import Image, ImageDraw, ImageFont
+    c = CARTELES[estilo]
+    font = ImageFont.truetype(os.path.join(FUENTES, "Poppins-SemiBold.ttf"), tam)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = d.textbbox((0, 0), texto, font=font)
+    tw, th = x1 - x0, y1 - y0
+    px, py = int(tam * 0.9), int(tam * 0.5)
+    bx0, by0 = (W - tw) // 2 - px, y - th // 2 - py
+    bx1, by1 = (W + tw) // 2 + px, y + th // 2 + py
+    if c["fondo"]:
+        d.rounded_rectangle([bx0, by0, bx1, by1], radius=(by1 - by0) // 2, fill=c["fondo"])
+    else:
+        sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sombra).text(((W - tw) // 2 - x0 + 1, y - th // 2 - y0 + 2), texto, font=font, fill=(0, 0, 0, 110))
+        img = Image.alpha_composite(img, sombra)
+        d = ImageDraw.Draw(img)
+        d.line([(W // 2 - tw // 4, by1 + 2), (W // 2 + tw // 4, by1 + 2)], fill=c["texto"], width=2)
+    d.text(((W - tw) // 2 - x0, y - th // 2 - y0), texto, font=font, fill=c["texto"])
+    img.save(destino)
 
 
 def sh(*cmd):
@@ -124,6 +166,14 @@ def armar_subtitulos(palabras, tramos, retraso, gap, desde, max_palabras=5):
             cur = []
     if cur:
         grupos.append(cur)
+    # no dejar una palabra sola en pantalla ("verdad", "tira"): se pega al grupo anterior si la frase seguía
+    unidos = []
+    for g in grupos:
+        if unidos and len(g) == 1 and unidos[-1][-1][2][-1:] not in ".?!" and len(unidos[-1]) <= max_palabras:
+            unidos[-1] = unidos[-1] + g
+        else:
+            unidos.append(g)
+    grupos = unidos
     lineas = []
     for i, g in enumerate(grupos):
         s, e = g[0][0], g[-1][1] + 0.15
@@ -207,7 +257,8 @@ def armar(receta_path):
     ass = os.path.join(tmp, "subs.ass")
     ev = []
     if gancho.get("texto"):
-        ev.append(f"Dialogue: 1,{ts(0)},{ts(gancho.get('hasta', 3.0))},Hook,,0,0,0,,{{\\fad(100,200)}}{gancho['texto']}")
+        pos = f"\\an5\\pos(360,{gancho['altura']})" if gancho.get("altura") else ""
+        ev.append(f"Dialogue: 1,{ts(0)},{ts(gancho.get('hasta', 3.0))},Hook,,0,0,0,,{{{pos}\\fad(100,200)}}{gancho['texto']}")
     for s, e, t in lineas:
         ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Txt,,0,0,0,,{{\\pos(360,{r.get('altura_subtitulos', 560)})\\fad(80,80)}}{t}")
     open(ass, "w", encoding="utf-8").write(
@@ -228,16 +279,34 @@ def armar(receta_path):
         fc.append(f"[1:v]format=rgba,fade=t=in:st={fin_contenido}:d=0.4:alpha=1[pl]")
         fc.append(f"{vlast}[pl]overlay=0:0:shortest=1:enable='gte(t,{fin_contenido})'[vo]")
         vlast = "[vo]"
-    vol = r.get("volumen_fondo", 0.12 if voz else 1.0)
+    cartel = r.get("cartel")
+    if cartel and cartel.get("texto"):
+        png = os.path.join(tmp, "cartel.png")
+        cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 200))
+        k = inputs.count("-i")
+        inputs += ["-loop", "1", "-i", png]
+        hasta = cartel.get("hasta", fin_contenido)
+        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={cartel.get('desde', 0)}:d=0.3:alpha=1[ct]")
+        fc.append(f"{vlast}[ct]overlay=0:0:shortest=1:enable='between(t,{cartel.get('desde', 0)},{hasta})'[vc]")
+        vlast = "[vc]"
+    # Audio: clip original (normalmente 0: la música de los clips puede tener derechos) + música propia bajita + voz
+    vol = r.get("volumen_fondo", 0.0 if r.get("musica") else (0.12 if voz else 1.0))
     fc.append(f"[0:a]volume={vol},apad[bg]")
+    mezcla = ["[bg]"]
+    mus = r.get("musica")
+    if mus:
+        k = inputs.count("-i")
+        inputs += ["-stream_loop", "-1", "-i", ruta(mus["src"])]
+        fc.append(f"[{k}:a]atrim={mus.get('desde', 0)},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
+                  f"loudnorm=I=-16,volume={mus.get('volumen', 0.10)},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.2, 0)}:d=1.2[mu]")
+        mezcla.append("[mu]")
     if voz_wav:
         k = inputs.count("-i")
         inputs += ["-i", voz_wav]
         ms = int(voz.get("retraso", 0.5) * 1000)
         fc.append(f"[{k}:a]adelay={ms}|{ms},aformat=channel_layouts=stereo[vz]")
-        fc.append("[bg][vz]amix=inputs=2:duration=first:normalize=0[a]")
-    else:
-        fc.append("[bg]anull[a]")
+        mezcla.append("[vz]")
+    fc.append("".join(mezcla) + f"amix=inputs={len(mezcla)}:duration=first:normalize=0[a]" if len(mezcla) > 1 else "[bg]anull[a]")
     sh("ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", vlast, "-map", "[a]",
        "-t", str(total), "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k",
        "-movflags", "+faststart", out)

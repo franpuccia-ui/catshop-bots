@@ -1,0 +1,98 @@
+{
+  "nombre": "CS-20261202-unboxing-01",
+  "clips": [
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 0.3,
+      "hasta": 3.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 10.0,
+      "hasta": 13.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 3.95,
+      "hasta": 5.15
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 13.0,
+      "hasta": 14.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 29.0,
+      "hasta": 31.6
+    }
+  ],
+  "voz": {
+    "src": "../voces/voz-20261202-unboxing.ogg",
+    "tramos": [
+      [
+        0.45,
+        12.6
+      ]
+    ],
+    "retraso": 0.3
+  },
+  "subtitulos": [
+    [
+      3.05,
+      4.75,
+      "parece demasiado bueno para ser verdad"
+    ],
+    [
+      4.9,
+      5.8,
+      "pero mirá"
+    ],
+    [
+      5.85,
+      7.05,
+      "una pasada por el sillón"
+    ],
+    [
+      7.1,
+      8.4,
+      "y el pelo sale en tira"
+    ],
+    [
+      8.45,
+      10.2,
+      "sin pegamento y sin repuesto"
+    ],
+    [
+      10.25,
+      11.3,
+      "entrá al link de abajo"
+    ],
+    [
+      11.35,
+      12.45,
+      "y pedí el tuyo"
+    ]
+  ],
+  "estilo": "mini",
+  "altura_subtitulos": 730,
+  "gancho": {
+    "texto": "¿sirve o es puro verso?",
+    "hasta": 2.85,
+    "tipografia": "inter-light",
+    "altura": 600
+  },
+  "cartel": {
+    "texto": "3 cuotas sin interés",
+    "estilo": "celeste",
+    "tam": 24,
+    "altura": 205
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}

@@ -47,3 +47,11 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 
 ## Reglas de testeo (del dueño)
 - **No subir dos variantes casi iguales del mismo video al mismo tiempo**: Meta las toma como el mismo anuncio. Del mismo material se sube UNA versión por tanda; las otras quedan de reserva para cuando se canse. La diversidad real viene de **material distinto** (otras tomas, otros ángulos: ropa, auto, cama, regalo).
+
+## Indicaciones del dueño (02/12/2026) — mandan sobre lo anterior
+- **Prolijo y minimalista siempre.** Nada de tipografías grandes ni bloques de texto. **No más cajas azules** detrás de los subtítulos (el estilo "caja" queda descartado). Sin naranja ni "Cat Shop Sale".
+- **Cartel arriba, dentro de la zona segura de Reels** (debajo del 14 % superior, ~y=200 en 720×1280): texto corto y visual tipo oferta ("3 cuotas sin interés"), como el sticker de sus ganadores pero prolijo: píldora chica con colores de marca (receta `cartel`: `celeste`, `blanco`, `azul`, `azul-oscuro` o `linea`). Solo datos reales.
+- **Subtítulos chiquitos, al centro y un poco abajo** (~y=730), como en sus anuncios. Estilos `mini`, `mini-inter`, `mini-semibold`.
+- **Gancho de texto:** se puede jugar con tipografías y frases, pero minimalista y acorde a la marca (`inter-light`, `inter-semibold`, `poppins-semibold`, `serif-italica`), al centro.
+- **Música de fondo bajita**: que la voz se escuche clara. El audio original de los clips va en 0 (puede tener música con derechos).
+- **Diversificar todo**: clips, audios, tipografías, carteles, música. No repetir la misma combinación.
