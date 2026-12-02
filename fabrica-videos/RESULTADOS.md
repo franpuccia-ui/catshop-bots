@@ -37,3 +37,15 @@ El bot solo ve los textos de AD01 y AD88, no los videos: si el dueño le pasa es
 **4. ¿Imágenes (estáticas o carrusel)?**
 - Desde marzo: **533 anuncios de video**, $66 M de gasto, retorno 3,91, venta a ~$12.200. **Imágenes: solo 2 (AD02 IMG), $12.000 de gasto y 0 ventas.** Prácticamente nunca se probaron.
 - **Recomendación:** foco en video. Como mucho **1 imagen o carrusel por semana** como prueba, no 1 por día.
+
+### 02/12/2026 — reporte de las 20 h
+Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). La tabla de arriba se empieza a llenar cuando estén activos.
+
+**Qué ángulo replicar (por prioridad):**
+1. **"Estafa total" / contra la aspiradora (AD01)**: AD01 retorno 3,44 en 5 días (venta $12.700) y AD97, con el mismo ángulo, $83.000 gastados, 6 ventas, retorno 2,65. **Es el ángulo que más confirma.** Más variantes con otros ganchos de "crítica que se da vuelta".
+2. **"Chau rollos adhesivos" + prueba social (AD07)**: retorno 6,2 con poco gasto ($34.000). Vale la pena 1-2 variantes: comparación contra el rodillo + "+4000 vendidos, 4,9★".
+3. **Regalo navideño (AD88)**: retorno 2,41, estable. Seguir con la versión CS-regalo hasta el ~15/12.
+4. **UGC + oferta primero (AD43)**: retorno 2,66, CTR 2,5% (el más alto). Sigue funcionando, pero el CTR viene bajando.
+
+**Ritmo:** 4 por día (decisión del dueño). Los que a los 3 días gastaron menos de ~$5.000 se apagan para hacer lugar; se juzgan a los ~$16.000-25.000 de gasto.
+
