@@ -10,3 +10,11 @@
 | clips/clip-005-ugc-chica-remera-negra-gato.mp4 (UGC contratado por el dueño, uso en anuncios confirmado 02/12) | 29,0 s | Chica con anteojos y remera negra: 0-3 muestra la cara gris a cámara · 3-8 remera con pelo, pasada · 9-10 cara de sorpresa · 13-16 "¿a dónde se fueron los pelos?" · 20-26 con su gato blanco y gris en brazos · 26-29 guante "aprobado" | 9-10 reacción de sorpresa · 20 chica con el gato (testimonio) · 0-1 guante a cámara | **Textos quemados en pantalla** ("Voy a poner a prueba…", "Aprobado ✅") y voz de IA en español neutro ("puedes", "camiseta"): usar sin su audio y tapar/recortar los textos o elegir tramos limpios. Sin usar. |
 | clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4 (UGC contratado por el dueño, uso en anuncios confirmado 02/12) | 27,8 s | Hombre con remera azul y gato persa blanco y gris en brazos, hablando a cámara (en indonesio) · 0-4 y 18-23 pasada sobre la remera de cerca · 4-7 tira de pelo en la cara gris | 8 hombre con el gato persa · 4-5 tira de pelo de cerca | Habla en indonesio: **no usar planos donde se le vea hablar** con nuestra voz encima (no coincide la boca); sí los planos de la remera y del guante. Sin textos. Sin usar. |
 | clips/clip-007-ugc-mama-gatuna-cama.mp4 (UGC contratado por el dueño, uso en anuncios confirmado 02/12) | 17,3 s | Cama con acolchado claro, mano con el guante: 0-3 las dos caras · 4-7 pasadas sobre la cama · 8-10 tira de pelo saliendo · 13-16 tira larga de pelo tirada con la mano | 8 tira de pelo · 0 guante en la mano | **Texto quemado arriba** ("La mejor compra que he hecho como mamá gatuna"): recortar la parte de arriba o taparlo. Encaja con el guion "cama". Sin usar. |
+
+## Banco libre (Pixabay, licencia libre para uso comercial; se bajan con `banco_libre.py bajar ID`, no están en git)
+| ID | Qué muestra | Usado en |
+|---|---|---|
+| 388472 | Manos intercambiando un regalo verde con moño rojo, árbol de Navidad y chimenea (apaisado, parece de estudio/IA) | CS-20261202-regalo-01 (arranque) |
+| 388457 | Manos atando el moño de un regalo, árbol de Navidad | CS-20261202-regalo-01 (cierre) |
+| 137613 | Gato negro bajo el árbol de Navidad, se lame (apaisado; gato a la izquierda: `foco_x` 0,15) | CS-20261202-regalo-01 |
+| 137615 | Gato negro bajo el árbol, muy oscuro | — (descartado por oscuro) |

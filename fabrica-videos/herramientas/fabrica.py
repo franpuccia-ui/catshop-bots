@@ -226,11 +226,11 @@ def armar(receta_path):
         inputs += ["-i", src]
         s, e = c.get("desde", 0), c.get("hasta", duracion(src))
         vel = c.get("velocidad", 1.0)
-        # zoom > 1 recorta (p. ej. para sacar textos quemados del clip); foco_y 0 = arriba, 0.5 = centro, 1 = abajo
-        z, fy = c.get("zoom", 1.0), c.get("foco_y", 0.5)
+        # zoom > 1 recorta (p. ej. para sacar textos quemados del clip); foco_y 0 = arriba, 0.5 = centro, 1 = abajo; foco_x igual en horizontal (clips apaisados)
+        z, fy, fx = c.get("zoom", 1.0), c.get("foco_y", 0.5), c.get("foco_x", 0.5)
         zw, zh = int(W * z) // 2 * 2, int(H * z) // 2 * 2
         fv.append(f"[{i}:v]trim={s}:{e},setpts=(PTS-STARTPTS)/{vel},scale={zw}:{zh}:force_original_aspect_ratio=increase,"
-                  f"crop={W}:{H}:(iw-{W})/2:(ih-{H})*{fy},setsar=1,fps={FPS}[v{i}]")
+                  f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy},setsar=1,fps={FPS}[v{i}]")
         if tiene_audio(src) and vel == 1.0:
             fa.append(f"[{i}:a]atrim={s}:{e},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo[a{i}]")
         else:

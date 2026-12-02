@@ -1,0 +1,131 @@
+{
+  "nombre": "CS-20261202-regalo-01",
+  "clips": [
+    {
+      "src": "../banco-libre/pixabay-388472.mp4",
+      "desde": 0.5,
+      "hasta": 2.1
+    },
+    {
+      "src": "../banco-libre/pixabay-137613.mp4",
+      "desde": 9.4,
+      "hasta": 10.3,
+      "foco_x": 0.15
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 7.2,
+      "hasta": 8.1
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 0.2,
+      "hasta": 3.0
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 0.0,
+      "hasta": 1.1
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 7.6,
+      "hasta": 9.9
+    },
+    {
+      "src": "../banco-libre/pixabay-388457.mp4",
+      "desde": 1.0,
+      "hasta": 3.4
+    }
+  ],
+  "voz": {
+    "src": "../voces/voz-20261202-regalo.ogg",
+    "tramos": [
+      [
+        0.1,
+        12.4
+      ],
+      [
+        15.0,
+        16.95
+      ]
+    ],
+    "retraso": 0.3,
+    "pausa_entre_tramos": 0.3
+  },
+  "estilo": "mini",
+  "altura_subtitulos": 730,
+  "subtitulos": [
+    [
+      0.35,
+      1.5,
+      "¿no sabés qué regalar?"
+    ],
+    [
+      1.6,
+      2.85,
+      "si tiene gato, esto"
+    ],
+    [
+      3.1,
+      4.3,
+      "mirá: jean lleno de pelo"
+    ],
+    [
+      4.6,
+      5.9,
+      "una pasada y queda limpio"
+    ],
+    [
+      6.3,
+      7.25,
+      "el buzo, lo mismo"
+    ],
+    [
+      7.4,
+      7.95,
+      "y el sillón"
+    ],
+    [
+      8.35,
+      10.0,
+      "funciona con estática, sin pegamento"
+    ],
+    [
+      10.35,
+      11.35,
+      "3 cuotas sin interés"
+    ],
+    [
+      11.4,
+      12.45,
+      "y envío a todo el país"
+    ],
+    [
+      12.95,
+      14.85,
+      "pedilo hoy y llega para las fiestas"
+    ]
+  ],
+  "cartel": {
+    "texto": "¿no sabés qué regalar?",
+    "estilo": "azul-oscuro",
+    "tam": 40,
+    "altura": 290,
+    "emoji": "🎁",
+    "tipo": "gancho",
+    "hasta": 3.0
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}
