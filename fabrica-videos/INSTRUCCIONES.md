@@ -35,6 +35,7 @@ El guante es una manopla que saca el pelo **con electricidad estática**: silló
 
 ## Reglas
 - **Nombres de archivo** = nombre del anuncio en Meta: `CS-AAAAMMDD-angulo-NN` (ej. `CS-20261201-satisfactorio-01`). El dueño sube el anuncio a Meta **con ese mismo nombre**, así el bot de anuncios puede decir cuál ganó.
+- **Diversificación creativa (prioridad del dueño, 02/12):** los clips se reutilizan todo lo que haga falta, pero ningún anuncio puede parecerse a otro ni arrancar igual. Ver la regla del 02/12 en `aprendizajes.md` y hacer el chequeo contra `REGISTRO.md` antes de cada tanda.
 - **Variedad creativa real:** en una misma tanda, nunca dos anuncios con la misma toma de arranque ni el mismo ángulo. Variantes del mismo material quedan de reserva para cuando el anuncio se canse.
 - **Material:** solo propio del dueño o de su proveedor con permiso. Los videos de otras marcas o creadores son solo referencia (`REFERENCIAS.md`), no se usan, ni tapando logos.
 - **Voz:** la del dueño (grabaciones tipo audio de WhatsApp) o, si un día paga ElevenLabs Starter, Valeria, Malena o Tomás. Siempre bien argentina.
