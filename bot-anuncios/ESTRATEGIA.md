@@ -28,7 +28,7 @@
 
 **Diagnóstico del bot:** la Madre no está "rota". Hizo $9-12k por venta en sep-oct gastando hasta ~$250k/día. Se encareció por (1) escalarla a $450-720k, (2) creativos cansados (CTR de 2,3% a 1,5%) y (3) CPM de noviembre +50% (Black Friday). Diciembre sigue caro hasta Navidad; enero suele abaratar.
 
-**Propuesta del bot (pendiente de aprobación del dueño):**
+**Plan aprobado por el dueño (01/12/2026):** la campaña de escala con cost cap se arma **cuando el costo por venta de 3 días de la Madre llegue a ~$14.000**. El bot avisa en el reporte cuando se cumpla.
 1. **Fase 1 — recuperar la Madre (próximos ~7 días):** Madre fija en $230k, creativos nuevos de la fábrica, poda con la regla de 5 días. Objetivo: costo por venta de 3 días ≤ $14.000.
 2. **Fase 2 — campaña de escala con cost cap:** una CBO nueva con los ganadores (AD01, AD43, AD88 y los que vayan saliendo), **mismo ID de publicación**, **cost cap de ~$13.000** (deja ~$9.000 por pedido). Presupuesto amplio (~$100-150k): con cost cap Meta gasta solo si consigue ventas a ese costo.
    - **Cost cap y no tope de retorno:** el 2º guante suma muy poca ganancia (~$1.200), así que la ganancia por pedido es casi fija → controlar el **costo por venta** protege mejor el margen que controlar el retorno.
