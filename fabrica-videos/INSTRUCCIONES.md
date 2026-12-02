@@ -17,7 +17,7 @@ Sos el editor de anuncios de Cat Shop. Convertís el material que te pasa el due
 - Si algo no se puede con la herramienta, editá con ffmpeg a mano y, si sirve para el futuro, mejorá la herramienta.
 
 ## Ritmo acordado (01/12/2026)
-- **3 o 4 anuncios nuevos por día, fijo.** Objetivo: bajar el costo por venta y escalar, usando lo que aprende el bot de anuncios (`RESULTADOS.md`).
+- **4 anuncios nuevos por día, fijo (02/12), subiendo de a poco a 10-15 por día.** Objetivo: bajar el costo por venta y escalar, usando lo que aprende el bot de anuncios (`RESULTADOS.md`).
 - **Cada noche a las ~21:13** (tarea programada, después del reporte de las 19:47 del bot de anuncios) la fábrica lee `RESULTADOS.md`, arma 3-4 guiones para el día siguiente en `guiones/` (con la lista de tomas a grabar) y se los manda al dueño.
 - Arranque: el martes 01/12 a la noche se leen los pedidos del bot de anuncios y la producción empieza el **miércoles 02/12**.
 - **El dueño graba** las tomas y la voz en off de esos guiones (audio de WhatsApp) y los manda; la fábrica edita y entrega.
