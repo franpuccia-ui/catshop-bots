@@ -5,7 +5,7 @@
 | — | Guante Quitapelos | — | ✅ validado (producto principal) | — | ~1.200 pedidos/mes, ROAS ~2,1-2,5, CPA ~$11-17k |
 | — | Cepillo a Vapor | — | upsell | — | 11,6% de los pedidos lo suman |
 | — | X2 Huellitas lavarropas | — | upsell | — | 5,1% de los pedidos |
-| — | Contenedor plegable | — | vendido antes | — | Julio 2026: ticket ~$61k, CPA ~$8.700 (con el guante en la mezcla) |
+| 02/12/2026 | Contenedor plegable | 8 | propuesto para reactivar | [análisis](fichas/2026-12-02-contenedor-reactivacion.md) | 1.183 pedidos (abr-nov). Costo $19.975. Se frenó por AD03 cansado + CPM alto; bajarlo a $46.990 achicó la ganancia sin mejorar el costo por venta |
 | — | Pelota inteligente, rascador, alfombra, cama cueva, dona | — | en catálogo | — | ventas bajas; costos sin cargar |
 | 02/12/2026 | Alfombra rascadora autoadhesiva (sillón) | 8 | propuesto — **recomendado para el primer test** | [ficha](fichas/2026-12-02-alfombra-rascadora-sillon.md) | Idea del dueño. Falta el costo de China |
 | 02/12/2026 | Sticks de Matatabi | 7 (upsell) | propuesto como upsell | [ficha](fichas/2026-12-02-sticks-matatabi.md) | Idea del dueño (Mascotillas lo vende bien). Ojo con SENASA si se importa |
