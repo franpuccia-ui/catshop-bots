@@ -158,5 +158,10 @@
     "hasta": 3.0
   },
   "volumen_fondo": 0.0,
-  "placa": true
+  "placa": true,
+  "musica": {
+    "src": "../musica/tema-03-lofi-tokyo-zephiramusic-604786.mp3",
+    "desde": 25,
+    "volumen": 0.2
+  }
 }

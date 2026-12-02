@@ -127,5 +127,10 @@
     "hasta": 3.0
   },
   "volumen_fondo": 0.0,
-  "placa": true
+  "placa": true,
+  "musica": {
+    "src": "../musica/tema-01-happy-gr0za-569345.mp3",
+    "desde": 0,
+    "volumen": 0.2
+  }
 }

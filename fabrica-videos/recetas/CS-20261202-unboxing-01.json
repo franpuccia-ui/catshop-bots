@@ -99,5 +99,10 @@
     "emoji": "🤔"
   },
   "volumen_fondo": 0.0,
-  "placa": true
+  "placa": true,
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 5,
+    "volumen": 0.2
+  }
 }

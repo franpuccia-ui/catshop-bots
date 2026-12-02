@@ -143,5 +143,10 @@
     "emoji": "😩"
   },
   "volumen_fondo": 0.0,
-  "placa": true
+  "placa": true,
+  "musica": {
+    "src": "../musica/tema-04-lofi-midnight-alexmorgan-568164.mp3",
+    "desde": 10,
+    "volumen": 0.2
+  }
 }

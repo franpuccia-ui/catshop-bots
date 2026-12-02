@@ -324,7 +324,7 @@ def armar(receta_path):
         k = inputs.count("-i")
         inputs += ["-stream_loop", "-1", "-i", ruta(mus["src"])]
         fc.append(f"[{k}:a]atrim={mus.get('desde', 0)},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
-                  f"loudnorm=I=-16,volume={mus.get('volumen', 0.10)},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.2, 0)}:d=1.2[mu]")
+                  f"loudnorm=I=-16,volume={mus.get('volumen', 0.2)},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.2, 0)}:d=1.2[mu]")
         mezcla.append("[mu]")
     if voz_wav:
         k = inputs.count("-i")
