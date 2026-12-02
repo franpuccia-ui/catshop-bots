@@ -1,0 +1,147 @@
+{
+  "nombre": "CS-20261202-testimonio-01",
+  "clips": [
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 13.0,
+      "hasta": 16.1,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 7.5,
+      "hasta": 9.7
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 13.0,
+      "hasta": 14.3
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 0.0,
+      "hasta": 1.1
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 0.0,
+      "hasta": 1.3
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 4.0,
+      "hasta": 4.6
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.7
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 7.5,
+      "hasta": 8.2
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 16.5,
+      "hasta": 17.2
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.5,
+      "hasta": 7.3
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 29.6,
+      "hasta": 31.7
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.2,
+      "hasta": 7.6,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    }
+  ],
+  "voz": {
+    "src": "../voces/voz-20261202-testimonio.ogg",
+    "tramos": [
+      [
+        0.4,
+        17.75
+      ]
+    ],
+    "retraso": 0.3
+  },
+  "estilo": "mini-inter",
+  "altura_subtitulos": 730,
+  "subtitulos": [
+    [
+      0.35,
+      1.2,
+      "te soy sincero"
+    ],
+    [
+      1.2,
+      2.95,
+      "no esperaba que juntara tanto pelo"
+    ],
+    [
+      3.1,
+      4.25,
+      "estaba harto de los pelos"
+    ],
+    [
+      4.25,
+      5.25,
+      "del gato en el sillón"
+    ],
+    [
+      5.45,
+      7.4,
+      "probé el rollito, la aspiradora… nada"
+    ],
+    [
+      7.75,
+      9.4,
+      "paso esto una vez y mirá"
+    ],
+    [
+      9.65,
+      11.1,
+      "lo uso en el sillón, en la ropa"
+    ],
+    [
+      11.1,
+      12.3,
+      "en las mantas y en el auto"
+    ],
+    [
+      12.5,
+      14.4,
+      "y no se gasta: lo limpiás y listo"
+    ],
+    [
+      14.8,
+      16.2,
+      "está en 3 cuotas sin interés"
+    ],
+    [
+      16.25,
+      17.6,
+      "te dejo el link acá abajo"
+    ]
+  ],
+  "cartel": {
+    "texto": "harto de los pelos",
+    "estilo": "blanco",
+    "tam": 40,
+    "altura": 290,
+    "emoji": "😩"
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}

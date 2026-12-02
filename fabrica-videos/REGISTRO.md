@@ -9,3 +9,4 @@ Nota: los dos primeros y el tercero comparten material y toma de arranque → **
 
 Desde el 01/12/2026 los anuncios se nombran `CS-AAAAMMDD-angulo-NN` y se suben a Meta con ese mismo nombre.
 | 02/12/2026 | CS-20261202-unboxing-01 (prueba, falta OK del dueño) | clip-004, clip-002 (proveedor) | Guante presentado en las manos, cara gris (clip-004 0,3 s) | Unboxing / oferta primero (estilo AD43) | Dueño (voz-20261202-unboxing) | Píldora celeste arriba "¿sirve o es puro verso?" + 🤔 (Poppins SemiBold 40) | mini (y=730) · sin música todavía |
+| 02/12/2026 | CS-20261202-testimonio-01 | clip-007 (UGC), clip-002, clip-001, clip-006, clip-003 | Mano tirando la tira de pelo del guante sobre la cama (clip-007 13 s, recortado para sacar el texto quemado) | Testimonio en primera persona (estilo AD01) | Dueño (voz-20261202-testimonio) | Píldora blanca "harto de los pelos" + 😩 | mini-inter (y=730) · sin música todavía |
