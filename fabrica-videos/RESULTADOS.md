@@ -4,6 +4,10 @@ El bot de anuncios actualiza esta tabla en su reporte nocturno con los anuncios 
 
 | Anuncio | Ángulo | Días activo | Gasto | Compras | Retorno | CTR | Veredicto |
 |---|---|---|---|---|---|---|---|
+| CS-20261202-noloscompres-01 | crítica que se da vuelta | 1 | $33.300 | 0 | 0 | 0,96% | ❌ apagar (pasó $25k sin ventas; 1 carrito, 2 pagos iniciados) |
+| CS-20261202-testimonio-01 | testimonio 1ª persona | 1 | $20.600 | 0 | 0 | 0,89% | ⏳ en prueba (4 carritos, buena señal) |
+| CS-20261202-regalo-01 | regalo de Navidad | 1 | $4.400 | 0 | 0 | 2,44% | ⏳ en prueba (CTR muy bueno) |
+| CS-20261202-unboxing-01 | UGC + oferta primero | 1 | $4.600 | 0 | 0 | 0,56% | ⏳ en prueba (CTR bajo) |
 
 ## Pedidos del bot de anuncios a la fábrica
 (Ej.: "el ángulo auto viene ganando, hacer 2 más con material distinto"; "CS-...-01 se cansó (frecuencia 2,8), renovar gancho".)
@@ -48,4 +52,8 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 4. **UGC + oferta primero (AD43)**: retorno 2,66, CTR 2,5% (el más alto). Sigue funcionando, pero el CTR viene bajando.
 
 **Ritmo:** 4 por día (decisión del dueño). Los que no gastan **no se apagan** (decisión del dueño 03/12); si el conjunto se llena, se crea uno nuevo en la Madre. Se juzgan a los ~$16.000-25.000 de gasto.
+
+### 03/12/2026 — reporte de las 20 h
+- Primer día de la tanda 02/12: **ninguna venta todavía**. Señales: **regalo** engancha (CTR 2,44%, el doble que la cuenta) → si mantiene, hacer más versiones de regalo antes del 15/12. **Testimonio** genera carritos pero el CTR es bajo → probar otro gancho/primer plano. **Noloscompres** no funcionó en esta versión (CTR 0,96%, $33k sin ventas). **Unboxing** con CTR 0,56%: el gancho no frena el scroll.
+- Lo que sigue ganando en la cuenta: **AD01** (retorno 3,79, venta $11.100) y **AD43** (3,37). Prioridad para la próxima tanda: variantes cercanas a AD01 (mismo estilo de clips y voz, otro gancho) y más de regalo.
 
