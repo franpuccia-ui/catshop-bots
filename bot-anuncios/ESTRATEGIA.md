@@ -36,6 +36,13 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Escalar la Madre (decisión del dueño, 03/12/2026)
+- Si el retorno acompaña y se siguen subiendo anuncios nuevos, **se escala la Madre en los próximos días**.
+- Cómo lo recomienda el bot: **+20% por vez** ($230k → $276k → $330k), solo si el retorno de 3 días es ≥ 2,6 y la venta ≤ ~$14.000, y la **ganancia real del día (Tiendanube − Meta) no baja**. Esperar 2 días entre subidas para ver el efecto.
+- **Zona de cuidado: más de ~$300k/día** (en oct-nov la venta se disparó al pasar ese nivel). Ahí subir más despacio.
+- Si al subir el retorno de 3 días cae por debajo de 2,3 o la ganancia real cae 2 días seguidos: volver al presupuesto anterior.
+- La campaña de escala con cost cap sigue en pie (cuando la venta de 3 días llegue a ~$14.000): las dos vías se complementan.
+
 ## Ritmo de anuncios nuevos (02/12/2026, decisión del dueño transmitida por la Fábrica)
 - **4 anuncios nuevos por día**, subiendo de a poco hasta **10-15 por día** para tener volumen y escalar más rápido. Todos a la Madre, conjunto "ABIERTO".
 - Reglas del bot para ese ritmo (propuesta, a confirmar con el dueño):
