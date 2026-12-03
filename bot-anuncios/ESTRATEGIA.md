@@ -61,6 +61,7 @@
   - **Máximo 25-30 anuncios activos por conjunto (decisión del dueño 03/12/2026).** Al llegar a ese número, **se crea un conjunto nuevo dentro de la Madre** y los anuncios nuevos van ahí. El bot avisa en el reporte cuando un conjunto llegue a ~25 activos. Al 03/12, "ABIERTO" tiene 19 activos.
   - Motivo del dueño: un anuncio que hoy no gasta puede recibir presupuesto más adelante, si Meta le ve oportunidad, y vender.
   - **Primer control al llegar a ~$16.000** (1 costo por venta objetivo): sigue si tiene CTR ≥ 1,2% o algún carrito/venta.
+  - **Mínimo 2 días completos antes de apagar un anuncio nuevo** (decisión del dueño 03/12/2026), aunque haya pasado los ~$25.000: el primer día Meta todavía busca público. Si al segundo día sigue sin vender, ahí se apaga.
   - **Apagar a los ~$25.000 sin ventas**, o con 3+ ventas y retorno < 1,75 (regla de 5 días).
   - **Ganador:** 3+ ventas con costo ≤ $14.000 → candidato a la campaña de escala con cost cap.
   - Con 10-15 por día y $230k de presupuesto, muchos no van a recibir gasto: si pasa seguido, mostrarle al dueño los números (conjunto de testeo o más presupuesto), sin insistir.

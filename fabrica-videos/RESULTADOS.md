@@ -4,7 +4,7 @@ El bot de anuncios actualiza esta tabla en su reporte nocturno con los anuncios 
 
 | Anuncio | Ángulo | Días activo | Gasto | Compras | Retorno | CTR | Veredicto |
 |---|---|---|---|---|---|---|---|
-| CS-20261202-noloscompres-01 | crítica que se da vuelta | 1 | $33.300 | 0 | 0 | 0,96% | ❌ apagar (pasó $25k sin ventas; 1 carrito, 2 pagos iniciados) |
+| CS-20261202-noloscompres-01 | crítica que se da vuelta | 1 | $33.300 | 0 | 0 | 0,96% | ⏳ en prueba: el dueño le da 1 día más (2 pagos iniciados). Si el 04/12 no vende, se apaga |
 | CS-20261202-testimonio-01 | testimonio 1ª persona | 1 | $20.600 | 0 | 0 | 0,89% | ⏳ en prueba (4 carritos, buena señal) |
 | CS-20261202-regalo-01 | regalo de Navidad | 1 | $4.400 | 0 | 0 | 2,44% | ⏳ en prueba (CTR muy bueno) |
 | CS-20261202-unboxing-01 | UGC + oferta primero | 1 | $4.600 | 0 | 0 | 0,56% | ⏳ en prueba (CTR bajo) |
