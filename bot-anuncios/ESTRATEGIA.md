@@ -37,6 +37,7 @@
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
 ## Cambios del 03/12/2026
+- **Ritmo nuevo: tandas de anuncios día por medio** (no 4 por día). El 03/12 no se sube nada; la próxima tanda se sube el 04/12 a la noche para arrancar el 05/12. Avisado a la Fábrica.
 - El dueño apaga **AD96** (~$68k gastados, 2 ventas, retorno ~1,1).
 - Dato: agregar anuncios a la Madre **no reinicia el aprendizaje** (último cambio importante del conjunto: 11/11; estado "aprendizaje completo"). El costo real es que cada anuncio nuevo se lleva presupuesto los primeros días (el 03/12 los 4 CS- se llevaron 29% del gasto hasta las 15 h).
 - Propuesta del bot, pendiente: próximo conjunto = **"NUEVOS" dentro de la Madre con tope de gasto diario (~$40-50k)** para los anuncios nuevos; los ganadores pasan al conjunto principal con el mismo ID de publicación. No duplicar la Madre.
