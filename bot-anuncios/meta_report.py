@@ -84,6 +84,23 @@ def main():
     today = datetime.now(ART).date()
     data = {"fecha": str(today), "cuenta": ACT}
 
+    # Alertas de entrega: cuenta frenada (pago, bloqueo) u horas recientes sin gasto.
+    alertas = []
+    try:
+        cta = json.load(urllib.request.urlopen(f"{BASE}/{ACT}?fields=account_status,disable_reason", timeout=60))
+        if cta.get("account_status") != 1:
+            alertas.append(f"CUENTA NO ACTIVA (estado {cta.get('account_status')}, motivo {cta.get('disable_reason')}): revisar pago en Meta.")
+    except Exception as e:  # no frenar el reporte por esto
+        alertas.append(f"No se pudo leer el estado de la cuenta: {e}")
+    horas = get(f"{ACT}/insights", date_preset="today", fields="spend",
+                breakdowns="hourly_stats_aggregated_by_advertiser_time_zone")
+    gasto_hora = {int(h["hourly_stats_aggregated_by_advertiser_time_zone"][:2]): float(h["spend"]) for h in horas}
+    ahora = datetime.now(ART).hour
+    sin_gasto = [h for h in range(max(7, ahora - 4), ahora) if gasto_hora.get(h, 0) < 100]
+    if len(sin_gasto) >= 2:
+        alertas.append(f"Sin gasto entre las {sin_gasto[0]}:00 y las {sin_gasto[-1] + 1}:00: ¿anuncios frenados (pago, rechazo, presupuesto)?")
+    data["alertas"] = alertas
+
     data["hoy_parcial"] = metrics((get(f"{ACT}/insights", date_preset="today", fields=FIELDS) or [{}])[0])
     data["ayer"] = [metrics(r) for r in get(f"{ACT}/insights", date_preset="yesterday", fields=FIELDS)] or [metrics({})]
     data["ult_7d"] = metrics((get(f"{ACT}/insights", date_preset="last_7d", fields=FIELDS) or [{}])[0])
@@ -151,6 +168,7 @@ def render(d, c):
         return f"{(new - old) / old * 100:+.0f}%" if old else "n/d"
 
     L = [f"# Datos Meta Ads — {d['fecha']}", "",
+         *([f"⚠️ {a}" for a in d.get("alertas", [])] + ([""] if d.get("alertas") else [])),
          f"Criterios: ROAS equilibrio {c['roas_equilibrio']} · objetivo {c['roas_objetivo']} · escalar {c['roas_escalar']} · CPA objetivo {money(c['cpa_objetivo'])}", "",
          "| | Hoy (parcial) | Ayer | Últ. 7 días | 7 días anteriores | Cambio 7d |", "|---|---|---|---|---|---|"]
     for k, lab, f in [("gasto", "Gasto", money), ("compras", "Compras", str), ("facturacion", "Facturación", money),
