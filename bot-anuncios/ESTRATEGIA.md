@@ -36,6 +36,11 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Cambios del 03/12/2026
+- El dueño apaga **AD96** (~$68k gastados, 2 ventas, retorno ~1,1).
+- Dato: agregar anuncios a la Madre **no reinicia el aprendizaje** (último cambio importante del conjunto: 11/11; estado "aprendizaje completo"). El costo real es que cada anuncio nuevo se lleva presupuesto los primeros días (el 03/12 los 4 CS- se llevaron 29% del gasto hasta las 15 h).
+- Propuesta del bot, pendiente: próximo conjunto = **"NUEVOS" dentro de la Madre con tope de gasto diario (~$40-50k)** para los anuncios nuevos; los ganadores pasan al conjunto principal con el mismo ID de publicación. No duplicar la Madre.
+
 ## Escalar la Madre (decisión del dueño, 03/12/2026)
 - Si el retorno acompaña y se siguen subiendo anuncios nuevos, **se escala la Madre en los próximos días**.
 - Cómo lo recomienda el bot: **+20% por vez** ($230k → $276k → $330k), solo si el retorno de 3 días es ≥ 2,6 y la venta ≤ ~$14.000, y la **ganancia real del día (Tiendanube − Meta) no baja**. Esperar 2 días entre subidas para ver el efecto.
