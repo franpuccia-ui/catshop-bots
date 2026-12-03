@@ -11,7 +11,12 @@
 
 ## Prioridades del dueño (1/12/2026)
 - **Los anuncios son hoy la pata más importante del negocio.** El bot tiene que estar muy atento, ser eficaz y **dialogar mucho con la Fábrica de videos** (pedidos concretos en `fabrica-videos/RESULTADOS.md` cada noche).
-- **Esta semana: ver TikTok Ads** como segunda fuente de tráfico, para no depender solo de Meta y compensar los días malos. Pendiente: definir presupuesto de prueba, conectar la API de TikTok Ads (solo lectura) y reutilizar los videos verticales de la fábrica.
+- **TikTok Ads: arranca la semana del 07/12/2026 (decisión del dueño 03/12).** Prueba controlada de 14 días:
+  1. Instalar el píxel de TikTok en Tiendanube (app oficial) para registrar compras.
+  2. Una campaña de conversiones (compra), **$30-50k/día**, 5-8 videos estilo nativo (adaptaciones de AD01, AD07 y regalo navideño).
+  3. No tocar la primera semana.
+  4. Éxito = suben los pedidos totales en Tiendanube sin que baje el retorno de Meta, y venta según TikTok < ~$18.000 (TikTok atribuye de más por visualización).
+  - Acceso del bot: pedir lectura de la API de TikTok Ads (requiere app de desarrollador; tarda días). Mientras, el dueño pasa capturas o exportaciones.
 - Más adelante se les pone nombre a los bots.
 
 ## Meta de ganancia y plan de escala con cost cap (01/12/2026)
