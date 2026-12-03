@@ -47,5 +47,5 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 3. **Regalo navideño (AD88)**: retorno 2,41, estable. Seguir con la versión CS-regalo hasta el ~15/12.
 4. **UGC + oferta primero (AD43)**: retorno 2,66, CTR 2,5% (el más alto). Sigue funcionando, pero el CTR viene bajando.
 
-**Ritmo:** 4 por día (decisión del dueño). Los que a los 3 días gastaron menos de ~$5.000 se apagan para hacer lugar; se juzgan a los ~$16.000-25.000 de gasto.
+**Ritmo:** 4 por día (decisión del dueño). Los que no gastan **no se apagan** (decisión del dueño 03/12); si el conjunto se llena, se crea uno nuevo en la Madre. Se juzgan a los ~$16.000-25.000 de gasto.
 
