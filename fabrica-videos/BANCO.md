@@ -18,3 +18,4 @@
 | 388457 | Manos atando el moño de un regalo, árbol de Navidad | CS-20261202-regalo-01 (cierre) |
 | 137613 | Gato negro bajo el árbol de Navidad, se lame (apaisado; gato a la izquierda: `foco_x` 0,15) | CS-20261202-regalo-01 |
 | 137615 | Gato negro bajo el árbol, muy oscuro | — (descartado por oscuro) |
+| 326954 | Caja de regalo negra con moño dorado que se abre (la tapa sale volando 2,4-4,6 s; después vuelve a empezar) | CS-20261204-regalo-02 (arranque) |

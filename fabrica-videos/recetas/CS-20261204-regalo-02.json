@@ -1,0 +1,62 @@
+{
+  "nombre": "CS-20261204-regalo-02",
+  "clips": [
+    {
+      "src": "../banco-libre/pixabay-326954.mp4",
+      "desde": 2.4,
+      "hasta": 4.6
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 0.3,
+      "hasta": 1.2
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 0.0,
+      "hasta": 3.6
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 11.0,
+      "hasta": 14.5
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 7.6,
+      "hasta": 9.4
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 32.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.5
+    }
+  ],
+  "cartel": {
+    "texto": "regalo ideal si tenés gato",
+    "estilo": "blanco",
+    "tam": 38,
+    "altura": 290,
+    "emoji": "🐈",
+    "tipo": "gancho",
+    "hasta": 3.0
+  },
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 5,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 17.5
+}
