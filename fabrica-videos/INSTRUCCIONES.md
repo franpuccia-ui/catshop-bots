@@ -24,6 +24,12 @@ Sos el editor de anuncios de Cat Shop. Convertís el material que te pasa el due
 - **El dueño graba** las tomas y la voz en off de esos guiones (audio de WhatsApp) y los manda; la fábrica edita y entrega.
 - El dueño también hace anuncios con material de la competencia por su cuenta: la fábrica **no** los edita (ver Reglas → Material).
 
+## Prioridades vigentes (04/12/2026)
+- **Plan B de marca (alta):** rehacer AD01, AD43 y AD88 con el guante Cat Shop (ver `guiones/plan-b-marca.md`).
+- Los anuncios nuevos van a un conjunto "NUEVOS" con tope diario; el volumen crece con el presupuesto (hoy 4 cada 2 días: 2 réplicas del dueño + 2 de la fábrica).
+- **Oferta sin cambios:** no usar precios ni packs distintos a los actuales.
+- Diagnóstico de la tanda 02/12: 3 de 4 con CTR < 1% → **los primeros 3 s tienen que frenar el scroll**: arrancar con la imagen más fuerte en movimiento (tira de pelo, pasada sobre ropa llena de pelo), voz desde el segundo 0.
+
 ## Producto (en palabras del dueño)
 El guante es una manopla que saca el pelo **con electricidad estática**: sillón, auto, ropa, sábanas, de todos lados.
 
