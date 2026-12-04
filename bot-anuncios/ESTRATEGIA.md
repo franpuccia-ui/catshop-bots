@@ -41,6 +41,9 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Cambios del 04/12/2026 (noche)
+- Tanda 04/12 (5/12 AD99, CS-20261204-arrepentido-01, CS-20261204-amigoinvisible-01) subida a **"ABIERTO"** (el dueño se olvidó del conjunto "NUEVOS"). "ABIERTO" queda con 23 activos. **La próxima tanda va sí o sí a "NUEVOS" con tope.** CS-20261202-testimonio-01 apagado.
+
 ## Cambios del 04/12/2026
 - El dueño apaga **CS-20261202-noloscompres-01** a la mañana de su 2º día: $72.900 gastados, 0 ventas (12 carritos, 4 pagos iniciados); a las 9:40 se llevaba el 44% del gasto del día.
 - **Aprobado por el dueño (04/12):** (1) el volumen de anuncios nuevos crece al ritmo del presupuesto (hoy 4 cada 2 días; no 10-15 por día con $230k) y **la próxima tanda va a un conjunto "NUEVOS" dentro de la Madre con tope de gasto diario (~$40-50k)**; los ganadores pasan a "ABIERTO" con el mismo ID de publicación. (2) **Plan B de marca:** la Fábrica graba versiones de AD43, AD88 y AD01 con el guante Cat Shop (misma estructura y gancho) por si un competidor reclama por las marcas ajenas.
