@@ -43,6 +43,8 @@
 
 ## Cambios del 04/12/2026
 - El dueño apaga **CS-20261202-noloscompres-01** a la mañana de su 2º día: $72.900 gastados, 0 ventas (12 carritos, 4 pagos iniciados); a las 9:40 se llevaba el 44% del gasto del día.
+- **Tandas mixtas (decisión del dueño):** cada tanda = **2 réplicas hechas por el dueño** (copiadas de la competencia) + **2 de la Fábrica** (variantes de ganadores + algo de diversificación). Primera tanda mixta: 04/12 a la noche.
+- **Comparación de fuentes por 2 semanas (hasta ~18/12):** en el reporte, "réplicas del dueño" vs. "Fábrica (CS-)": cantidad de anuncios, ganadores, costo por venta, CTR. Si tras ~12-15 anuncios de la Fábrica no gana ninguno, se replantea. Referencia: de las réplicas del 22/11 al 01/12 ganaron ~2-4 de ~12.
 - Para revisar: el paso pago iniciado → compra cayó a 45% el 03/12 (antes 55-81%). Pedido al dueño: compra de prueba para descartar un problema en el pago o en el botón nuevo del carrito.
 
 ## Cambios del 03/12/2026
