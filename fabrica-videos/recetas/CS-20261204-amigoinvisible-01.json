@@ -1,0 +1,136 @@
+{
+  "nombre": "CS-20261204-amigoinvisible-01",
+  "clips": [
+    {
+      "src": "../banco-libre/pixabay-326954.mp4",
+      "desde": 2.4,
+      "hasta": 4.6
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 7.6,
+      "hasta": 8.9
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 0.0,
+      "hasta": 0.9
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 26.2,
+      "hasta": 27.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 1.0,
+      "hasta": 2.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.5,
+      "hasta": 7.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.3
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 13.0,
+      "hasta": 15.2,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../banco-libre/pixabay-143884.mp4",
+      "desde": 1.0,
+      "hasta": 3.2
+    }
+  ],
+  "voz": {
+    "src": "../voces/voz-20261204-amigoinvisible.ogg",
+    "tramos": [
+      [
+        0.4,
+        10.6
+      ],
+      [
+        13.05,
+        15.05
+      ],
+      [
+        15.3,
+        16.85
+      ]
+    ],
+    "retraso": 0.2,
+    "pausa_entre_tramos": 0.25
+  },
+  "estilo": "mini-semibold",
+  "altura_subtitulos": 730,
+  "subtitulos": [
+    [
+      0.3,
+      2.35,
+      "¿te tocó amigo invisible y no sabés qué regalar?"
+    ],
+    [
+      2.5,
+      4.6,
+      "si tiene perro o gato, regalale esto"
+    ],
+    [
+      4.9,
+      6.4,
+      "un guante que saca el pelo del sillón"
+    ],
+    [
+      6.45,
+      8.1,
+      "de la ropa y del auto en una sola pasada"
+    ],
+    [
+      8.4,
+      10.4,
+      "es de esos regalos que se usan todos los días"
+    ],
+    [
+      10.65,
+      11.65,
+      "3 cuotas sin interés"
+    ],
+    [
+      11.7,
+      12.6,
+      "y te llega en unos días"
+    ],
+    [
+      12.9,
+      14.5,
+      "pedilo hoy en la tienda de Cat Shop"
+    ]
+  ],
+  "cartel": {
+    "texto": "¿amigo invisible?",
+    "estilo": "celeste",
+    "tam": 40,
+    "altura": 290,
+    "emoji": "🎄",
+    "tipo": "gancho",
+    "hasta": 3.0
+  },
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 40,
+    "volumen": 0.2
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}

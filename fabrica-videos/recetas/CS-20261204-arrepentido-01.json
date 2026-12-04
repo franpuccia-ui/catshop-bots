@@ -1,0 +1,167 @@
+{
+  "nombre": "CS-20261204-arrepentido-01",
+  "clips": [
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 0.0,
+      "hasta": 1.9
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.0
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 5.0,
+      "hasta": 6.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 16.0,
+      "hasta": 17.1
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 10.0,
+      "hasta": 11.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 12.0,
+      "hasta": 13.2
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 4.0,
+      "hasta": 5.1
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 29.6,
+      "hasta": 31.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 11.5,
+      "hasta": 12.4
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.45
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 18.5,
+      "hasta": 18.95
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.5,
+      "hasta": 4.95,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 7.0,
+      "hasta": 7.45
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 7.6,
+      "hasta": 9.4
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 31.5
+    }
+  ],
+  "voz": {
+    "src": "../voces/voz-20261204-arrepentido.ogg",
+    "tramos": [
+      [
+        0.6,
+        4.3
+      ],
+      [
+        7.95,
+        20.45
+      ]
+    ],
+    "retraso": 0.2,
+    "pausa_entre_tramos": 0.25
+  },
+  "estilo": "mini-inter",
+  "altura_subtitulos": 730,
+  "subtitulos": [
+    [
+      0.35,
+      1.95,
+      "me arrepiento de haber comprado este guante"
+    ],
+    [
+      2.05,
+      3.9,
+      "me arrepiento de no haberlo comprado antes"
+    ],
+    [
+      4.25,
+      5.7,
+      "años pasando la aspiradora por el sillón"
+    ],
+    [
+      5.7,
+      7.1,
+      "y el pelo seguía ahí"
+    ],
+    [
+      7.2,
+      8.3,
+      "paso esto una vez"
+    ],
+    [
+      8.3,
+      9.4,
+      "y mirá cómo se levanta todo"
+    ],
+    [
+      9.6,
+      11.3,
+      "sin ruido, sin recarga, sin repuesto"
+    ],
+    [
+      11.85,
+      13.4,
+      "sillón, ropa, cama, auto"
+    ],
+    [
+      13.7,
+      15.0,
+      "está en 3 cuotas sin interés"
+    ],
+    [
+      15.1,
+      16.5,
+      "te dejo el link acá abajo"
+    ]
+  ],
+  "cartel": {
+    "texto": "me arrepiento de comprarlo",
+    "estilo": "azul",
+    "tam": 38,
+    "altura": 290,
+    "emoji": "😅",
+    "tipo": "gancho",
+    "hasta": 3.0
+  },
+  "musica": {
+    "src": "../musica/tema-04-lofi-midnight-alexmorgan-568164.mp3",
+    "desde": 40,
+    "volumen": 0.2
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}
