@@ -1,0 +1,807 @@
+{
+ "fecha": "2026-12-04",
+ "cuenta": "act_1387768889073714",
+ "alertas": [],
+ "hoy_parcial": {
+  "gasto": 286017,
+  "compras": 14,
+  "facturacion": 537450,
+  "roas": 1.88,
+  "cpa": 20430,
+  "ctr": 1.28,
+  "cpm": 5823,
+  "frecuencia": 1.46,
+  "carrito": 65,
+  "inicio_pago": 24
+ },
+ "ayer": [
+  {
+   "gasto": 231050,
+   "compras": 9,
+   "facturacion": 321999,
+   "roas": 1.39,
+   "cpa": 25672,
+   "ctr": 1.28,
+   "cpm": 5663,
+   "frecuencia": 1.71,
+   "carrito": 43,
+   "inicio_pago": 20
+  }
+ ],
+ "ult_7d": {
+  "gasto": 1953413,
+  "compras": 123,
+  "facturacion": 4876403,
+  "roas": 2.5,
+  "cpa": 15881,
+  "ctr": 1.45,
+  "cpm": 6047,
+  "frecuencia": 3.44,
+  "carrito": 500,
+  "inicio_pago": 198
+ },
+ "7d_anteriores": {
+  "gasto": 3227088,
+  "compras": 170,
+  "facturacion": 6575240,
+  "roas": 2.04,
+  "cpa": 18983,
+  "ctr": 1.68,
+  "cpm": 5525,
+  "frecuencia": 3.01,
+  "carrito": 791,
+  "inicio_pago": 291
+ },
+ "diario_14d": [
+  {
+   "fecha": "2026-11-20",
+   "gasto": 573452,
+   "compras": 27,
+   "facturacion": 1027907,
+   "roas": 1.79,
+   "cpa": 21239,
+   "ctr": 2.07,
+   "cpm": 5495,
+   "frecuencia": 1.43,
+   "carrito": 152,
+   "inicio_pago": 56
+  },
+  {
+   "fecha": "2026-11-21",
+   "gasto": 427205,
+   "compras": 20,
+   "facturacion": 752647,
+   "roas": 1.76,
+   "cpa": 21360,
+   "ctr": 1.95,
+   "cpm": 5860,
+   "frecuencia": 1.51,
+   "carrito": 92,
+   "inicio_pago": 36
+  },
+  {
+   "fecha": "2026-11-22",
+   "gasto": 406524,
+   "compras": 24,
+   "facturacion": 959913,
+   "roas": 2.36,
+   "cpa": 16939,
+   "ctr": 1.38,
+   "cpm": 5198,
+   "frecuencia": 1.61,
+   "carrito": 98,
+   "inicio_pago": 39
+  },
+  {
+   "fecha": "2026-11-23",
+   "gasto": 673188,
+   "compras": 32,
+   "facturacion": 1362221,
+   "roas": 2.02,
+   "cpa": 21037,
+   "ctr": 1.79,
+   "cpm": 5772,
+   "frecuencia": 1.59,
+   "carrito": 190,
+   "inicio_pago": 53
+  },
+  {
+   "fecha": "2026-11-24",
+   "gasto": 470163,
+   "compras": 28,
+   "facturacion": 986389,
+   "roas": 2.1,
+   "cpa": 16792,
+   "ctr": 1.46,
+   "cpm": 5039,
+   "frecuencia": 1.48,
+   "carrito": 101,
+   "inicio_pago": 42
+  },
+  {
+   "fecha": "2026-11-25",
+   "gasto": 351958,
+   "compras": 26,
+   "facturacion": 991246,
+   "roas": 2.82,
+   "cpa": 13537,
+   "ctr": 1.48,
+   "cpm": 5681,
+   "frecuencia": 1.67,
+   "carrito": 80,
+   "inicio_pago": 33
+  },
+  {
+   "fecha": "2026-11-26",
+   "gasto": 324597,
+   "compras": 13,
+   "facturacion": 494919,
+   "roas": 1.52,
+   "cpa": 24969,
+   "ctr": 1.4,
+   "cpm": 5724,
+   "frecuencia": 1.65,
+   "carrito": 78,
+   "inicio_pago": 32
+  },
+  {
+   "fecha": "2026-11-27",
+   "gasto": 302948,
+   "compras": 21,
+   "facturacion": 863224,
+   "roas": 2.85,
+   "cpa": 14426,
+   "ctr": 1.4,
+   "cpm": 6167,
+   "frecuencia": 1.7,
+   "carrito": 82,
+   "inicio_pago": 26
+  },
+  {
+   "fecha": "2026-11-28",
+   "gasto": 289478,
+   "compras": 19,
+   "facturacion": 776926,
+   "roas": 2.68,
+   "cpa": 15236,
+   "ctr": 1.64,
+   "cpm": 6302,
+   "frecuencia": 1.56,
+   "carrito": 90,
+   "inicio_pago": 34
+  },
+  {
+   "fecha": "2026-11-29",
+   "gasto": 378419,
+   "compras": 22,
+   "facturacion": 907210,
+   "roas": 2.4,
+   "cpa": 17201,
+   "ctr": 1.55,
+   "cpm": 6536,
+   "frecuencia": 1.56,
+   "carrito": 84,
+   "inicio_pago": 29
+  },
+  {
+   "fecha": "2026-11-30",
+   "gasto": 255707,
+   "compras": 10,
+   "facturacion": 375210,
+   "roas": 1.47,
+   "cpa": 25571,
+   "ctr": 1.34,
+   "cpm": 5789,
+   "frecuencia": 1.57,
+   "carrito": 42,
+   "inicio_pago": 16
+  },
+  {
+   "fecha": "2026-12-01",
+   "gasto": 293182,
+   "compras": 22,
+   "facturacion": 831794,
+   "roas": 2.84,
+   "cpa": 13326,
+   "ctr": 1.5,
+   "cpm": 6016,
+   "frecuencia": 1.68,
+   "carrito": 99,
+   "inicio_pago": 40
+  },
+  {
+   "fecha": "2026-12-02",
+   "gasto": 202629,
+   "compras": 20,
+   "facturacion": 800039,
+   "roas": 3.95,
+   "cpa": 10131,
+   "ctr": 1.35,
+   "cpm": 5569,
+   "frecuencia": 1.55,
+   "carrito": 60,
+   "inicio_pago": 33
+  },
+  {
+   "fecha": "2026-12-03",
+   "gasto": 231050,
+   "compras": 9,
+   "facturacion": 321999,
+   "roas": 1.39,
+   "cpa": 25672,
+   "ctr": 1.28,
+   "cpm": 5663,
+   "frecuencia": 1.71,
+   "carrito": 43,
+   "inicio_pago": 20
+  }
+ ],
+ "campanias_activas": [
+  {
+   "id": "120250868580370738",
+   "nombre": "3/09 CBO Madre Guantes",
+   "presupuesto_diario": 230000
+  },
+  {
+   "id": "120250846420300738",
+   "nombre": "2/9 CBO Guantes Renov. 13",
+   "presupuesto_diario": 30000
+  }
+ ],
+ "dias_anuncios": 5,
+ "anuncios_nuevos": [
+  {
+   "anuncio": "29/11 AD94",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-11-29",
+   "dias": 5,
+   "gasto": 15864,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.98,
+   "cpm": 6785,
+   "frecuencia": 1.31,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "sin_presupuesto": false
+  },
+  {
+   "anuncio": "1/12 AD 95",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-11-30",
+   "dias": 4,
+   "gasto": 10708,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.87,
+   "cpm": 5183,
+   "frecuencia": 1.19,
+   "carrito": 2,
+   "inicio_pago": 0,
+   "sin_presupuesto": false
+  },
+  {
+   "anuncio": "1/12 AD 97",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-11-30",
+   "dias": 4,
+   "gasto": 133804,
+   "compras": 7,
+   "facturacion": 253465,
+   "roas": 1.89,
+   "cpa": 19115,
+   "ctr": 0.99,
+   "cpm": 5112,
+   "frecuencia": 1.6,
+   "carrito": 32,
+   "inicio_pago": 14,
+   "sin_presupuesto": false
+  },
+  {
+   "anuncio": "2/12 AD98",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-12-01",
+   "dias": 3,
+   "gasto": 7489,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 1.28,
+   "cpm": 9602,
+   "frecuencia": 1.16,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "sin_presupuesto": true
+  },
+  {
+   "anuncio": "CS-20261202-unboxing-01",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-12-02",
+   "dias": 1,
+   "gasto": 8924,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.68,
+   "cpm": 5526,
+   "frecuencia": 1.27,
+   "carrito": 2,
+   "inicio_pago": 0,
+   "sin_presupuesto": false
+  },
+  {
+   "anuncio": "CS-20261202-testimonio-01",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-12-02",
+   "dias": 1,
+   "gasto": 29429,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.92,
+   "cpm": 5752,
+   "frecuencia": 1.27,
+   "carrito": 5,
+   "inicio_pago": 2,
+   "sin_presupuesto": false
+  },
+  {
+   "anuncio": "CS-20261202-regalo-01",
+   "campania": "3/09 CBO Madre Guantes",
+   "creado": "2026-12-02",
+   "dias": 1,
+   "gasto": 7413,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 2.65,
+   "cpm": 16364,
+   "frecuencia": 1.37,
+   "carrito": 3,
+   "inicio_pago": 0,
+   "sin_presupuesto": false
+  }
+ ],
+ "anuncios_activos": [
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "14/11 AD01",
+   "ad_id": "120252082485650738",
+   "gasto": 280192,
+   "compras": 23,
+   "facturacion": 941151,
+   "roas": 3.36,
+   "cpa": 12182,
+   "ctr": 1.43,
+   "cpm": 5560,
+   "frecuencia": 1.5,
+   "carrito": 91,
+   "inicio_pago": 32,
+   "etiquetas": [
+    "GANADOR"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "23/11 AD88",
+   "ad_id": "120252240822420738",
+   "gasto": 253562,
+   "compras": 15,
+   "facturacion": 563274,
+   "roas": 2.22,
+   "cpa": 16904,
+   "ctr": 1.67,
+   "cpm": 5409,
+   "frecuencia": 1.39,
+   "carrito": 59,
+   "inicio_pago": 30,
+   "etiquetas": [
+    "BAJO OBJETIVO"
+   ]
+  },
+  {
+   "campania": "2/9 CBO Guantes Renov. 13",
+   "anuncio": "AD43 - GUANTES",
+   "ad_id": "120250846420310738",
+   "gasto": 149323,
+   "compras": 14,
+   "facturacion": 522348,
+   "roas": 3.5,
+   "cpa": 10666,
+   "ctr": 2.59,
+   "cpm": 12055,
+   "frecuencia": 1.68,
+   "carrito": 42,
+   "inicio_pago": 24,
+   "etiquetas": [
+    "GANADOR"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "1/12 AD 97",
+   "ad_id": "120252378384750738",
+   "gasto": 98750,
+   "compras": 6,
+   "facturacion": 219933,
+   "roas": 2.23,
+   "cpa": 16458,
+   "ctr": 1.02,
+   "cpm": 5396,
+   "frecuencia": 1.53,
+   "carrito": 26,
+   "inicio_pago": 12,
+   "etiquetas": [
+    "BAJO OBJETIVO"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "15/11 AD07",
+   "ad_id": "120252098093330738",
+   "gasto": 32398,
+   "compras": 4,
+   "facturacion": 165392,
+   "roas": 5.1,
+   "cpa": 8100,
+   "ctr": 1.05,
+   "cpm": 6103,
+   "frecuencia": 1.22,
+   "carrito": 13,
+   "inicio_pago": 4,
+   "etiquetas": [
+    "GANADOR"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "17/11 AD81",
+   "ad_id": "120252135661550738",
+   "gasto": 26249,
+   "compras": 3,
+   "facturacion": 95245,
+   "roas": 3.63,
+   "cpa": 8750,
+   "ctr": 1.43,
+   "cpm": 7233,
+   "frecuencia": 1.45,
+   "carrito": 7,
+   "inicio_pago": 4,
+   "etiquetas": [
+    "GANADOR"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "CS-20261202-testimonio-01",
+   "ad_id": "120252419105120738",
+   "gasto": 21480,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.93,
+   "cpm": 5705,
+   "frecuencia": 1.17,
+   "carrito": 5,
+   "inicio_pago": 2,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "22/11 AD85",
+   "ad_id": "120252230901100738",
+   "gasto": 19980,
+   "compras": 2,
+   "facturacion": 80458,
+   "roas": 4.03,
+   "cpa": 9990,
+   "ctr": 2.74,
+   "cpm": 15217,
+   "frecuencia": 1.18,
+   "carrito": 5,
+   "inicio_pago": 1,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "22/11 AD ganador variante",
+   "ad_id": "120252230905330738",
+   "gasto": 19100,
+   "compras": 2,
+   "facturacion": 81698,
+   "roas": 4.28,
+   "cpa": 9550,
+   "ctr": 1.81,
+   "cpm": 7048,
+   "frecuencia": 1.23,
+   "carrito": 8,
+   "inicio_pago": 3,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "29/11 AD94",
+   "ad_id": "120252360700130738",
+   "gasto": 15750,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.99,
+   "cpm": 6768,
+   "frecuencia": 1.31,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "1/12 AD 95",
+   "ad_id": "120252378368120738",
+   "gasto": 9991,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.93,
+   "cpm": 5139,
+   "frecuencia": 1.19,
+   "carrito": 2,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "2/12 AD98",
+   "ad_id": "120252396739190738",
+   "gasto": 6565,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 1.1,
+   "cpm": 9018,
+   "frecuencia": 1.15,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "CS-20261202-unboxing-01",
+   "ad_id": "120252419140600738",
+   "gasto": 5242,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.49,
+   "cpm": 5174,
+   "frecuencia": 1.21,
+   "carrito": 1,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "23/11 AD87",
+   "ad_id": "120252240798430738",
+   "gasto": 4821,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.78,
+   "cpm": 4713,
+   "frecuencia": 1.36,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "CS-20261202-regalo-01",
+   "ad_id": "120252419076060738",
+   "gasto": 4396,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 2.41,
+   "cpm": 17657,
+   "frecuencia": 1.24,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "22/11 AD84",
+   "ad_id": "120252230897360738",
+   "gasto": 3964,
+   "compras": 1,
+   "facturacion": 36341,
+   "roas": 9.17,
+   "cpa": 3964,
+   "ctr": 2.61,
+   "cpm": 11490,
+   "frecuencia": 1.23,
+   "carrito": 1,
+   "inicio_pago": 1,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "19/9 AD55",
+   "ad_id": "120251153592240738",
+   "gasto": 3539,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 1.17,
+   "cpm": 5927,
+   "frecuencia": 1.25,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "2/9 CBO Guantes Renov. 13",
+   "anuncio": "AD45 - GUANTES",
+   "ad_id": "120250846420330738",
+   "gasto": 2835,
+   "compras": 2,
+   "facturacion": 81502,
+   "roas": 28.74,
+   "cpa": 1418,
+   "ctr": 1.15,
+   "cpm": 5442,
+   "frecuencia": 1.26,
+   "carrito": 3,
+   "inicio_pago": 1,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "19/10 AD69",
+   "ad_id": "120251618477050738",
+   "gasto": 2702,
+   "compras": 1,
+   "facturacion": 43173,
+   "roas": 15.98,
+   "cpa": 2702,
+   "ctr": 3.17,
+   "cpm": 6590,
+   "frecuencia": 1.2,
+   "carrito": 3,
+   "inicio_pago": 2,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "23/11 AD86",
+   "ad_id": "120252240816780738",
+   "gasto": 2362,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 1.53,
+   "cpm": 7245,
+   "frecuencia": 1.11,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "17/9 AD67",
+   "ad_id": "120251595178840738",
+   "gasto": 2177,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.95,
+   "cpm": 6889,
+   "frecuencia": 1.21,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "22/10 AD70",
+   "ad_id": "120251673104030738",
+   "gasto": 1841,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 2.09,
+   "cpm": 7703,
+   "frecuencia": 1.18,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "3/09 CBO Madre Guantes",
+   "anuncio": "1/9 AD64",
+   "ad_id": "120251335635280738",
+   "gasto": 1138,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 1.33,
+   "cpm": 5033,
+   "frecuencia": 1.18,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  },
+  {
+   "campania": "2/9 CBO Guantes Renov. 13",
+   "anuncio": "AD44 - GUANTES",
+   "ad_id": "120250846420320738",
+   "gasto": 920,
+   "compras": 0,
+   "facturacion": 0,
+   "roas": 0.0,
+   "cpa": null,
+   "ctr": 0.0,
+   "cpm": 13141,
+   "frecuencia": 1.19,
+   "carrito": 0,
+   "inicio_pago": 0,
+   "etiquetas": [
+    "POCOS DATOS"
+   ]
+  }
+ ]
+}
