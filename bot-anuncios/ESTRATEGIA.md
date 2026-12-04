@@ -41,6 +41,10 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Cambios del 04/12/2026
+- El dueño apaga **CS-20261202-noloscompres-01** a la mañana de su 2º día: $72.900 gastados, 0 ventas (12 carritos, 4 pagos iniciados); a las 9:40 se llevaba el 44% del gasto del día.
+- Para revisar: el paso pago iniciado → compra cayó a 45% el 03/12 (antes 55-81%). Pedido al dueño: compra de prueba para descartar un problema en el pago o en el botón nuevo del carrito.
+
 ## Cambios del 03/12/2026
 - **Ritmo nuevo: tandas de anuncios día por medio** (no 4 por día). El 03/12 no se sube nada; la próxima tanda se sube el 04/12 a la noche para arrancar el 05/12. Avisado a la Fábrica.
 - El dueño apaga **AD96** (~$68k gastados, 2 ventas, retorno ~1,1).
