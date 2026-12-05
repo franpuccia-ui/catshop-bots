@@ -4,6 +4,8 @@ El bot de anuncios actualiza esta tabla en su reporte nocturno con los anuncios 
 
 | Anuncio | Ángulo | Días activo | Gasto | Compras | Retorno | CTR | Veredicto |
 |---|---|---|---|---|---|---|---|
+| CS-20261204-amigoinvisible-01 | regalo / amigo invisible | 1 | $5.600 | 1 | 8,2 | 1,53% | ⏳ vendió en su primer día; poco gasto todavía |
+| CS-20261204-arrepentido-01 | crítica que se da vuelta (estructura AD01) | 1 | $2.300 | 0 | 0 | 1,04% | ⏳ casi sin gasto |
 | CS-20261202-noloscompres-01 | crítica que se da vuelta | 2 | $72.900 | 0 | 0 | 0,96% | ❌ apagado el 04/12 ($72.900, 0 ventas, 12 carritos, 4 pagos iniciados) |
 | CS-20261202-testimonio-01 | testimonio 1ª persona | 2 | $29.400 | 0 | 0 | 0,92% | ❌ apagar el 05/12 a las 00:00 (2 días, 0 ventas) |
 | CS-20261202-regalo-01 | regalo de Navidad | 2 | $7.400 | 0 | 0 | 2,65% | ⏳ en prueba: el mejor CTR de la cuenta, pero Meta casi no le da gasto |
@@ -60,4 +62,9 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 ### 04/12/2026 — reporte de las 20 h
 - Tanda 02/12 al 2º día: **0 ventas en los 4** ($118k en total, incluido noloscompres ya apagado). Testimonio-01 se apaga a las 00:00. Regalo-01 tiene el **mejor CTR de la cuenta (2,9% hoy)** pero Meta no le da gasto: en el conjunto "NUEVOS" con tope debería recibir más.
 - Ganadores vigentes de la cuenta: **AD01** (retorno 3,36 en 5 días, venta $12.200), **AD43** (hoy retorno 4,9), **AD88** (2,38). Prioridad: plan B de marca (AD01, AD43, AD88 con guante propio) y variantes cercanas a AD01.
+
+### 05/12/2026 — reporte de las 20 h
+- **Réplica del dueño AD99 explotó en su primer día:** $119.000, 10 ventas, retorno 3,03. Pedido: cuando el dueño pase el video, ficha en ANALISIS-GANADORES.md y **2 variantes de AD99** (otro gancho / guante propio).
+- **amigoinvisible-01** vendió con $5.600: el ángulo regalo vuelve a enganchar (igual que regalo-01 con CTR 2,6%). Seguir con 1 de regalo por tanda hasta el ~15/12.
+- Comparación de fuentes (desde 02/12): Fábrica 6 anuncios, 0 ganadores confirmados; réplicas del dueño 2 en la semana (AD98, AD99), 1 ganador (AD99).
 
