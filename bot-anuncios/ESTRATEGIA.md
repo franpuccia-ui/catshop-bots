@@ -41,6 +41,10 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Cambios del 06/12/2026
+- Tanda 06/12 (CS-20261206-meme-01, CS-20261206-regalo-03) subida otra vez a "ABIERTO". El dueño promete que **la próxima tanda va al conjunto "NUEVOS" con tope de $45.000/día**. Recordárselo cuando avise que sube anuncios.
+- Caso que justifica "NUEVOS": el 06/12 AD99 (réplica, 2º día) se llevó el 66% del gasto hasta las 13 h con 1 venta, después de 10 ventas el día 1.
+
 ## Cambios del 04/12/2026 (noche)
 - Tanda 04/12 (5/12 AD99, CS-20261204-arrepentido-01, CS-20261204-amigoinvisible-01) subida a **"ABIERTO"** (el dueño se olvidó del conjunto "NUEVOS"). "ABIERTO" queda con 23 activos. **La próxima tanda va sí o sí a "NUEVOS" con tope.** CS-20261202-testimonio-01 apagado.
 
