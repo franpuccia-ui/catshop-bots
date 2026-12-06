@@ -68,3 +68,9 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 - **amigoinvisible-01** vendió con $5.600: el ángulo regalo vuelve a enganchar (igual que regalo-01 con CTR 2,6%). Seguir con 1 de regalo por tanda hasta el ~15/12.
 - Comparación de fuentes (desde 02/12): Fábrica 6 anuncios, 0 ganadores confirmados; réplicas del dueño 2 en la semana (AD98, AD99), 1 ganador (AD99).
 
+### 06/12/2026 — reporte de las 20 h
+- **AD99 (réplica):** 2 días, $286.000, 16 ventas, retorno 2,09. Día 1: 10 ventas (3,0); día 2: 6 ventas (1,5). Bajó, pero sigue rentable. Variantes de AD99 cuando el dueño pase el video.
+- **Fábrica, acumulado desde 02/12:** 8 anuncios, 0 ganadores confirmados. Mejores señales: **regalo-01 CTR 2,74%** (el más alto de la cuenta, casi sin gasto) y **amigoinvisible-01** (1 venta con $8.000). Peores: unboxing-01 (CTR 0,74%), noloscompres-01 ($75.000, 1 venta, apagado), testimonio-01 ($29.500, 0 ventas, apagado).
+- Conclusión para priorizar: **regalo/Navidad hasta el ~15/12**, **variantes de ganadores del dueño (AD01, AD43, AD99)** y **plan B de marca**. Los ángulos inventados desde cero (unboxing, testimonio, noloscompres) no funcionaron.
+- Nuevos para mañana: CS-20261206-meme-01 y CS-20261206-regalo-03.
+
