@@ -36,8 +36,8 @@
   ],
   "carteles": [
     {
-      "texto": "yo: limpio el sillón\nmi gato:",
-      "emoji": "🙄",
+      "texto": "¿tu gato también\nlarga pelo así?",
+      "emoji": "😩",
       "desde": 0,
       "hasta": 3.0,
       "estilo": "azul-oscuro",
@@ -45,8 +45,8 @@
       "altura": 620
     },
     {
-      "texto": "yo, tranquila:",
-      "emoji": "😌",
+      "texto": "probá esto",
+      "emoji": "👀",
       "desde": 3.1,
       "hasta": 5.4,
       "estilo": "celeste",
@@ -54,29 +54,11 @@
       "altura": 290
     },
     {
-      "texto": "una pasada y listo",
+      "texto": "una pasada y sale todo",
       "emoji": "✨",
       "desde": 5.5,
-      "hasta": 8.0,
-      "estilo": "celeste",
-      "tam": 34,
-      "altura": 290
-    },
-    {
-      "texto": "mi gato:",
-      "emoji": "😾",
-      "desde": 8.1,
-      "hasta": 10.5,
-      "estilo": "azul-oscuro",
-      "tam": 34,
-      "altura": 290
-    },
-    {
-      "texto": "me rindo",
-      "emoji": "🏳️",
-      "desde": 10.6,
       "hasta": 12.5,
-      "estilo": "azul",
+      "estilo": "blanco",
       "tam": 34,
       "altura": 290
     }
