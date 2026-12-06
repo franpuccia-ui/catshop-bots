@@ -42,6 +42,7 @@
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
 ## Cambios del 06/12/2026
+- El dueño apaga **AD81**: desde el 02/12 gastó $27.000 sin ventas (CTR de 1,52% histórico a 0,83% en 3 días, 0 carritos). Historial total: $66.500, 6 ventas, retorno 3,05 → se cansó.
 - Tanda 06/12 (CS-20261206-meme-01, CS-20261206-regalo-03) subida otra vez a "ABIERTO". El dueño promete que **la próxima tanda va al conjunto "NUEVOS" con tope de $45.000/día**. Recordárselo cuando avise que sube anuncios.
 - Caso que justifica "NUEVOS": el 06/12 AD99 (réplica, 2º día) se llevó el 66% del gasto hasta las 13 h con 1 venta, después de 10 ventas el día 1.
 
