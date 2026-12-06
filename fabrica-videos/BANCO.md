@@ -20,3 +20,4 @@
 | 137615 | Gato negro bajo el árbol, muy oscuro | — (descartado por oscuro) |
 | 326954 | Caja de regalo negra con moño dorado que se abre (la tapa sale volando 2,4-4,6 s; después vuelve a empezar) | CS-20261204-regalo-02 (arranque) |
 | 143884 | Regalo rojo con moño verde, chimenea y luces (apaisado) | CS-20261204-amigoinvisible-01 (cierre) |
+| 123441 | Gato blanco y negro tirado en un sillón blanco, mira a cámara (apaisado, `foco_x` 0,2) | CS-20261206-meme-01 (arranque y medio) |

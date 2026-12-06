@@ -1,0 +1,92 @@
+{
+  "nombre": "CS-20261206-meme-01",
+  "clips": [
+    {
+      "src": "../banco-libre/pixabay-123441.mp4",
+      "desde": 2.0,
+      "hasta": 5.0,
+      "foco_x": 0.2
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 12.0,
+      "hasta": 13.5
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.5
+    },
+    {
+      "src": "../banco-libre/pixabay-123441.mp4",
+      "desde": 18.5,
+      "hasta": 21.0,
+      "foco_x": 0.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 32.0
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "yo: limpio el sillón\nmi gato:",
+      "emoji": "🙄",
+      "desde": 0,
+      "hasta": 3.0,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "yo, tranquila:",
+      "emoji": "😌",
+      "desde": 3.1,
+      "hasta": 5.4,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "una pasada y listo",
+      "emoji": "✨",
+      "desde": 5.5,
+      "hasta": 8.0,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "mi gato:",
+      "emoji": "😾",
+      "desde": 8.1,
+      "hasta": 10.5,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "me rindo",
+      "emoji": "🏳️",
+      "desde": 10.6,
+      "hasta": 12.5,
+      "estilo": "azul",
+      "tam": 34,
+      "altura": 290
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-01-happy-gr0za-569345.mp3",
+    "desde": 30,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 12.5
+}

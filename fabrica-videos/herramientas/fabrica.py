@@ -97,14 +97,14 @@ def cartel_png(texto, estilo, destino, tam=24, y=290, emoji=None):
     bx1, by1 = bx0 + pw, by0 + ph
     tx, ty = bx0 + px - x0, by0 + py - y0
     if c["fondo"]:
-        d.rounded_rectangle([bx0, by0, bx1, by1], radius=ph // 2, fill=c["fondo"])
+        d.rounded_rectangle([bx0, by0, bx1, by1], radius=min(ph // 2, int(tam * 0.9)), fill=c["fondo"])
     else:
         sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(sombra).text((tx + 1, ty + 2), texto, font=font, fill=(0, 0, 0, 110))
         img = Image.alpha_composite(img, sombra)
         d = ImageDraw.Draw(img)
         d.line([(bx0 + pw // 2 - tw // 4, by1 + 2), (bx0 + pw // 2 + tw // 4, by1 + 2)], fill=c["texto"], width=2)
-    d.text((tx, ty), texto, font=font, fill=c["texto"])
+    d.text((tx, ty), texto, font=font, fill=c["texto"], align="center")
     if e:
         img.alpha_composite(e, (bx1 - e.width // 4, by0 + (ph - e.height) // 2))
     img.save(destino)
@@ -303,18 +303,20 @@ def armar(receta_path):
         fc.append(f"[1:v]format=rgba,fade=t=in:st={fin_contenido}:d=0.4:alpha=1[pl]")
         fc.append(f"{vlast}[pl]overlay=0:0:shortest=1:enable='gte(t,{fin_contenido})'[vo]")
         vlast = "[vo]"
-    cartel = r.get("cartel")
-    if cartel and cartel.get("texto"):
-        png = os.path.join(tmp, "cartel.png")
+    # Un cartel (gancho u oferta) o varios en secuencia ("carteles": formato POV/historia con textos que se van sucediendo)
+    carteles = r.get("carteles") or ([r["cartel"]] if r.get("cartel") and r["cartel"].get("texto") else [])
+    for j, cartel in enumerate(carteles):
+        png = os.path.join(tmp, f"cartel{j}.png")
         cartel_png(cartel["texto"], cartel.get("estilo", "celeste"), png, cartel.get("tam", 24), cartel.get("altura", 290), cartel.get("emoji"))
         k = inputs.count("-i")
         inputs += ["-loop", "1", "-i", png]
         # 02/12: el gancho dura los primeros 3 s y se va con un fundido; un cartel de oferta puede quedar todo el video
+        desde = cartel.get("desde", 0)
         hasta = cartel.get("hasta", 3.0 if cartel.get("tipo", "gancho") == "gancho" else fin_contenido)
-        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={cartel.get('desde', 0)}:d=0.25:alpha=1,"
-                  f"fade=t=out:st={max(hasta - 0.3, 0)}:d=0.3:alpha=1[ct]")
-        fc.append(f"{vlast}[ct]overlay=0:0:shortest=1:enable='between(t,{cartel.get('desde', 0)},{hasta})'[vc]")
-        vlast = "[vc]"
+        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={desde}:d=0.25:alpha=1,"
+                  f"fade=t=out:st={max(hasta - 0.3, 0)}:d=0.3:alpha=1[ct{j}]")
+        fc.append(f"{vlast}[ct{j}]overlay=0:0:shortest=1:enable='between(t,{desde},{hasta})'[vc{j}]")
+        vlast = f"[vc{j}]"
     # Audio: clip original (normalmente 0: la música de los clips puede tener derechos) + música propia bajita + voz
     vol = r.get("volumen_fondo", 0.0 if r.get("musica") else (0.12 if voz else 1.0))
     fc.append(f"[0:a]volume={vol},apad[bg]")

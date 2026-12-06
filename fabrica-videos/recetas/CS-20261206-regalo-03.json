@@ -1,0 +1,88 @@
+{
+  "nombre": "CS-20261206-regalo-03",
+  "clips": [
+    {
+      "src": "../banco-libre/pixabay-143884.mp4",
+      "desde": 0.5,
+      "hasta": 2.5
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 0.0,
+      "hasta": 1.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 0.0,
+      "hasta": 3.2
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 26.2,
+      "hasta": 27.8
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.5
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 13.0,
+      "hasta": 14.2,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "POV: le regalaste esto\na tu amiga con gato",
+      "emoji": "🎁",
+      "desde": 0,
+      "hasta": 3.0,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "primer uso:",
+      "emoji": "👖",
+      "desde": 3.1,
+      "hasta": 6.1,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "segundo uso:",
+      "emoji": "🛋️",
+      "desde": 6.2,
+      "hasta": 8.7,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "ahora me pide uno\npara la madre",
+      "emoji": "😂",
+      "desde": 8.8,
+      "hasta": 12.5,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 60,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 12.5
+}
