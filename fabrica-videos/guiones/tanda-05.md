@@ -1,15 +1,14 @@
-# Tanda 05 — producir el sábado 05/12/2026 (se sube el 06/12 a la noche, conjunto "NUEVOS")
+# Tanda 05 — se sube el domingo 06/12 a la noche (conjunto "NUEVOS"): 2 réplicas del dueño + 2 de la fábrica
 
-Reporte del 04/12: la tanda 02/12 hizo **0 ventas en 4 anuncios** ($118k). Regalo-01 tiene el mejor CTR de la cuenta (2,9%) pero casi sin gasto. Ganadores: AD01, AD43, AD88. **Prioridad: plan B de marca** (`plan-b-marca.md`) y variantes cercanas a AD01.
+Reporte del 05/12: **amigoinvisible-01 vendió en su primer día** ($5.600, retorno 8,2, CTR 1,53%) → 1 de regalo por tanda hasta el ~15/12. La réplica del dueño **AD99** explotó ($119k, 10 ventas, retorno 3,03) → cuando el dueño pase el video: ficha + 2 variantes. Fábrica: 6 anuncios, 0 ganadores confirmados todavía.
+Regla nueva (05/12): **cada anuncio, un formato distinto** (no solo otro gancho).
 
-## 1. CS-20261205-ad01marca-01 — AD01 con guante Cat Shop (PRIORIDAD)
-- Mismo guion, gancho y ritmo que AD01 (ver `plan-b-marca.md`). Píldora "este guante es una estafa total" 😤.
-- **Voz (grabar):** "Este guante es una estafa total. Solo saca pelos del sillón, de los asientos del auto, de la ropa y de literalmente todo lo demás. Así que si te encanta pasar la aspiradora cinco veces por el mismo lugar y seguir viendo pelos, no lo compres. Pero si querés los muebles limpios, ponételo. Pasalo una vez y mirá cómo los pelos incrustados se levantan de un solo golpe. Sin ruido, sin recarga, sin volver a la aspiradora. Hace exactamente lo que todas esas otras herramientas prometen. Está en tres cuotas sin interés: te vas a arrepentir de no haberlo comprado antes."
-- Tomas: banco propio. Faltan (si se pueden grabar): aspiradora en el sillón sin sacar el pelo, asiento de auto real.
+## Propuesta para esta tanda (las dos sin voz: se pueden producir ya)
+1. **CS-20261206-meme-01 — meme / humor, sin voz.** Gato tirado en el sillón (Pixabay) + texto "mi gato 5 minutos después de que limpié el sillón:" 🙄 → el guante sacando todo, música con onda, sin explicar. Cierre con placa.
+2. **CS-20261206-regalo-03 — regalo en formato POV, sin voz.** Textos cortos en píldoras que van contando una historia: "POV: le regalaste esto a tu amiga que tiene gato" 🎁 → "primer uso:" (jean con pelo + pasada) → "segundo uso:" (sillón) → "ahora me pide uno para la madre" (tira de pelo). Música alegre.
 
-## 2. CS-20261205-chaurollos-01 (guion de la tanda 04, sin grabar todavía)
-## 3. CS-20261205-abrojo-01 (guion de la tanda 04, sin grabar todavía)
-
-## Pendientes del plan B que necesitan clips nuevos del dueño
-- **AD43:** persona abriendo el paquete de Cat Shop (sin esto no se puede replicar).
-- **AD88:** caja de regalo que se abre con el guante Cat Shop (ideal con gorro de Papá Noel).
+## Próxima tanda (con voz del dueño)
+3. **Lista numerada:** "3 lugares donde se esconde el pelo de tu gato" (sillón, ropa negra, asiento del auto).
+4. **Desafío:** "¿cuánto pelo creés que junta en UNA sola pasada? Adiviná antes del final".
+5. **2 variantes de AD99** (cuando llegue el video).
+Formatos en espera: POV ropa negra, comparación lado a lado contra el rodillo, reseña con voz femenina (ElevenLabs).
