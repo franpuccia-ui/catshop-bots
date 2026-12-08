@@ -33,3 +33,14 @@ Con costo local no da: haría falta un costo por venta de ~$13.000 o menos, y ho
 
 ## Dónde conseguirlo
 China (cotizar FOB y el flete por volumen). Necesito el costo actual local para comparar.
+
+## Actualización 08/12/2026: muestra del dueño + biblioteca de anuncios de Meta
+**Muestra:** "órgano cat scratch board", 23×23×10 cm, cartón honeycomb + tablero de densidad, con pelota con cascabel adentro. Es un rascador tipo acordeón que se arma en varias formas (anillo con pelota, túnel con patita, onda). Viene en caja chica: es liviano y barato de enviar.
+
+**Competencia en Meta** (búsqueda por texto en la biblioteca de anuncios, solo anuncios activos; no puedo ver las imágenes de los anuncios):
+- **EE.UU.:** *Marlene's Pet Shop* tiene **~45 anuncios activos** de "Shapeshifting Scratcher", el mismo concepto. Sube anuncios nuevos sin parar desde el 13/11 hasta hoy (08/12), con ganchos de historia ("This cat parent's wild idea changed everything", "I blamed my cat. I was wrong"). Muchos anuncios nuevos durante casi un mes = probablemente rentable.
+- **Australia:** *Pawhaven*, "spinning ball scratcher" y "scratcher and toy in one" (varios anuncios, 30/11-08/12).
+- **Argentina:** **casi no hay competencia directa por texto.** Lo más cercano: *CHE PET* ("rascador acordeón", anuncio del 08/12), *Fluffy Pets* (rascadores de sillón y de algodón, no este), *Huella Urbana Pets* (rascador + CanCat a $28.000). Hay que mirar las imágenes de los anuncios de CHE PET para confirmar si es el mismo.
+- La búsqueda por "rascador interactivo" en Argentina devuelve 1 solo anuncio.
+
+**Lectura:** afuera está validado y se está escalando ahora mismo; en Argentina por Meta casi nadie lo empuja todavía. Sigue el problema del precio: en ML sale ~$13-14k.
