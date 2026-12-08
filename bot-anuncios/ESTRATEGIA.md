@@ -44,6 +44,7 @@
 ## Cambios del 07/12/2026 (para el 08/12)
 - **Primera subida de la Madre: $230.000 → $276.000 (+20%)** desde las 00:00 del 08/12. Base: retorno 3 días Meta 2,53 (venta $15.400), real con Tiendanube 2,65 y ganancia real ~$415k en 3 días en subida. Volver a $230.000 si el retorno de 3 días cae < 2,3 o la ganancia real cae 2 días seguidos. Próxima subida (a ~$330.000) no antes de 2 días.
 - Se apaga **AD88** ($48.700 sin ventas desde el 04/12).
+- El dueño decide **no subir anuncios el 08/12** (día de la subida de presupuesto). La tanda va el **09/12 a la noche**, en "NUEVOS" con tope.
 
 ## Cambios del 06/12/2026
 - **AD88 sigue un día más** (07/12): $32.000 sin ventas en 2 días, pero CTR estable, 5 carritos, retorno de 3 días 2,01 y ángulo regalo navideño. Si el 07/12 gasta > ~$15.000 sin vender, se apaga.
