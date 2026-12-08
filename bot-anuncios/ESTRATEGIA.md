@@ -44,7 +44,8 @@
 ## Diversificar campañas (dueño, 08/12/2026)
 - El dueño quiere **diversificar: no depender de una sola campaña** (campañas, ángulos, advertoriales). Va a pasar un video de Lauti Cardoso (consultoría de e-commerce) como referencia.
 - Dato: últimos 30 días, **Renov. 13 ($30k/día, AD43): retorno 3,44, venta $11.100**; **Madre: retorno 2,04, venta $18.900**. Últimos 7 días: Renov. 13 4,43 / $9.100 vs. Madre 2,15 / $17.800. Ojo: una campaña chica rinde mejor en parte por gastar poco; al escalarla el retorno suele bajar.
-- 08/12 noche: el dueño sube 2 réplicas en "ABIERTO" y apaga 2 anuncios caros (nombres a confirmar).
+- 08/12 noche: el dueño sube 2 réplicas en "ABIERTO" y apaga **AD07** (desde el 02/12: $24.700 sin ventas hasta 1 venta el 08/12; total $114k, retorno 2,95) y **"AD ganador variante"** (desde el 02/12: ~$32k sin ventas; 7 días retorno 1,19). Cambia 2 por 2, mismo conjunto.
+- **Conjunto "NUEVOS": el dueño lo quiere arrancar con mínimo 9 anuncios** (réplicas + Fábrica, a juntar durante la semana). Sugerencia del bot: con 9 anuncios, tope de ~$60-70k/día (con $45k cada uno recibiría ~$5k/día y tardaría 4-5 días en juntar datos).
 - Esto reemplaza lo de "todo en la Madre": se vuelve a abrir la puerta a otras campañas. Estructura a definir después del video.
 
 ## Plan de estabilidad (propuesta del bot, 08/12/2026)
