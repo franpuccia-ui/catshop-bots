@@ -41,6 +41,10 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Cambios del 07/12/2026 (para el 08/12)
+- **Primera subida de la Madre: $230.000 → $276.000 (+20%)** desde las 00:00 del 08/12. Base: retorno 3 días Meta 2,53 (venta $15.400), real con Tiendanube 2,65 y ganancia real ~$415k en 3 días en subida. Volver a $230.000 si el retorno de 3 días cae < 2,3 o la ganancia real cae 2 días seguidos. Próxima subida (a ~$330.000) no antes de 2 días.
+- Se apaga **AD88** ($48.700 sin ventas desde el 04/12).
+
 ## Cambios del 06/12/2026
 - **AD88 sigue un día más** (07/12): $32.000 sin ventas en 2 días, pero CTR estable, 5 carritos, retorno de 3 días 2,01 y ángulo regalo navideño. Si el 07/12 gasta > ~$15.000 sin vender, se apaga.
 - El dueño apaga **AD81**: desde el 02/12 gastó $27.000 sin ventas (CTR de 1,52% histórico a 0,83% en 3 días, 0 carritos). Historial total: $66.500, 6 ventas, retorno 3,05 → se cansó.
