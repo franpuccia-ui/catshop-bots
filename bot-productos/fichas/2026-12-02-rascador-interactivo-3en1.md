@@ -44,3 +44,14 @@ China (cotizar FOB y el flete por volumen). Necesito el costo actual local para 
 - La búsqueda por "rascador interactivo" en Argentina devuelve 1 solo anuncio.
 
 **Lectura:** afuera está validado y se está escalando ahora mismo; en Argentina por Meta casi nadie lo empuja todavía. Sigue el problema del precio: en ML sale ~$13-14k.
+
+## Actualización 08/12/2026: proveedor local a ~$9.000
+| Escenario | Costo | Precio | Ganancia antes de publicidad | ROAS de equilibrio* | Costo por venta para igualar al guante (~$4.700) |
+|---|---|---|---|---|---|
+| Local, solo | $9.000 | $29.900 | ~$18.200 | ~2,1 | ≤ ~$13.500 |
+| Local, upsell del guante | $9.000 | $14.990 | ~$4.600 | — | sin publicidad |
+| China (estimado) | ~$4.500 | $29.900 | ~$22.700 | ~1,7 (igual que el guante) | ≤ ~$18.000 |
+
+\* Valor en Meta = precio + ~$8.000 de envío que paga el cliente.
+
+**Plan:** validar con el proveedor local (30-50 unidades, sin inmovilizar plata) y, si funciona, cotizar China para escalar. Al costo de $9.000 el producto no pierde plata, pero gana menos que el guante, salvo que el costo por venta quede ≤ ~$13.500.
