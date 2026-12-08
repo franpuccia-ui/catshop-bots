@@ -41,6 +41,12 @@
    - Darle 3-5 días sin tocar. Si gasta poco, subir el cap de a $500-1.000 (tope $15.000). Para escalar se sube el **presupuesto**, no el cap.
 3. **Control diario:** ganancia real (Tiendanube − Meta). Si cae 2 días seguidos, volver al paso anterior.
 
+## Diversificar campañas (dueño, 08/12/2026)
+- El dueño quiere **diversificar: no depender de una sola campaña** (campañas, ángulos, advertoriales). Va a pasar un video de Lauti Cardoso (consultoría de e-commerce) como referencia.
+- Dato: últimos 30 días, **Renov. 13 ($30k/día, AD43): retorno 3,44, venta $11.100**; **Madre: retorno 2,04, venta $18.900**. Últimos 7 días: Renov. 13 4,43 / $9.100 vs. Madre 2,15 / $17.800. Ojo: una campaña chica rinde mejor en parte por gastar poco; al escalarla el retorno suele bajar.
+- 08/12 noche: el dueño sube 2 réplicas en "ABIERTO" y apaga 2 anuncios caros (nombres a confirmar).
+- Esto reemplaza lo de "todo en la Madre": se vuelve a abrir la puerta a otras campañas. Estructura a definir después del video.
+
 ## Plan de estabilidad (propuesta del bot, 08/12/2026)
 Diagnóstico con datos: el resultado del día sigue al anuncio que más gasta. Hasta el 04/12 el anuncio top se llevaba 20-38% del gasto; desde el 05/12 AD99 se lleva **53-63%**, y el día sube o baja con él (05/12 retorno 2,85 → día bueno; 06/12 1,49 → día flojo; 07/12 2,73 → bueno; 08/12 1,2 → malo).
 Propuesta:
