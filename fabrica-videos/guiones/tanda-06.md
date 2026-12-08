@@ -14,3 +14,9 @@ Reporte del 06/12: fábrica 8 anuncios, 0 ganadores confirmados. Mejores señale
 - **Lista numerada:** "3 lugares donde se esconde el pelo de tu gato" — voz: "Tres lugares donde se esconde el pelo de tu gato. Uno: el sillón, aunque pases la aspiradora. Dos: la ropa negra, siempre. Tres: el asiento del auto. Con esto, una pasada en cada lugar y listo. Tres cuotas sin interés, link abajo."
 - **AD01 con guante Cat Shop** (plan B, guion en `plan-b-marca.md`).
 - **AD43 y AD88 con guante Cat Shop**: necesitan clips del dueño (unboxing y caja de regalo).
+
+## Actualización con el reporte del 07/12
+- AD99 se recuperó (28 ventas en 3 días, retorno 2,38) → sigue siendo la prioridad replicarlo (falta el video).
+- AD88 se apaga (3 días sin vender) → el plan B de AD88 baja de prioridad; el ángulo regalo sigue (regalo-03 CTR 2,0%, regalo-01 2,7%).
+- La tanda del 08/12 va al conjunto "NUEVOS" con tope de $45.000/día.
+- **Plan de respaldo si no llega voz el 08/12:** regalo-04 sin voz en otro formato (antes/después con contador de "1 pasada" y 3 píldoras como máximo) + una variante de AD01 sin voz con subtítulos-cartel.
