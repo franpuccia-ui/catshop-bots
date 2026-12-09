@@ -74,3 +74,13 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 - Conclusión para priorizar: **regalo/Navidad hasta el ~15/12**, **variantes de ganadores del dueño (AD01, AD43, AD99)** y **plan B de marca**. Los ángulos inventados desde cero (unboxing, testimonio, noloscompres) no funcionaron.
 - Nuevos para mañana: CS-20261206-meme-01 y CS-20261206-regalo-03.
 
+
+### 09/12/2026 — reporte de las 20 h
+- **Réplicas del dueño AD101 y AD100 (subidas 08/12) explotaron hoy:** AD101 $191.000, 20 ventas, retorno 4,09, pago iniciado a $6.400. AD100 $24.000, 5 ventas, retorno 8,7, pago iniciado a $3.000. Pedido: cuando el dueño pase los videos, ficha en ANALISIS-GANADORES.md y **2 variantes de cada uno** (otro gancho, mismo cuerpo).
+- **AD99 se cansó:** retorno 1,35 hoy, pago iniciado a $13.600. No hace falta más variantes de AD99.
+- **Fábrica: CS-20261206-meme-01 es la mejor señal hasta ahora.** $15.300, 1 venta, pago iniciado a $3.800 (la cuenta viene en $9.000). Hacer 1-2 variantes del formato meme.
+- **Los que no funcionaron:** unboxing-01 ($26.000, 0 ventas, CTR 0,97%) y arrepentido-01 ($18.500, 0 ventas, CTR 0,84%).
+- **Regalo:** regalo-01 tiene CTR 2,7% pero 0 ventas en $15.500, y regalo-03 casi no recibe gasto. Los de Navidad se bajan alrededor del 13-15/12, así que no conviene hacer más de regalo.
+- **Comparación de fuentes desde 02/12:**
+  - Réplicas del dueño: 5 anuncios, 3 ganadores (AD99, AD101, AD100).
+  - Fábrica: ~10 anuncios, 0 ganadores confirmados (meme-01 en observación).
