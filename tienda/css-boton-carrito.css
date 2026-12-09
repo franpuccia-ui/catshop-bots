@@ -1,16 +1,21 @@
 /* ============================================================
-   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v2 · 01/12/2026
+   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v3 · 09/12/2026
    Dónde va: Diseño → Personalizar → Edición avanzada de CSS (pegar al final,
    reemplazando la versión anterior).
    El botón original es un <input> (no acepta texto por CSS):
    se vuelve transparente su texto y se pone el nuevo encima.
-   v2: el texto queda pegado ARRIBA del contenedor con la altura exacta del
-   botón, porque Pago Nube agrega "o" + "Comprá con nube" dentro del mismo
-   contenedor y en v1 el texto se centraba sobre todo el bloque.
+   Pago Nube mete su botón dentro del mismo contenedor: en celular ABAJO
+   ("Comprá con nube") y en PC logueado ARRIBA ("Comprar como ..."). Por eso
+   v3 fuerza que "Iniciar compra" quede siempre primero y ancla el texto arriba.
    El clic sigue yendo al botón original. Colores: los de la marca.
    ============================================================ */
-#ajax-cart-submit-div { position: relative !important; }
-#ajax-cart-submit-div input[name="go_to_checkout"] {
+#ajax-cart-submit-div {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column;
+}
+#ajax-cart-submit-div > input[name="go_to_checkout"] {
+  order: -1; /* siempre primero, aunque Pago Nube agregue su botón antes */
   color: transparent !important;
   height: 54px !important;
   line-height: 1 !important;
