@@ -52,6 +52,9 @@ def metrics(row):
         "frecuencia": round(float(row.get("frequency", 0)), 2),
         "carrito": int(acts.get("add_to_cart", 0)),
         "inicio_pago": int(acts.get("initiate_checkout", 0)),
+        # Intención de compra: lo que cuesta cada carrito y cada pago iniciado (señal temprana, antes de las ventas)
+        "costo_carrito": round(spend / acts["add_to_cart"]) if acts.get("add_to_cart") else None,
+        "costo_pago": round(spend / acts["initiate_checkout"]) if acts.get("initiate_checkout") else None,
     }
 
 
@@ -172,20 +175,23 @@ def render(d, c):
          f"Criterios: ROAS equilibrio {c['roas_equilibrio']} · objetivo {c['roas_objetivo']} · escalar {c['roas_escalar']} · CPA objetivo {money(c['cpa_objetivo'])}", "",
          "| | Hoy (parcial) | Ayer | Últ. 7 días | 7 días anteriores | Cambio 7d |", "|---|---|---|---|---|---|"]
     for k, lab, f in [("gasto", "Gasto", money), ("compras", "Compras", str), ("facturacion", "Facturación", money),
-                      ("roas", "ROAS", str), ("cpa", "Costo por venta", money), ("ctr", "CTR %", str), ("cpm", "CPM", money)]:
+                      ("roas", "ROAS", str), ("cpa", "Costo por venta", money),
+                      ("carrito", "Carritos", str), ("costo_carrito", "Costo por carrito", money),
+                      ("inicio_pago", "Pagos iniciados", str), ("costo_pago", "Costo por pago iniciado", money),
+                      ("ctr", "CTR %", str), ("cpm", "CPM", money)]:
         L.append(f"| {lab} | {f(h[k])} | {f(a[k])} | {f(w[k])} | {f(p[k])} | {delta(w[k] or 0, p[k] or 0)} |")
     L += ["", "## Campañas activas", ""]
     for x in d["campanias_activas"]:
         L.append(f"- {x['nombre']} — presupuesto diario {money(x['presupuesto_diario'])}")
     L += ["", f"## Anuncios activos (últimos {d['dias_anuncios']} días completos)", "",
-          "| Anuncio | Campaña | Gasto | Compras | ROAS | CPA | CTR | Frec. | Etiquetas |", "|---|---|---|---|---|---|---|---|---|"]
+          "| Anuncio | Campaña | Gasto | Compras | ROAS | CPA | Carritos | $/carrito | Pagos inic. | $/pago inic. | CTR | Frec. | Etiquetas |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in d["anuncios_activos"]:
-        L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
+        L.append(f"| {x['anuncio']} | {x['campania']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {x['carrito']} | {money(x['costo_carrito'])} | {x['inicio_pago']} | {money(x['costo_pago'])} | {x['ctr']} | {x['frecuencia']} | {', '.join(x['etiquetas'])} |")
     L += ["", f"## Anuncios nuevos (últimos 7 días) — gasto desde que se subieron", "",
           f"Dato: anuncios que a los 3 días gastaron menos de {money(c.get('gasto_minimo_nuevo_3d', 10000))} (Meta casi no les da presupuesto). Por decisión del dueño, todo sigue en la Madre.", "",
-          "| Anuncio | Campaña | Subido | Días | Gasto | Compras | ROAS | CTR | Alerta |", "|---|---|---|---|---|---|---|---|---|"]
+          "| Anuncio | Campaña | Subido | Días | Gasto | Compras | ROAS | Carritos | $/carrito | Pagos inic. | $/pago inic. | CTR | Alerta |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in d.get("anuncios_nuevos", []):
-        L.append(f"| {x['anuncio']} | {x['campania']} | {x['creado']} | {x['dias']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {x['ctr']} | {'SIN PRESUPUESTO' if x['sin_presupuesto'] else ''} |")
+        L.append(f"| {x['anuncio']} | {x['campania']} | {x['creado']} | {x['dias']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {x['carrito']} | {money(x['costo_carrito'])} | {x['inicio_pago']} | {money(x['costo_pago'])} | {x['ctr']} | {'SIN PRESUPUESTO' if x['sin_presupuesto'] else ''} |")
     return "\n".join(L)
 
 

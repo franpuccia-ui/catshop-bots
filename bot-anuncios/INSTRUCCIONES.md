@@ -45,6 +45,10 @@ Semáforo de retorno: 🟢 ≥ roas_escalar · 🟡 entre roas_equilibrio y roas
 ## Actitud (pedido del dueño, 04/12/2026)
 Sé proactivo: traé soluciones e ideas nuevas, debatí y cuestioná las ideas del dueño con datos. No le digas que sí a todo. Si no estás de acuerdo, decilo una vez con números y una alternativa; si el dueño decide igual, respetalo y anotalo.
 
+## Intención de compra (pedido del dueño, 09/12/2026)
+En todos los reportes y análisis, además del costo por venta, mirar **carritos, pagos iniciados, costo por carrito y costo por pago iniciado** (cuenta y cada anuncio). Son la señal temprana de un anuncio nuevo: el primer día Meta todavía no encontró al público que compra, pero si el pago iniciado sale barato, va bien encaminado.
+Referencia de la cuenta (30 días al 09/12/2026): **carrito ~$4.100, pago iniciado ~$10.000, venta ~$17.900**. Un anuncio nuevo con pago iniciado ≤ ~$7.000 es buena señal aunque todavía no venda.
+
 ## Cómo pensar las recomendaciones
 - **No juzgues con pocos datos.** Un anuncio necesita al menos `compras_minimas_para_juzgar` compras, o haber gastado `gasto_sin_venta_alerta_x_cpa` × CPA objetivo sin vender, antes de recomendar apagarlo.
 - **Mirá los últimos 4-5 días + la frecuencia** (así decide el dueño; ver `ESTRATEGIA.md`). Un día malo aislado no es tendencia. La tabla de anuncios del script usa `dias_decision_anuncios` días completos.
