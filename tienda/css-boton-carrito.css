@@ -1,5 +1,5 @@
 /* ============================================================
-   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v3 · 09/12/2026
+   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v3.1 · 09/12/2026
    Dónde va: Diseño → Personalizar → Edición avanzada de CSS (pegar al final,
    reemplazando la versión anterior).
    El botón original es un <input> (no acepta texto por CSS):
@@ -19,6 +19,7 @@
   color: transparent !important;
   height: 54px !important;
   line-height: 1 !important;
+  margin-bottom: 14px !important; /* aire entre este botón y el de Pago Nube */
 }
 #ajax-cart-submit-div::after {
   content: "INICIAR COMPRA SEGURA 🔒";
