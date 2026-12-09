@@ -45,6 +45,7 @@
 - Subidos **9/12 AD100 y 9/12 AD101** (réplicas) en "ABIERTO". Apagados **AD07** y **"AD ganador variante"** (finalmente los dos).
 - **La Madre sigue en $276.000 un día más (09/12)**: el dueño prefiere probar cada cambio al menos 2-3 días. Se evalúa el 09/12 a la noche con 2 días completos en $276k.
 - Pendiente: limitar o apagar AD99.
+- **09/12: el dueño decide no tocar nada hoy** (sin anuncios nuevos ni cambios) porque la cuenta está muy inestable. La decisión de presupuesto ($276k vs. $230k) queda para el reporte de las 20 h con 2 días completos.
 
 ## Diversificar campañas (dueño, 08/12/2026)
 - El dueño quiere **diversificar: no depender de una sola campaña** (campañas, ángulos, advertoriales). Va a pasar un video de Lauti Cardoso (consultoría de e-commerce) como referencia.
