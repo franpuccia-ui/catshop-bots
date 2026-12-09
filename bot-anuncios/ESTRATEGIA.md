@@ -43,7 +43,8 @@
 
 ## Cambios del 08/12/2026 (noche)
 - Subidos **9/12 AD100 y 9/12 AD101** (réplicas) en "ABIERTO". Apagados **AD07** y **"AD ganador variante"** (finalmente los dos).
-- Pendiente de decisión del dueño: volver la Madre a $230.000 (regla cumplida: retorno 3 días 2,02) y limitar o apagar AD99.
+- **La Madre sigue en $276.000 un día más (09/12)**: el dueño prefiere probar cada cambio al menos 2-3 días. Se evalúa el 09/12 a la noche con 2 días completos en $276k.
+- Pendiente: limitar o apagar AD99.
 
 ## Diversificar campañas (dueño, 08/12/2026)
 - El dueño quiere **diversificar: no depender de una sola campaña** (campañas, ángulos, advertoriales). Va a pasar un video de Lauti Cardoso (consultoría de e-commerce) como referencia.
