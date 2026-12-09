@@ -33,3 +33,20 @@ Comparación: el guante deja ~$22.000 por pedido con un ROAS de equilibrio de ~1
 
 ## Dónde conseguirlo
 China (Alibaba/1688): es liviano y se manda enrollado, así que el flete aéreo sale barato. Pedir cotización de 2-3 proveedores y una muestra.
+
+## Actualización 09/12/2026: el dueño pasó la publicación de ML + competencia en Meta
+Publicación de ML que mandó el dueño: **"Rascador Autoadhesivo Premium Sillón Esquinero Gatos 100x50"** (MLA3018530666). No pude ver precio ni vendidos: ML pide verificación de cuenta.
+
+**Anuncios activos en Meta (búsqueda por texto, 09/12):**
+| Anunciante | País | Desde | Lectura |
+|---|---|---|---|
+| **Superpets** | 🇦🇷 | 03/12 | "Rascador autoadhesivo 100×50 cm": **probablemente el mismo vendedor de la publicación de ML** ("Super Pets") pasando a Meta |
+| **Fluffy Pets** | 🇦🇷 | 21/10 y 11/11 | "Dejá de tapar tu sillón 🛋️🚫": **~7 semanas activo**, la señal más fuerte en Argentina |
+| Rascadores Habitaria | 🇨🇱 | 25/11 | 4 anuncios, "Protector de sofá desde $15.000 CLP" |
+| Noble Paw Co. | 🇲🇽 | 12/11 | "Protegé tu sillón, cuidá a tu gato" |
+| Vowexa | 🇪🇸 | 05/12 | "Protector antiarañazos para sofá" |
+| Red Vitallyra / Growarcx / Dailynestbarn | 🇫🇷🇪🇺 | 05-07/12 | **~10 páginas clonadas** con el mismo anuncio ("Ruban de protection anti-griffes"): dropshippers escalando en Europa |
+| Pratio Maison | 🇫🇷 | 26/11 | "Adieu les griffures !" |
+| Afiliados de Shopee | 🇧🇷 | 22/08 | "Arranhador Adesivo Premium", **activo hace ~3,5 meses** |
+
+**Lectura:** el producto está validado (Brasil hace meses, Europa escalando ahora). En Argentina ya hay 2 jugadores en Meta (Fluffy Pets y Superpets), pero con poco volumen de anuncios: hay espacio, aunque ya no somos los primeros. El ángulo que más se repite es "dejá de tapar el sillón / chau arañazos". Falta el costo real (cotización de China o mayorista).
