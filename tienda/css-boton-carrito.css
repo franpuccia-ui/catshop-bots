@@ -1,5 +1,5 @@
 /* ============================================================
-   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v3.1 · 09/12/2026
+   Cat Shop — Botón del carrito: "INICIAR COMPRA SEGURA 🔒" · v3.2 · 09/12/2026
    Dónde va: Diseño → Personalizar → Edición avanzada de CSS (pegar al final,
    reemplazando la versión anterior).
    El botón original es un <input> (no acepta texto por CSS):
@@ -13,13 +13,16 @@
   position: relative !important;
   display: flex !important;
   flex-direction: column;
+  gap: 14px; /* aire entre "Iniciar compra" y el botón de Pago Nube */
 }
+/* Pago Nube puede traer márgenes propios (negativos) que se comen el aire */
+#ajax-cart-submit-div > :not(input[name="go_to_checkout"]) { margin-top: 0 !important; }
 #ajax-cart-submit-div > input[name="go_to_checkout"] {
   order: -1; /* siempre primero, aunque Pago Nube agregue su botón antes */
   color: transparent !important;
   height: 54px !important;
   line-height: 1 !important;
-  margin-bottom: 14px !important; /* aire entre este botón y el de Pago Nube */
+  margin: 0 !important;
 }
 #ajax-cart-submit-div::after {
   content: "INICIAR COMPRA SEGURA 🔒";
