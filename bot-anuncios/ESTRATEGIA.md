@@ -36,6 +36,11 @@
   - Excluir "Compradores 180 días".
   - Sale a las 00:00 del 11/12 y no se toca por 3 días. Después se queda el piso que mejor rinda.
 
+- **Armada por el bot en BORRADOR (10/12, a pedido del dueño):** campaña "🔥 11/12 M. ROAS Guantes – Escala" (id 120252627860620738), ventas, ABO, arranca 11/12 a las 00:00.
+  - Conjuntos: ROAS 1.9, ROAS 2.0 y ROAS 2.1. Cada uno con $40.000/día, compras del píxel, atribución 7 días clic + 1 día vista, público amplio en Argentina y excluye "Compradores 180 días".
+  - Cada conjunto lleva AD101, AD100 y AD01 con su ID de publicación y todas las mejoras automáticas de Meta apagadas.
+  - **La publica el dueño** después de revisarla.
+
 ## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
 **Lo que plantea el video:**
 - **CBO Madre:**
