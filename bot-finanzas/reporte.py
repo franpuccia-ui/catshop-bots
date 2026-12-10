@@ -72,7 +72,7 @@ def periodo(nombre, ini, fin, dias_equiv):
     pct_imp_ventas = imp.get("ventas_pct")
     imp_ventas = ventas_netas * pct_imp_ventas / 100 if pct_imp_ventas is not None else 0
     if pct_imp_ventas is None:
-        faltan.append("impuestos sobre ventas (monotributo/IIBB/IVA, impuesto al cheque)")
+        faltan.append("retenciones de IIBB e impuesto al cheque que descuentan Pago Nube/Mercado Pago al acreditar (falta el % real)")
     fijos_mes = COSTOS.get("fijos_mensuales") or {}
     fijos_conocidos = {k: v for k, v in fijos_mes.items() if isinstance(v, (int, float))}
     fijos_sin_monto = [k for k, v in fijos_mes.items() if not isinstance(v, (int, float))]
@@ -127,8 +127,8 @@ def cascada(p):
         ("− Publicidad Meta", -p["publicidad_meta"]),
         ("− Impuestos sobre la publicidad", -p["impuestos_publicidad"]),
         ("= Contribución", p["contribucion"]),
-        ("− Impuestos sobre ventas", -p["impuestos_ventas"]),
-        ("− Costos fijos (prorrateados)", -p["fijos_prorrateados"]),
+        ("− Retenciones IIBB / impuesto al cheque", -p["impuestos_ventas"]),
+        ("− Costos fijos prorrateados (monotributo, contadora, etc.)", -p["fijos_prorrateados"]),
         ("− Otros costos variables", -p["otros_variables"]),
         ("= GANANCIA NETA ESTIMADA", p["ganancia_neta"]),
     ]

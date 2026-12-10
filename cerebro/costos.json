@@ -40,13 +40,16 @@
     "publicidad_pct": 0,
     "ventas_pct": null,
     "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas.",
-    "_nota_publicidad": "El dueño pidió NO contar el IVA de Meta (09/12/2026)."
+    "_nota_publicidad": "El dueño pidió NO contar el IVA de Meta (09/12/2026).",
+    "_nota_ventas": "Monotributo va en fijos ($5.000/mes). IIBB: no se paga mensual; solo retenciones/percepciones que Pago Nube/Mercado Pago descuentan en cada cobro (no aparecen en los pedidos de Tiendanube). Falta el % real: sale de comparar lo cobrado vs lo acreditado en una liquidación (dato del dueño 09/12/2026)."
   },
   "fijos_mensuales": {
     "plan Tiendanube": null,
     "Scalafy": null,
     "apps de Tiendanube": null,
-    "otros (dominio, herramientas, contador)": null
+    "monotributo": 5000,
+    "contadora": 100000,
+    "otros (dominio, herramientas)": null
   },
   "otros_variables_mensuales": {
     "reenvíos y devoluciones del correo": null,
