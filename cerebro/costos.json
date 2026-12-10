@@ -16,6 +16,14 @@
     "contenedor": {
       "costo": 19975,
       "nombre": "Contenedor Plegable de Alimento (importado, dato del dueño 02/12/2026)"
+    },
+    "catnip": {
+      "costo": 4200,
+      "nombre": "Juguete Interactivo para Gatos con Catnip Natural (dato del dueño 09/12/2026, provisorio)"
+    },
+    "pelota": {
+      "costo": 4200,
+      "nombre": "Pelota Inteligente para Perros y Gatos (dato del dueño 09/12/2026, provisorio)"
     }
   },
   "comisiones": {
@@ -26,12 +34,13 @@
       "6": 12.6
     }
   },
-  "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido.",
+  "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido. | Comisión de Mercado Pago billetera: el dueño la confirma (recordatorio 10/12/2026).",
   "packaging_por_pedido": 0,
   "impuestos": {
-    "publicidad_pct": null,
+    "publicidad_pct": 0,
     "ventas_pct": null,
-    "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas."
+    "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas.",
+    "_nota_publicidad": "El dueño pidió NO contar el IVA de Meta (09/12/2026)."
   },
   "fijos_mensuales": {
     "plan Tiendanube": null,
