@@ -26,3 +26,10 @@ Riesgos:
   2. **China (Alibaba / 1688)**: es un producto común ("cotton rope cat bed / woven cat basket with ball"). Pedir precio por 100-300 unidades, medidas de la caja master y flete.
   3. **Importadores de mascotas que ya conoce el dueño** (preguntar si alguno lo trae).
 - No pude verificar precios: ML y Alibaba no se pueden leer desde el entorno.
+
+## Peso y flete del canasto (estimado 10/12/2026, publicaciones de Walmart/OnBuy)
+- Medidas: S 35 cm · M 40-42 cm · L 45-48 cm de diámetro, 12-15 cm de alto. **Peso: ~450-750 g.**
+- **Viene aplastado:** caja de ~35×35×7 cm para el chico. Para el mediano, estimado ~42×42×8 cm.
+- Peso que cobra el avión (el mayor entre real y volumétrico, largo×ancho×alto/5000): chico ~1,7 kg · mediano **~2,8 kg** por unidad (el volumen pesa más que el producto).
+- Sin batería ni líquidos: **se puede traer por avión** sin restricciones especiales.
+- **Conclusión:** avión para muestras y un primer lote de test (30-50 unidades). Para escalar: barco consolidado o artesano local. Confirmar tarifa por kg y régimen (courier / puerta a puerta) con el despachante.
