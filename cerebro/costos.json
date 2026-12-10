@@ -34,7 +34,15 @@
       "3": 20.014,
       "6": 24.611
     },
-    "_nota": "Pago Nube = tasa (7,369% con IVA+IIBB, liberación a 1 día) + costo de financiación en cuotas sin interés (+IVA). Financiación según el panel del dueño (09/12/2026): 2 cuotas 7,7%+IVA, 3 cuotas 10,45%+IVA (coincide con la venta #5670), 6 cuotas 14,25%+IVA (mínimo de compra $80.000). Transferencia 1,815% (venta #5675). Débito y billetera usan la tasa de 1 pago hasta confirmar. Si se elige un plazo de liberación más largo, la tasa puede bajar: pedir la tabla."
+    "_nota": "Pago Nube = tasa (7,369% con IVA+IIBB, liberación a 1 día) + costo de financiación en cuotas sin interés (+IVA). Financiación según el panel del dueño (09/12/2026): 2 cuotas 7,7%+IVA, 3 cuotas 10,45%+IVA (coincide con la venta #5670), 6 cuotas 14,25%+IVA (mínimo de compra $80.000). Transferencia 1,815% (venta #5675). Débito y billetera usan la tasa de 1 pago hasta confirmar. Si se elige un plazo de liberación más largo, la tasa puede bajar: pedir la tabla. Débito confirmado: misma tasa que crédito (tabla de plazos).",
+    "plazos_liberacion_tarjeta": {
+      "_nota": "Tasa Pago Nube para crédito, débito y MODO según plazo de retiro (con IVA). Panel del dueño 09/12/2026. Hoy elige 1 día.",
+      "1": 7.369,
+      "7": 5.312,
+      "14": 4.223,
+      "30": 3.594,
+      "elegido": 1
+    }
   },
   "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido. | Comisión de Mercado Pago billetera: el dueño la confirma (recordatorio 10/12/2026).",
   "packaging_por_pedido": 0,
