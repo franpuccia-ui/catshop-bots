@@ -72,7 +72,7 @@ def periodo(nombre, ini, fin, dias_equiv):
     pct_imp_ventas = imp.get("ventas_pct")
     imp_ventas = ventas_netas * pct_imp_ventas / 100 if pct_imp_ventas is not None else 0
     if pct_imp_ventas is None:
-        faltan.append("confirmar si las tasas de tarjeta (7,3% / 12,6%) ya incluyen IVA + IIBB; impuesto al cheque del banco")
+        faltan.append("impuesto al cheque del banco (débitos y créditos)")
     fijos_mes = COSTOS.get("fijos_mensuales") or {}
     fijos_conocidos = {k: v for k, v in fijos_mes.items() if isinstance(v, (int, float))}
     fijos_sin_monto = [k for k, v in fijos_mes.items() if not isinstance(v, (int, float))]
