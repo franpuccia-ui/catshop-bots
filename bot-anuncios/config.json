@@ -2,7 +2,7 @@
   "api_version": "v21.0",
   "ad_account_id": "act_1387768889073714",
   "criterios": {
-    "roas_equilibrio": 1.75,
+    "roas_equilibrio": 1.88,
     "roas_objetivo": 2.3,
     "roas_escalar": 2.6,
     "cpa_objetivo": 16400,
@@ -21,5 +21,5 @@
     ],
     "dia_para_escalar": "viernes (programado para las 00:00 del sábado)"
   },
-  "_nota_umbrales": "Actualizado 30/11/2026 con datos reales de Tiendanube: el valor de compra de Meta INCLUYE el envío; ganancia bruta por pedido ~$21.959; ROAS de equilibrio 1,72. Objetivo/escala provisorios hasta que el dueño defina la ganancia por pedido deseada."
+  "_nota_umbrales": "Actualizado 30/11/2026 con datos reales de Tiendanube: el valor de compra de Meta INCLUYE el envío; ganancia bruta por pedido ~$21.959; ROAS de equilibrio 1,72. Objetivo/escala provisorios hasta que el dueño defina la ganancia por pedido deseada. | 09/12/2026: comisiones reales de Pago Nube verificadas (3 cuotas = 20%, no 12,6%) → ROAS de equilibrio 1.88 (ganancia bruta/pedido ~$20,528, ticket ~$38,547)."
 }

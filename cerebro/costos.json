@@ -29,11 +29,12 @@
   "comisiones": {
     "transferencia": 1.815,
     "cuotas": {
-      "1": 7.3,
-      "3": 12.6,
-      "6": 12.6
+      "1": 7.369,
+      "2": 20.01,
+      "3": 20.01,
+      "6": 20.01
     },
-    "_nota": "Pago Nube cobra 'Tasa + IVA + IIBB' en un solo número. Transferencia verificada con la venta #5675 (09/12/2026): $660,95 sobre $36.415,98 = 1,815%. Falta verificar si 7,3% (1 cuota) y 12,6% (3 cuotas) ya incluyen IVA + IIBB."
+    "_nota": "Pago Nube cobra 'Tasa + IVA + IIBB' y, en cuotas sin interés, además 'Cuotas + IVA + IIBB'. Verificado con capturas del dueño (09/12/2026): transferencia #5675 = 1,815%; 1 pago #5617 = 7,369%; 3 cuotas #5670 = 7,369% tasa + 12,644% cuotas = 20,01%. 2 y 6 cuotas: sin verificar, se usa 20,01% (conservador). Débito y billetera usan la de 1 pago hasta confirmar."
   },
   "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido. | Comisión de Mercado Pago billetera: el dueño la confirma (recordatorio 10/12/2026).",
   "packaging_por_pedido": 0,
