@@ -24,6 +24,7 @@
 - **La Fábrica deja el guante** y pasa a hacer anuncios para la próxima oferta: la **alfombra rascadora**.
 - Los CS- que ya están activos siguen con las reglas de siempre. meme-01 tiene la mejor señal (pago iniciado a $3.800), así que se deja correr.
 - **Hoy a la tarde-noche:** ver qué anuncios escalar en una campaña aparte y de qué tipo (cost cap, tope de ROAS o subir Renov. 13). La idea es llegar escalados al fin de semana, que son los días más fuertes. Candidatos: AD43, AD01, AD101 y AD100.
+- **Candidatos elegidos por el dueño (10/12, 14:48): AD101, AD100 y AD01.** AD43 queda afuera: está en su propia campaña (Renov. 13) y su frecuencia de 14 días es 2,39, cerca de la fatiga (2,5). Propuesta del bot: CBO con tope de costo por venta (cost cap) de $13.000, $90.000/día, mismos IDs de publicación, público amplio, que arranque a las 00:00 del 11/12 para que aprenda el viernes. Pendiente el OK del dueño.
 
 ## Meta de ganancia y plan de escala con cost cap (01/12/2026)
 **Lo que quiere el dueño:** escalar en ventas **y** en margen. Prefiere vender menos y ganar **$180-200k por día** que vender 70 y ganar $100k.
