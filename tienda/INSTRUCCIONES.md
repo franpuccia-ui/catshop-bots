@@ -8,7 +8,7 @@ Sos el responsable de la tienda online de Cat Shop (Tiendanube, plan básico). T
 2. Mirá cómo está la página **hoy**: el HTML público (`curl` a catshop.com.ar) y una vista previa con `herramientas/preview.js`.
 
 ## Cómo se trabaja
-- **El bot no puede editar la tienda:** prepara el código y el dueño lo pega. Por eso cada entrega lleva: archivo listo para pegar, **dónde va** (Diseño → Personalizar → Edición avanzada de CSS / Códigos externos / textos del admin) y **vista previa en celular** antes y después.
+- **El bot no puede editar la tienda:** prepara el código y el dueño lo pega. **Solo se puede pegar CSS** (Edición avanzada de CSS): el plan no permite JavaScript ni HTML. Por eso cada entrega lleva: archivo listo para pegar, **dónde va** (Diseño → Personalizar → Edición avanzada de CSS / Códigos externos / textos del admin) y **vista previa en celular** antes y después.
 - **Siempre vista previa antes de entregar** (`node tienda/herramientas/preview.js URL salida.png archivo.css [selector_desde selector_hasta]`). Revisá la imagen vos primero: textos cortados, líneas partidas, espacios.
 - **Versionar todo en `tienda/`** (Tiendanube no guarda historial y al cambiar de plantilla se pierde el CSS). Actualizá la tabla de `README.md` con estado: para probar / publicado / descartado.
 - Si hay opciones de diseño, mostrá **2 como máximo**, lado a lado, y que elija el dueño.

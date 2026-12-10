@@ -1,0 +1,108 @@
+/* ============================================================
+   Cat Shop — Barra superior navideña (SOLO CSS, sin reloj) · v1 · 10/12/2026
+   Dónde va: Diseño → Personalizar → Edición avanzada de CSS (pegar al final).
+   Usa la barra de anuncios de la plantilla (tiene que estar ACTIVA) y
+   reemplaza sus mensajes por:
+     ✦ OFERTA DE NAVIDAD / TERMINA HOY            (franja roja)
+     10% OFF con transferencia ✦ 3 y 6 cuotas…     (franja verde)
+   Los textos están acá abajo (content: "..."). Para sacarla: borrar este bloque.
+   Plan básico: no se puede agregar JavaScript, por eso no hay reloj.
+   ============================================================ */
+
+/* Letra del título (Playfair Display, de Google Fonts) */
+@font-face {
+  font-family: "CS Playfair";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebunDXbtPK_l2q.woff2) format("woff2");
+}
+
+/* Contenedor: franja roja con "nieve" arriba (64px) + franja verde abajo (34px) */
+.js-adbar-primary {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  height: 98px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  font-family: Poppins, sans-serif;
+  text-transform: none !important; /* la plantilla pone todo en mayúsculas */
+  letter-spacing: 0 !important;
+  background:
+    linear-gradient(#1F3B33, #1F3B33) bottom / 100% 34px no-repeat,
+    radial-gradient(circle, rgba(255,255,255,.13) 1.6px, transparent 2px) 0 0 / 34px 34px,
+    radial-gradient(circle, rgba(255,255,255,.08) 1.2px, transparent 1.6px) 17px 17px / 34px 34px,
+    linear-gradient(180deg, #9E2A2F 0%, #7A1C22 100%) top / 100% 64px no-repeat !important;
+}
+/* Los mensajes originales se ocultan; sus contenedores quedan solo como "ganchos" */
+.js-adbar-primary .js-adbar-content,
+.js-adbar-primary .js-adbar-messages-container { display: contents !important; }
+.js-adbar-primary .js-adbar-message-container { display: none !important; }
+
+/* Fila 1 (roja): "✦ OFERTA DE " + "NAVIDAD" en dorado */
+.js-adbar-primary::before,
+.js-adbar-primary .js-adbar-content::before {
+  order: 1;
+  margin-top: 11px;
+  height: 24px;
+  line-height: 24px;
+  font-family: "CS Playfair", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 19px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: pre;
+}
+.js-adbar-primary::before { content: "✦ OFERTA DE "; color: #FFFFFF; }
+.js-adbar-primary .js-adbar-content::before { content: "NAVIDAD"; color: #E3C381; }
+
+/* Fila 1, renglón 2: "TERMINA HOY" */
+.js-adbar-primary .js-adbar-messages-container::before {
+  content: "TERMINA HOY";
+  order: 2;
+  flex-basis: 100%;
+  text-align: center;
+  height: 29px;
+  line-height: 20px;
+  padding-top: 2px;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  color: #E3C381;
+}
+
+/* Fila 2 (verde): "10% OFF con transferencia ✦ 3 y 6 cuotas sin interés" */
+.js-adbar-primary .js-adbar-messages-container::after,
+.js-adbar-primary .js-adbar-content::after,
+.js-adbar-primary::after {
+  order: 3;
+  height: 34px;
+  line-height: 34px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FFFFFF;
+  white-space: pre;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.js-adbar-primary .js-adbar-messages-container::after { content: "10% OFF con transferencia"; }
+.js-adbar-primary .js-adbar-content::after { content: "  ✦  "; color: #E3C381; }
+.js-adbar-primary::after { content: "3 y 6 cuotas sin interés"; }
+
+/* Celulares angostos: todo un poco más chico para que entre en una línea */
+@media (max-width: 400px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: clamp(15px, 5vw, 19px); }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: clamp(10.5px, 3.3vw, 13px); }
+}
+@media (min-width: 768px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: 21px; }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: 14px; }
+}
