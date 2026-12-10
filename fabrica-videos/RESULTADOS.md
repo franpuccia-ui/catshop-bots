@@ -84,3 +84,11 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 - **Comparación de fuentes desde 02/12:**
   - Réplicas del dueño: 5 anuncios, 3 ganadores (AD99, AD101, AD100).
   - Fábrica: ~10 anuncios, 0 ganadores confirmados (meme-01 en observación).
+
+### 10/12/2026 — decisión del dueño
+- **La Fábrica deja de hacer anuncios del guante.** El dueño los hace con réplicas de la competencia: desde 02/12, réplicas 3 ganadores de 5 y Fábrica 0 de ~10.
+- **Nuevo foco: la alfombra rascadora (próxima oferta).** La ficha del producto está en `bot-productos/fichas/2026-12-02-alfombra-rascadora-sillon.md`.
+- **Lo aprendido con el guante que conviene llevar a la alfombra:**
+  - Lo que vende: problema real primero, demostración clara, persona real, oferta y cuotas visibles.
+  - Lo que no funcionó: ángulos inventados desde cero y clips reciclados que se ven "de anuncio".
+  - Lo que más prometió de la Fábrica: el formato meme (meme-01).

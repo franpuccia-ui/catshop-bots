@@ -19,6 +19,12 @@
   - Acceso del bot: pedir lectura de la API de TikTok Ads (requiere app de desarrollador; tarda días). Mientras, el dueño pasa capturas o exportaciones.
 - Más adelante se les pone nombre a los bots.
 
+## Decisiones del 10/12/2026
+- **Los anuncios del guante los hace solo el dueño, con réplicas** de la competencia (hay ~3.600 anuncios para sacar). Desde 02/12 las réplicas dieron 3 ganadores en 5 (AD99, AD101, AD100) y la Fábrica 0 en ~10.
+- **La Fábrica deja el guante** y pasa a hacer anuncios para la próxima oferta: la **alfombra rascadora**.
+- Los CS- que ya están activos siguen con las reglas de siempre. meme-01 tiene la mejor señal (pago iniciado a $3.800), así que se deja correr.
+- **Hoy a la tarde-noche:** ver qué anuncios escalar en una campaña aparte y de qué tipo (cost cap, tope de ROAS o subir Renov. 13). La idea es llegar escalados al fin de semana, que son los días más fuertes. Candidatos: AD43, AD01, AD101 y AD100.
+
 ## Meta de ganancia y plan de escala con cost cap (01/12/2026)
 **Lo que quiere el dueño:** escalar en ventas **y** en margen. Prefiere vender menos y ganar **$180-200k por día** que vender 70 y ganar $100k.
 
