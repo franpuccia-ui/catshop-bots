@@ -27,12 +27,13 @@
     }
   },
   "comisiones": {
-    "transferencia": 1.5,
+    "transferencia": 1.815,
     "cuotas": {
       "1": 7.3,
       "3": 12.6,
       "6": 12.6
-    }
+    },
+    "_nota": "Pago Nube cobra 'Tasa + IVA + IIBB' en un solo número. Transferencia verificada con la venta #5675 (09/12/2026): $660,95 sobre $36.415,98 = 1,815%. Falta verificar si 7,3% (1 cuota) y 12,6% (3 cuotas) ya incluyen IVA + IIBB."
   },
   "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido. | Comisión de Mercado Pago billetera: el dueño la confirma (recordatorio 10/12/2026).",
   "packaging_por_pedido": 0,
@@ -41,7 +42,7 @@
     "ventas_pct": null,
     "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas.",
     "_nota_publicidad": "El dueño pidió NO contar el IVA de Meta (09/12/2026).",
-    "_nota_ventas": "Monotributo va en fijos ($5.000/mes). IIBB: no se paga mensual; solo retenciones/percepciones que Pago Nube/Mercado Pago descuentan en cada cobro (no aparecen en los pedidos de Tiendanube). Falta el % real: sale de comparar lo cobrado vs lo acreditado en una liquidación (dato del dueño 09/12/2026)."
+    "_nota_ventas": "Monotributo en fijos. En ventas por Pago Nube, la retención de IIBB ya viene dentro de la tasa ('Tasa Pago Nube + IVA + IIBB'), así que se cubre con la comisión. Queda pendiente: impuesto al cheque/bancos y ventas fuera de Pago Nube."
   },
   "fijos_mensuales": {
     "plan Tiendanube": null,
