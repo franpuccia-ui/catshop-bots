@@ -30,11 +30,11 @@
     "transferencia": 1.815,
     "cuotas": {
       "1": 7.369,
-      "2": 20.01,
-      "3": 20.01,
-      "6": 20.01
+      "2": 16.686,
+      "3": 20.014,
+      "6": 24.611
     },
-    "_nota": "Pago Nube cobra 'Tasa + IVA + IIBB' y, en cuotas sin interés, además 'Cuotas + IVA + IIBB'. Verificado con capturas del dueño (09/12/2026): transferencia #5675 = 1,815%; 1 pago #5617 = 7,369%; 3 cuotas #5670 = 7,369% tasa + 12,644% cuotas = 20,01%. 2 y 6 cuotas: sin verificar, se usa 20,01% (conservador). Débito y billetera usan la de 1 pago hasta confirmar."
+    "_nota": "Pago Nube = tasa (7,369% con IVA+IIBB, liberación a 1 día) + costo de financiación en cuotas sin interés (+IVA). Financiación según el panel del dueño (09/12/2026): 2 cuotas 7,7%+IVA, 3 cuotas 10,45%+IVA (coincide con la venta #5670), 6 cuotas 14,25%+IVA (mínimo de compra $80.000). Transferencia 1,815% (venta #5675). Débito y billetera usan la tasa de 1 pago hasta confirmar. Si se elige un plazo de liberación más largo, la tasa puede bajar: pedir la tabla."
   },
   "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido. | Comisión de Mercado Pago billetera: el dueño la confirma (recordatorio 10/12/2026).",
   "packaging_por_pedido": 0,
