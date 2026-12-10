@@ -27,5 +27,20 @@
     }
   },
   "_pendiente": "Confirmar comisión de 6 cuotas (se usa 12,6% provisorio) y costo de packaging por pedido.",
-  "packaging_por_pedido": 0
+  "packaging_por_pedido": 0,
+  "impuestos": {
+    "publicidad_pct": null,
+    "ventas_pct": null,
+    "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas."
+  },
+  "fijos_mensuales": {
+    "plan Tiendanube": null,
+    "Scalafy": null,
+    "apps de Tiendanube": null,
+    "otros (dominio, herramientas, contador)": null
+  },
+  "otros_variables_mensuales": {
+    "reenvíos y devoluciones del correo": null,
+    "cambios/garantía 60 días": null
+  }
 }

@@ -1,1 +1,1 @@
-# bot-finanzas — pendiente (ver ROADMAP.md)
+# 💰 Bot de finanzas — ver INSTRUCCIONES.md

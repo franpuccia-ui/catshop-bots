@@ -9,7 +9,8 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 - `fabrica-videos/` — edición de anuncios (ver su INSTRUCCIONES.md).
 - `tienda/` — bot de tienda/landings: código para Tiendanube, vistas previas y medición.
 - `bot-productos/` — búsqueda y validación de productos nuevos del nicho mascotas.
-- `bot-atencion/`, `bot-finanzas/`, `bot-envios/` — pendientes (ver `ROADMAP.md`).
+- `bot-finanzas/` — reportes de rentabilidad (diarios, semanales, mensuales).
+- `bot-atencion/`, `bot-envios/` — pendientes (ver `ROADMAP.md`).
 
 ## Reglas para todos los bots
 1. **Leé primero las instrucciones del bot** (`<bot>/INSTRUCCIONES.md`) y su memoria (`<bot>/aprendizajes.md`).
