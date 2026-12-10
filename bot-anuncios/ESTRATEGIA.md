@@ -19,6 +19,43 @@
   - Acceso del bot: pedir lectura de la API de TikTok Ads (requiere app de desarrollador; tarda días). Mientras, el dueño pasa capturas o exportaciones.
 - Más adelante se les pone nombre a los bots.
 
+## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
+**Lo que plantea el video:**
+- **CBO Madre:**
+  - 1 solo conjunto con 30-50 anuncios (todo junto: formatos y ángulos distintos), excluyendo a los compradores.
+  - 3 días sin tocar nada después de armarla.
+  - Renovación **semanal**: 15-20 anuncios nuevos de una sola vez, con calidad antes que cantidad.
+  - Limpieza semanal: se apagan los que gastaron más que el costo por venta promedio, tienen ROAS por debajo del ideal o no gastaron en los últimos 7 días.
+  - Recién al llegar a 70 anuncios se abre otro conjunto.
+  - Escala vertical: +20-30%, o +50-60% si el ROAS duplica el de equilibrio.
+- **Escala:** campaña con puja (bid cap, cost cap o equivalente) con **1 conjunto y 1 sola puja**.
+  - Lleva solo los 10-15 anuncios con **más de 30 ventas**, con su ID de publicación.
+  - Si ya hay una puja probada, se sale directo con esa.
+  - Los días que arranca fuerte se "surfea": se sube el presupuesto durante la mañana.
+
+**Datos propios (10/12):**
+- La campaña **🔥 12/9 M. ROAS Guantes** (tope de ROAS mínimo) gastó $9,1 M con 719 ventas y ROAS 2,93, entre septiembre y noviembre. Fue pausada el 20/11.
+  - Los conjuntos con **piso de ROAS 2** dieron ROAS real 3,1-3,2 sobre ~$5 M de gasto.
+  - El de piso 1,9 dio 3,15. Los de piso 3 y 4 casi no gastaron.
+  - **La puja probada es ROAS mínimo 2,0.**
+- **La Madre y Renov. 13 NO excluyen compradores.** Existe el público "Compradores 180 días". Meta no deja guardar visitas o compras de la web más de 180 días; para 730 días haría falta subir la lista de clientes.
+- **Anuncios con más de 30 ventas desde septiembre:**
+  - Activos: AD43 (301), AD01 (111), AD99 (35, cansado), AD101 (32).
+  - Apagados: AD34 Escala (411), AD46 (359), AD49 (350), AD43 Escala, AD34 Copia, AD78 (ROAS 1,69), ADMAC Escala, AD11, ADMAC2, AD46 Escala, AD80, AD60, AD03 (43, ROAS 5,95), AD88.
+  - AD100 tiene 10 ventas.
+
+**Propuesta del bot (pendiente del OK del dueño):**
+1. **Campaña de escala "ESCALA – ROAS mín 2.0".**
+   - 1 conjunto, piso de ROAS 2,0 (la puja probada), $100.000/día, público amplio, excluye "Compradores 180 días".
+   - Anuncios con ID de publicación y más de 30 ventas: AD43, AD01, AD101, AD34, AD46, AD49, AD03, AD11 y ADMAC2. Si los viejos están cansados, el piso hace que Meta no les gaste.
+   - AD100 entra cuando pase las 30 ventas.
+   - Sale a las 00:00 del viernes 11/12 para que aprenda antes del finde.
+2. **Madre:**
+   - Renovación semanal: 1 día fijo, propuesto el martes, para no tocar antes del finde. Se cargan 15-20 réplicas juntas y después 3 días sin tocar.
+   - Limpieza semanal con los 3 filtros. El de "sin gasto en 7 días" choca con la regla del dueño: lo decide él.
+   - La exclusión de compradores se agrega el martes de renovación, porque cambiar el público reinicia el aprendizaje.
+3. **Renov. 13:** con la escala andando, AD43 pasa ahí. Renov. 13 se apaga después del finde, para no dividir el aprendizaje.
+
 ## Decisiones del 10/12/2026
 - **Los anuncios del guante los hace solo el dueño, con réplicas** de la competencia (hay ~3.600 anuncios para sacar). Desde 02/12 las réplicas dieron 3 ganadores en 5 (AD99, AD101, AD100) y la Fábrica 0 en ~10.
 - **La Fábrica deja el guante** y pasa a hacer anuncios para la próxima oferta: la **alfombra rascadora**.
