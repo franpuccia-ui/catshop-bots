@@ -6,7 +6,7 @@ y arma la cascada de rentabilidad, marcando qué costos todavía NO se conocen.
 
 Uso:
     python3 bot-finanzas/reporte.py dia      # hoy hasta ahora, ayer y promedio de los 7 días anteriores
-    python3 bot-finanzas/reporte.py semana   # últimos 7 días completos vs. los 7 anteriores
+    python3 bot-finanzas/reporte.py semana   # semanas de lunes a domingo: en curso vs mismo tramo anterior + última cerrada vs la previa
     python3 bot-finanzas/reporte.py mes      # mes en curso vs. mismo tramo del mes anterior (el día 1: mes cerrado)
     agregar --json para la salida en JSON.
 
@@ -172,8 +172,16 @@ def main():
                 p7[k] = p7[k] / 7
         P.append(p7)
     elif tipo == "semana":
-        P = [periodo("Últimos 7 días", hoy - timedelta(days=7), hoy, 7),
-             periodo("7 días anteriores", hoy - timedelta(days=14), hoy - timedelta(days=7), 7)]
+        # Semanas de lunes a domingo (pedido del dueño 09/12/2026)
+        lunes = hoy - timedelta(days=hoy.weekday())
+        lun_ant = lunes - timedelta(days=7)
+        P = []
+        if ahora > lunes + timedelta(hours=12):  # ya hay datos de la semana en curso
+            tramo = ahora - lunes
+            P.append(periodo(f"Semana en curso (lun {lunes.strftime('%d/%m')} → ahora)", lunes, ahora, tramo.total_seconds() / 86400))
+            P.append(periodo("Mismo tramo semana pasada", lun_ant, lun_ant + tramo, tramo.total_seconds() / 86400))
+        P.append(periodo(f"Semana {lun_ant.strftime('%d/%m')}-{(lunes - timedelta(days=1)).strftime('%d/%m')}", lun_ant, lunes, 7))
+        P.append(periodo(f"Semana {(lun_ant - timedelta(days=7)).strftime('%d/%m')}-{(lun_ant - timedelta(days=1)).strftime('%d/%m')}", lun_ant - timedelta(days=7), lun_ant, 7))
     elif tipo == "mes":
         if ahora.day == 1:  # mes cerrado
             fin = hoy

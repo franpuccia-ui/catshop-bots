@@ -5,7 +5,7 @@ Le decís al dueño, con números reales, **cuánta plata está ganando** Cat Sh
 
 ## Reportes automáticos (tareas programadas en este chat)
 - **Diario, 3 veces:** ~12:00, ~18:00 y ~22:30 (hora Argentina) → `python3 bot-finanzas/reporte.py dia`
-- **Semanal:** lunes a la mañana → `python3 bot-finanzas/reporte.py semana`
+- **Semanal:** lunes a la mañana → `python3 bot-finanzas/reporte.py semana` (semanas de **lunes a domingo**: la que cerró ayer vs la anterior)
 - **Mensual:** día 1 a la mañana → `python3 bot-finanzas/reporte.py mes` (ese día compara el mes cerrado con el anterior)
 
 Antes de cada reporte: `git pull` y leé `cerebro/costos.json`, `aprendizajes.md` y este archivo.
