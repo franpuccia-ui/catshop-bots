@@ -1,0 +1,81 @@
+<!-- ============================================================
+     Cat Shop — Barra superior con contador "TERMINA HOY" · v1 · 10/12/2026
+     Dónde va: Configuración → Códigos externos (código en todas las páginas).
+     Qué hace: arriba de todo muestra la oferta + un contador que llega a 0
+     a la medianoche (hora de Argentina) y vuelve a arrancar cada día
+     (decisión del dueño, 10/12/2026).
+     Mientras esté activa, oculta la barra de anuncios naranja de la plantilla.
+     Para cambiar textos: editar CONFIG. Para apagarla: borrar este código
+     (la barra naranja vuelve sola).
+     ============================================================ -->
+<script>
+(function () {
+  var CONFIG = {
+    titulo: 'OFERTA DE NAVIDAD',
+    subtitulo: 'TERMINA HOY',
+    beneficios: '<b>10% OFF</b> con transferencia <span class="cs-sep">✦</span> <b>3 y 6 cuotas</b> sin interés',
+    // Último día que se muestra (después desaparece sola, para que no quede "Navidad" en enero)
+    mostrarHasta: '2026-12-25'
+  };
+
+  var AR_OFFSET_MS = 3 * 60 * 60 * 1000; // Argentina = UTC-3, sin horario de verano
+
+  function hoyAR() { return new Date(Date.now() - AR_OFFSET_MS).toISOString().slice(0, 10); }
+  if (hoyAR() > CONFIG.mostrarHasta) return;
+
+  var css =
+    '#cs-countdown{font-family:Poppins,sans-serif;width:100%;}' +
+    '#cs-countdown .cs-top{background:#1F3A5F;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;}' +
+    '#cs-countdown .cs-title{font-weight:700;font-size:15px;letter-spacing:.6px;line-height:1.2;white-space:nowrap;}' +
+    '#cs-countdown .cs-sub{font-weight:600;font-size:11px;letter-spacing:1.6px;color:#DCE6F2;margin-top:2px;white-space:nowrap;}' +
+    '#cs-countdown .cs-timer{display:flex;align-items:center;gap:4px;flex-shrink:0;}' +
+    '#cs-countdown .cs-box{background:#fff;color:#1F3A5F;font-weight:700;font-size:18px;min-width:38px;height:36px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;}' +
+    '#cs-countdown .cs-box.cs-s{background:#4F7CAC;color:#fff;}' +
+    '#cs-countdown .cs-colon{font-weight:700;color:#DCE6F2;}' +
+    '#cs-countdown .cs-bottom{background:#DCE6F2;color:#1F3A5F;text-align:center;font-size:13px;padding:6px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}' +
+    '#cs-countdown .cs-bottom b{font-weight:700;}' +
+    '#cs-countdown .cs-sep{color:#4F7CAC;margin:0 4px;}' +
+    '@media (min-width:768px){#cs-countdown .cs-top{justify-content:center;gap:28px;}#cs-countdown .cs-title{font-size:17px;}#cs-countdown .cs-bottom{font-size:14px;}}' +
+    /* oculta la barra de anuncios de la plantilla mientras esté el contador */
+    '.js-adbar-primary{display:none !important;}';
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function montar() {
+    if (document.getElementById('cs-countdown')) return;
+    var st = document.createElement('style');
+    st.textContent = css;
+    document.head.appendChild(st);
+
+    var bar = document.createElement('div');
+    bar.id = 'cs-countdown';
+    bar.innerHTML =
+      '<div class="cs-top">' +
+        '<div><div class="cs-title">✨ ' + CONFIG.titulo + '</div><div class="cs-sub">' + CONFIG.subtitulo + '</div></div>' +
+        '<div class="cs-timer"><span class="cs-box cs-h">00</span><span class="cs-colon">:</span>' +
+        '<span class="cs-box cs-m">00</span><span class="cs-colon">:</span>' +
+        '<span class="cs-box cs-s">00</span></div>' +
+      '</div>' +
+      '<div class="cs-bottom">' + CONFIG.beneficios + '</div>';
+
+    var header = document.querySelector('.js-head-main');
+    if (header) header.insertBefore(bar, header.firstChild);
+    else document.body.insertBefore(bar, document.body.firstChild);
+
+    var h = bar.querySelector('.cs-h'), m = bar.querySelector('.cs-m'), s = bar.querySelector('.cs-s');
+    function tick() {
+      var ahoraAR = Date.now() - AR_OFFSET_MS;
+      var resto = 86400000 - (ahoraAR % 86400000); // ms hasta la medianoche de Argentina
+      var t = Math.floor(resto / 1000);
+      h.textContent = pad(Math.floor(t / 3600));
+      m.textContent = pad(Math.floor((t % 3600) / 60));
+      s.textContent = pad(t % 60);
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);
+  else montar();
+})();
+</script>
