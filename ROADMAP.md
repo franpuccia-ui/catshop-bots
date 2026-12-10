@@ -5,7 +5,7 @@
 | 1 | **Anuncios** (`bot-anuncios/`) | 🟢 Etapa 1: análisis + reporte diario | Etapa 2: ejecutar cambios con aprobación (requiere token con `ads_management`). Etapa 3: crear campañas. TikTok Ads más adelante. |
 | 2 | **Fábrica de videos** (`fabrica-videos/`) | 🟢 Armada (01/12): herramienta, estilo y canal con el bot de anuncios | Variantes de los creativos ganadores (AD43, AD34). Voz en off en español + subtítulos + gancho. Videos propios grabados con el celular. |
 | 3 | **Atención al cliente** (`bot-atencion/`) | ⚪ Pendiente | WhatsApp + Instagram + Facebook (ManyChat Pro como opción inicial). Necesita chats exportados y políticas. |
-| 4 | **Finanzas** (`bot-finanzas/`) | ⚪ Pendiente | Comprobante por foto → gasto categorizado. Dashboard ventas/gastos/ganancia (reemplazo simple de Scalafy). |
+| 4 | **Finanzas** (`bot-finanzas/`) | 🟢 Armado (10/12): reportes de rentabilidad, juntando costos faltantes | Comprobante por foto → gasto categorizado. Dashboard ventas/gastos/ganancia (reemplazo simple de Scalafy). |
 | 5 | **Envíos** (`bot-envios/`) | ⚪ Pendiente | Aviso "en sucursal" + recordatorios + reenvíos (producto oculto "Reenvío de pedido"). Probar app "llega" primero. |
 | 6 | **CEO / resumen semanal** | ⚪ Más adelante | Coordina al resto y manda un resumen los lunes. |
 
@@ -28,6 +28,7 @@ El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar b
 | 🎬 Fábrica de videos | `session_01D8EdzpjBXnrmutqy2YxLjM` | Se comunican por `fabrica-videos/RESULTADOS.md` y `REGISTRO.md` |
 | 🛍️ Bot de tienda (landings) | `session_01D8EdzqJdgvGptp45Xwkbsx` | Código para Tiendanube en `tienda/`, mide conversión antes/después |
 | 🔎 Bot de productos | `session_01D8EdzqUci3RXQaEk2dWozi` | Busca ~3 productos por semana; circuito de test con tienda, fábrica y anuncios |
+| 💰 Bot de finanzas | `session_01D8EdzsNvxiN2NYfqr2zGUy` | Reportes de rentabilidad: diario 12/18/22:30, semanal lunes, mensual día 1 |
 
 ## TikTok Ads (pedido del dueño, 01/12/2026)
 El dueño no conoce TikTok Ads y quiere que el bot de anuncios cree campañas y suba anuncios.
