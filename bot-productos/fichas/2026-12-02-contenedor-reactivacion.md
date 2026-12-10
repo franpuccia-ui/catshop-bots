@@ -41,3 +41,12 @@ A $59.990, con un costo por venta de $15.000 (peor que lo que tuvo en julio), qu
 ## Pendiente del dueño
 - Stock actual y si se puede reimportar al mismo costo.
 - OK para cambiar el precio y armar el pack (lo hace el bot de tienda) y para pedir los videos a la fábrica.
+
+## Competencia en Meta (biblioteca de anuncios, 10/12/2026)
+Búsquedas en inglés, español, portugués y francés ("collapsible/foldable pet food container", "contenedor alimento plegable/hermético", "porta ração dobrável", "conteneur croquettes pliable"):
+- **Nadie lo está escalando fuerte afuera.** Lo más cercano:
+  - *Elnaz Hamai Home Hacks* (🇺🇸, creadora de contenido), 1 anuncio del 08/12: "Space-Saving Airtight Pet Food Container 🐾✨".
+  - *Petbesty_au* (🇦🇺), contenedor de alimento **al vacío** (Vacube), anuncios desde octubre: es otro producto (más caro).
+  - Fábricas chinas (Zhengzhou Aizhuo y otras) que lo ofrecen **al por mayor**.
+- **Argentina:** *Royalpets* tiene ~14 anuncios mayoristas activos ("Los mejores precios y calidad para tu negocio!", 01/12 y 07/12) que aparecen buscando "contenedor hermético plegable". No sale de nuestra cuenta publicitaria (la campaña "Mayorista" está en pausa). Preguntarle al dueño si es su proveedor o un competidor con su nombre viejo.
+- **Lectura:** ni afuera ni acá hay alguien empujándolo con fuerza, así que el mercado está libre. La validación que tenemos son nuestras ventas (1.183 pedidos abr-nov), no la competencia.
