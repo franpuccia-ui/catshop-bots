@@ -40,6 +40,12 @@
   - Conjuntos: ROAS 1.9, ROAS 2.0 y ROAS 2.1. Cada uno con $40.000/día, compras del píxel, atribución 7 días clic + 1 día vista, público amplio en Argentina y excluye "Compradores 180 días".
   - Cada conjunto lleva AD101, AD100 y AD01 con su ID de publicación y todas las mejoras automáticas de Meta apagadas.
   - **La publica el dueño** después de revisarla.
+  - Se sumó **AD43** a los 3 conjuntos, a pedido del dueño.
+  - **Publicada por el dueño el 10/12 y programada para las 00:00 del 11/12:** 3 conjuntos × 4 anuncios = 12 anuncios, todos con su ID de publicación.
+- **Plan del dueño para esta campaña:**
+  1. Subir el presupuesto de los conjuntos que funcionen. No se toca nada los primeros 3 días: se evalúa el lunes 14/12 a la noche.
+  2. Cuando aparezcan nuevos anuncios ganadores, armar conjuntos nuevos con las pujas que se vayan validando.
+- **Cómo la sigue el bot:** en el reporte de las 20 h, una línea por conjunto con gasto, ventas, ROAS y costo por venta. Un conjunto que gasta poco los primeros días es normal con un piso de ROAS; no es una señal para tocarlo.
 
 ## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
 **Lo que plantea el video:**
