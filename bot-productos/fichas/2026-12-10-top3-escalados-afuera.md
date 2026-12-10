@@ -18,3 +18,11 @@ Riesgos:
 - Las fuentes inalámbricas llevan **batería de litio**: el flete aéreo es restringido y puede pedir certificación eléctrica. Cotizar con el despachante.
 - El conteo de Meta es por página y es estimado (incluye todos los anuncios de esa página); en estas páginas casi todos los títulos son del mismo producto.
 - La búsqueda en Argentina es por texto: puede haber vendedores en ML que no anuncian en Meta.
+
+## Proveedores en Argentina para el canasto tejido (búsqueda del 10/12/2026)
+- **No encontré un mayorista ni un importador argentino con este producto** (canasto de soga de algodón con pelota y colita).
+- Opciones:
+  1. **Artesanos de canastos de soga/cordón de algodón** (abundan en Argentina; p. ej. el catálogo de economía social de Mendoza lista productores de cestos de soga con contacto; en ML hay tiendas de deco con cestos de soga hechos en Argentina, como "Almacén de Cosillas"). Se les encarga el modelo con medida para gato + pelota con cascabel + colita. Ventaja: "hecho a mano en Argentina", rápido, sin importar. Riesgo: costo por unidad y capacidad de volumen.
+  2. **China (Alibaba / 1688)**: es un producto común ("cotton rope cat bed / woven cat basket with ball"). Pedir precio por 100-300 unidades, medidas de la caja master y flete.
+  3. **Importadores de mascotas que ya conoce el dueño** (preguntar si alguno lo trae).
+- No pude verificar precios: ML y Alibaba no se pueden leer desde el entorno.
