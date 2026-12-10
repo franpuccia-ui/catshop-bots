@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "CS Playfair";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebunDXbtPK_l2q.woff2) format("woff2");
+}
+.js-adbar-primary {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  height: 98px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  font-family: Poppins, sans-serif;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  background:
+    linear-gradient(#1F3B33, #1F3B33) bottom / 100% 34px no-repeat,
+    radial-gradient(circle, rgba(255,255,255,.13) 1.6px, transparent 2px) 0 0 / 34px 34px,
+    radial-gradient(circle, rgba(255,255,255,.08) 1.2px, transparent 1.6px) 17px 17px / 34px 34px,
+    linear-gradient(180deg, #9E2A2F 0%, #7A1C22 100%) top / 100% 64px no-repeat !important;
+}
+.js-adbar-primary .js-adbar-content,
+.js-adbar-primary .js-adbar-messages-container { display: contents !important; }
+.js-adbar-primary .js-adbar-message-container { display: none !important; }
+.js-adbar-primary::before,
+.js-adbar-primary .js-adbar-content::before {
+  order: 1;
+  margin-top: 11px;
+  height: 24px;
+  line-height: 24px;
+  font-family: "CS Playfair", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 19px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: pre;
+}
+.js-adbar-primary::before { content: "\002726\0000a0OFERTA DE\0000a0"; color: #FFFFFF; }
+.js-adbar-primary .js-adbar-content::before { content: "NAVIDAD"; color: #E3C381; }
+.js-adbar-primary .js-adbar-messages-container::before {
+  content: "TERMINA HOY";
+  order: 2;
+  flex-basis: 100%;
+  text-align: center;
+  height: 29px;
+  line-height: 20px;
+  padding-top: 2px;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  color: #E3C381;
+}
+.js-adbar-primary .js-adbar-messages-container::after,
+.js-adbar-primary .js-adbar-content::after,
+.js-adbar-primary::after {
+  order: 3;
+  height: 34px;
+  line-height: 34px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FFFFFF;
+  white-space: pre;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.js-adbar-primary .js-adbar-messages-container::after { content: "10% OFF con transferencia"; }
+.js-adbar-primary .js-adbar-content::after { content: "\0000a0\0000a0\002726\0000a0\0000a0"; color: #E3C381; }
+.js-adbar-primary::after { content: "3 y 6 cuotas sin inter\0000e9s"; }
+@media (max-width: 400px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: 4.75vw; }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: 3.3vw; }
+}
+@media (min-width: 768px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: 21px; }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: 14px; }
+}
