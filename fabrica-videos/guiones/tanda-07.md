@@ -7,7 +7,7 @@ Reporte del 08/12: día flojo de la cuenta (retorno 1,55, la Madre vuelve a $230
    - A: "¿tu sillón también está así?" 😩 → "mirá esto" 👀 → "una pasada y chau pelos" ✨
    - B: "cuando el gato larga pelo en todo" 🙄 → "probá esto" 👀 → "sale todo en una pasada" ✨
    - C: "¿ropa negra y gato?" 🐈‍⬛ → "esto lo soluciona" 👀 → "una pasada y listo" ✅
-2. **CS-20261210-regalo-04** — regalo, formato antes/después. Opciones:
+2. ~~CS-20261210-regalo-04~~ (cancelado: el bot pide no hacer más de regalo, se bajan el 13-15/12) — regalo, formato antes/después. Opciones:
    - A: "el regalo para el que tiene gato" 🎁 → "antes" / "después" → "llega para las fiestas" 🎄
    - B: "¿no sabés qué regalar?" 🎁 → "si tiene gato, esto" 🐈 → "3 cuotas sin interés" 💳
 

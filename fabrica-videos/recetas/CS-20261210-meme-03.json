@@ -1,0 +1,74 @@
+{
+  "nombre": "CS-20261210-meme-03",
+  "clips": [
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 0.0,
+      "hasta": 1.9
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 5.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 12.0,
+      "hasta": 13.5
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 13.0,
+      "hasta": 15.2,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.5,
+      "hasta": 7.8
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 32.0
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "cuando el gato larga\npelo en todo",
+      "emoji": "🙄",
+      "desde": 0,
+      "hasta": 2.3,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "probá esto",
+      "emoji": "👀",
+      "desde": 2.4,
+      "hasta": 4.9,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "sale todo en una pasada",
+      "emoji": "✨",
+      "desde": 5.0,
+      "hasta": 9.9,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-03-lofi-tokyo-zephiramusic-604786.mp3",
+    "desde": 60,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 9.9
+}
