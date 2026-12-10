@@ -19,6 +19,23 @@
   - Acceso del bot: pedir lectura de la API de TikTok Ads (requiere app de desarrollador; tarda días). Mientras, el dueño pasa capturas o exportaciones.
 - Más adelante se les pone nombre a los bots.
 
+## Campaña de escala: plan del dueño (10/12/2026)
+- **ABO "Maximizar ROAS"** con 3 conjuntos de **$40.000/día** cada uno, con pisos de ROAS **1,8, 1,9 y 2,0**. Es la misma estructura de la M. ROAS que le funcionó en septiembre.
+- **Anuncios:** AD101, AD01 y AD100, con ID de publicación.
+- **Datos del Administrador al 10/12:**
+
+| Anuncio | Gasto | Ventas | Costo por venta | ROAS |
+|---|---|---|---|---|
+| AD101 | $304.700 | 32 | $9.500 | 4,11 |
+| AD01 | $172.700 | 14 | $12.300 | 3,15 |
+| AD100 | $120.700 | 13 | $9.300 | 4,21 |
+
+- **Sugerencias del bot:**
+  - Cambiar el piso 1,8 por **2,1**: el equilibrio ahora es 1,88, y el piso 2,1 ya se probó ($1,1 M de gasto, ROAS 2,88).
+  - Sumar **AD43** (301 ventas, costo por venta ~$9.800).
+  - Excluir "Compradores 180 días".
+  - Sale a las 00:00 del 11/12 y no se toca por 3 días. Después se queda el piso que mejor rinda.
+
 ## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
 **Lo que plantea el video:**
 - **CBO Madre:**
