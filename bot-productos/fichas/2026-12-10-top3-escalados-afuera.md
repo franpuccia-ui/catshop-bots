@@ -33,3 +33,8 @@ Riesgos:
 - Peso que cobra el avión (el mayor entre real y volumétrico, largo×ancho×alto/5000): chico ~1,7 kg · mediano **~2,8 kg** por unidad (el volumen pesa más que el producto).
 - Sin batería ni líquidos: **se puede traer por avión** sin restricciones especiales.
 - **Conclusión:** avión para muestras y un primer lote de test (30-50 unidades). Para escalar: barco consolidado o artesano local. Confirmar tarifa por kg y régimen (courier / puerta a puerta) con el despachante.
+
+## 1688 / Alibaba (10/12/2026)
+- 1688 está bloqueado en la red del entorno y además pide login y captcha: **no se puede leer automático**. La búsqueda web no devolvió el precio de este canasto.
+- Referencias cercanas en Alibaba (no es el mismo producto): cama colgante tejida de jacinto de agua US$7-15 (mínimo 100) · cama de peluche US$6-7 (mínimo 100).
+- Palabras para buscar en 1688: **棉绳猫窝** (cama de soga de algodón para gato) · **棉绳编织猫窝 带球** (tejida con pelota) · **手工编织猫窝** (tejida a mano). En Alibaba: "cotton rope cat bed with ball" / "woven cat basket".
