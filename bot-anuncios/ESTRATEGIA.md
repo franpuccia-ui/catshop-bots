@@ -43,6 +43,14 @@
     2. Abrir un ticket de soporte.
     3. Si no se resuelve rápido, crear una cuenta nueva de autoservicio desde el Centro de negocios propio.
   - La campaña de prueba queda en pausa hasta resolverlo.
+- **12/12: cuenta habilitada.** El dueño cargó saldo y la cuenta pasó a STATUS_ENABLE.
+- **Campaña armada por el bot, apagada esperando el OK del dueño:**
+  - **Campaña:** "CS – Ventas Guante – Prueba 12/12" (1884314749686801), Smart+ de ventas en el sitio web.
+  - **Grupo:** "AR amplio – Compras – $30k" (1884314754058306). $30.000/día, solo TikTok, Argentina 18+, público automático, optimiza por Completar pago con el píxel Cat Shop. Arranca 12/12 a las 00:00 (03:00 UTC).
+  - **Anuncio:** "Guante – réplicas ganadoras Meta" (1884314818066578), con 4 videos (AD101, AD100, AD01, AD43) publicados desde @catshoparg como Spark.
+    - Botón "Comprar ahora", link a la página del guante y 2 textos cortos.
+    - Sin mejoras automáticas ni videos agregados por TikTok.
+- **Permiso:** el dueño autorizó (12/12) que las herramientas de TikTok se usen sin pedirle aprobación (regla en .claude/settings.json). Límites vigentes: el bot no prende la campaña sin su OK, no pasa de $50.000/día en total y le consulta antes de pausar la campaña o tocar pago o cuenta.
 
 ## Campaña de escala: plan del dueño (10/12/2026)
 - **ABO "Maximizar ROAS"** con 3 conjuntos de **$40.000/día** cada uno, con pisos de ROAS **1,8, 1,9 y 2,0**. Es la misma estructura de la M. ROAS que le funcionó en septiembre.
