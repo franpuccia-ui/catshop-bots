@@ -35,6 +35,14 @@
   - El píxel DCE5TLBC77U876P2BSD0 todavía figura sin actividad (se creó el 11/12).
   - La cuenta @catshoparg está disponible para anuncios Spark (se puede publicar con la cuenta de TikTok).
   - Los videos de AD101, AD100, AD01 y AD43 están en 9:16 a 720p y se pueden pasar de Meta a TikTok por URL.
+- **12/12: bloqueo de TikTok.**
+  - Ads Manager le muestra al dueño "Tu contrato de colocación publicitaria ya no está vigente o ha caducado". Coincide con el estado de la cuenta, STATUS_CONTRACT_PENDING.
+  - Sospecha del bot (sin confirmar): la cuenta y el píxel se crearon desde la integración de Tiendanube, y el píxel pertenece a otro Centro de negocios.
+  - Pasos propuestos:
+    1. Revisar Configuración → Cuenta y Pagos.
+    2. Abrir un ticket de soporte.
+    3. Si no se resuelve rápido, crear una cuenta nueva de autoservicio desde el Centro de negocios propio.
+  - La campaña de prueba queda en pausa hasta resolverlo.
 
 ## Campaña de escala: plan del dueño (10/12/2026)
 - **ABO "Maximizar ROAS"** con 3 conjuntos de **$40.000/día** cada uno, con pisos de ROAS **1,8, 1,9 y 2,0**. Es la misma estructura de la M. ROAS que le funcionó en septiembre.
