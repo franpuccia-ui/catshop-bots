@@ -367,3 +367,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   2. **Pocos activos:** máximo ~8-10 anuncios activos en el conjunto; los que llevan 5 días sin gasto se apagan.
   3. **Creativos realmente distintos** (otro material, otro ángulo, otra toma de arranque): son los que Meta "valida".
   4. Opcional sin salir de la Madre: un **segundo conjunto "Testeo" dentro de la misma CBO** con gasto mínimo por conjunto (~$40-50k/día) para garantizar entrega a los nuevos; los ganadores pasan al conjunto principal con el mismo ID de publicación.
+
+## Decisiones del 11/12 (finde)
+- **AD99 se queda.** Del 7 al 11/12 da ROAS 2,04 y costo por compra $18.572: está en equilibrio. Se vigila; no se apaga mientras la ventana de 7 días siga arriba de 1,88.
+- **La CBO Madre sube de $276.000 a $330.000 por día (+20%)** para el finde. La aprobó el dueño. Se evalúa con 2 días completos desde el cambio, el lunes 14/12 a la noche. Si el sábado y el domingo dan pérdida real, se vuelve a $276.000.
+- Campaña ROAS, Renov. 13 y TikTok: sin cambios hasta el lunes.
