@@ -19,6 +19,17 @@
   - Acceso del bot: pedir lectura de la API de TikTok Ads (requiere app de desarrollador; tarda días). Mientras, el dueño pasa capturas o exportaciones.
 - Más adelante se les pone nombre a los bots.
 
+## TikTok Ads (11/12/2026)
+- **Ya conectado en Tiendanube** (canal TikTok): cuenta CatShop_, píxel DCE5TLBC77U876P2BSD0, cuenta publicitaria y catálogo. El catálogo tarda hasta 24 h en generarse.
+- **Falta:**
+  1. Hacer una compra de prueba y ver en el administrador de eventos de TikTok que lleguen la vista del producto, el carrito, el pago iniciado y la compra.
+  2. Darle al bot acceso de lectura (conector o clave de la API) para el reporte diario.
+- **Propuesta del bot:**
+  - Arranca el **lunes 14/12** con **$30.000/día**, sin sacar presupuesto de Meta.
+  - Campaña de ventas en el sitio web optimizando para compras: 1 grupo con público amplio en Argentina, ubicación solo TikTok y 5-6 videos (AD101, AD100, AD01, AD43 y AD102 si funciona). Texto corto.
+  - **Regla de corte:** si a los ~$250.000 gastados la venta sale a más de $25.000 y casi no hay pagos iniciados, se pausa y se prueban otros videos.
+  - El píxel junta datos durante el finde sin gastar.
+
 ## Campaña de escala: plan del dueño (10/12/2026)
 - **ABO "Maximizar ROAS"** con 3 conjuntos de **$40.000/día** cada uno, con pisos de ROAS **1,8, 1,9 y 2,0**. Es la misma estructura de la M. ROAS que le funcionó en septiembre.
 - **Anuncios:** AD101, AD01 y AD100, con ID de publicación.
