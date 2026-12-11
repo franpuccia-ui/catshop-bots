@@ -50,3 +50,20 @@ Publicación de ML que mandó el dueño: **"Rascador Autoadhesivo Premium Silló
 | Afiliados de Shopee | 🇧🇷 | 22/08 | "Arranhador Adesivo Premium", **activo hace ~3,5 meses** |
 
 **Lectura:** el producto está validado (Brasil hace meses, Europa escalando ahora). En Argentina ya hay 2 jugadores en Meta (Fluffy Pets y Superpets), pero con poco volumen de anuncios: hay espacio, aunque ya no somos los primeros. El ángulo que más se repite es "dejá de tapar el sillón / chau arañazos". Falta el costo real (cotización de China o mayorista).
+
+## Actualización 11/12/2026: competidores en Meta (búsqueda ampliada + conteo de anuncios activos)
+### Argentina
+| Competidor | Anuncios activos | Qué vende / ángulos | Lectura |
+|---|---|---|---|
+| **Superpets** | **~11 de este producto** (23 en la página); creados 03/12, 07/12, 09/12 y 10/12 | **"Protegé tu sillón por $19.999"** · "Salvá las esquinas de tu sillón" · "Gatito nuevo, sillón intacto" · "Tu sillón, salvado en segundos" · "Basta de sillón rasguñado" | **Está escalando ahora.** Precio de referencia: **$19.999** |
+| **Fluffy Pets** | 2-3 de este producto (15 en la página) | "Dejá de tapar tu sillón 🛋️🚫" (desde 21/10, relanzado el 08/12) · "Entendé a tu michi y salvá tus muebles" | Lo sostiene hace ~7 semanas. Vende también fundas para sillón |
+| Otros (Hipermascota, Purfect, keramik.home) | pocos | combos de rascadores, no el autoadhesivo | — |
+
+### Afuera
+- 🇺🇸 **Pawsome Cat Lovers**, "ScratchGuard™ Furniture Protectors" (14 anuncios, desde 27/11) · **Ace Reels**, "Stop Your Cat From Ruining Your Couch!" (varios del 10/12) · GrandKitchen ("Self-Adhesive Cat Scratching Mat – Cut-to-Fit").
+- 🇪🇸 **Derzano**: "Dile adiós a los rasguños en el sillón", "Protege tu sillón desde hoy", "Recomendado por veterinarios" (tienda multiproducto, 61 anuncios) · Irene Solano: "Tu sillón no es un rascador" · Vowexa · Rincón Felino.
+- 🇫🇷 Red Vitallyra / Growarcx (~10 páginas clonadas) · 🇵🇱 Aveloria, "PawProof" (protector **transparente**) · 🇦🇺 Tiny Tails, "ScratchMat™" · Temu (pack de 5 láminas) · 🇨🇱 Todo Hogar (pago contra entrega) · 🇨🇴 Temascotizamos.
+
+### Qué cambia para nosotros
+- **El precio que se ve en Argentina es $19.999** (Superpets). Si salimos a $24.990 con 1 lámina, competimos de frente y más caros. Mejor diferenciarse con la oferta: **pack 2 esquinas** (~$29.990-34.990) + matatabi/catnip de regalo "para que lo use desde el día 1".
+- Los ángulos ya están gastados ("salvá tu sillón"). Probar otros: **"tu gato elige rascar ahí"** (el gato usándolo, no solo el sillón sano), **"sin agujeros, sin herramientas: se saca sin dejar marca"** (inquilinos) y **antes/después real con nuestro propio video**.
