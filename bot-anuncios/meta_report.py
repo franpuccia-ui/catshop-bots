@@ -149,11 +149,12 @@ def main():
 
     # Candidatos a Bid Cap (METODO-BIDCAP-COSTCAP.md, sección 6): últimos 14 días, agrupado por nombre de anuncio,
     # con el desglose por segmento de público (prospecting = público nuevo).
+    es_jueves = today.weekday() == 3 or "--bidcap" in sys.argv  # decisión del dueño 12/12: solo los jueves
     r14 = json.dumps({"since": str(today - timedelta(days=14)), "until": str(today - timedelta(days=1))})
     seg = {}
     try:
-        for r in get(f"{ACT}/insights", level="ad", time_range=r14, limit=500, breakdowns="user_segment_key",
-                     fields="ad_name," + FIELDS):
+        for r in (get(f"{ACT}/insights", level="ad", time_range=r14, limit=500, breakdowns="user_segment_key",
+                     fields="ad_name," + FIELDS) if es_jueves else []):
             s = seg.setdefault(r["ad_name"], {"rows": [], "nuevo": 0.0})
             s["rows"].append(r)
             if r.get("user_segment_key") == "prospecting":

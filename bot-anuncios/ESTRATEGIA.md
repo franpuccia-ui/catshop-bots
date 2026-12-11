@@ -82,7 +82,7 @@
 - **Cómo la sigue el bot:** en el reporte de las 20 h, una línea por conjunto con gasto, ventas, ROAS y costo por venta. Un conjunto que gasta poco los primeros días es normal con un piso de ROAS; no es una señal para tocarlo.
 
 ## Bid Cap + Cost Cap (clase guardada el 12/12/2026)
-El método completo y su adaptación a Cat Shop están en `bot-anuncios/METODO-BIDCAP-COSTCAP.md`. Se revisa **todos los días** en el reporte de las 20 h: candidatos a Bid Cap y reglas de Cost Cap.
+El método completo y su adaptación a Cat Shop están en `bot-anuncios/METODO-BIDCAP-COSTCAP.md`. Se revisa **solo en el reporte de los jueves** (decisión del dueño 12/12) para programar el viernes a las 00:00: candidatos a Bid Cap y reglas de Cost Cap. Si ya hay campañas con puja andando, su seguimiento diario va igual en el reporte de cada noche.
 
 ## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
 **Lo que plantea el video:**

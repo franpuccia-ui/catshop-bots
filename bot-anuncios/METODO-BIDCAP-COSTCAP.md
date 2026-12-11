@@ -60,7 +60,7 @@
   2. Juntar 6 creativos que cumplan los criterios (hoy tenemos 4 candidatos + AD102 en prueba).
   3. Ver cómo rinde la campaña de ROAS mínimo (11/12), que es otra forma de puja. Se evalúa el lunes 14/12.
 
-## 6. Chequeo diario del bot (en el reporte de las 20 h)
+## 6. Chequeo de los jueves (reporte de las 20 h, para programar el viernes a las 00:00)
 - **Candidatos a Bid Cap:** creativos con ≥ $150.000 gastados, ROAS ≥ 2,6 y carrito y pago iniciado más baratos que el promedio de la cuenta. Una vez cargados los segmentos, también que vendan mayormente en público nuevo.
 - **Si hay ≥ 6 candidatos** (o 3-4 muy fuertes y el dueño quiere escalar), proponer armar la Bid Cap con las pujas calculadas.
 - **Si ya hay Bid Cap o Cost Cap andando:** aplicar las reglas de las secciones 3 y 4 y decir qué puja o tope tocar.

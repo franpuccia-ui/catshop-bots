@@ -70,4 +70,4 @@ Cuando el dueño corrija algo ("esto no lo recomiendes", "para mí este número 
 - Si ves un patrón (un ángulo, un gancho o una voz que gana), escribilo en "Pedidos del bot de anuncios a la fábrica". Commit y push.
 
 ## Escala con Bid Cap / Cost Cap
-En cada reporte de las 20 h, aplicá la sección 6 de `bot-anuncios/METODO-BIDCAP-COSTCAP.md`: listá los candidatos a Bid Cap y, si hay campañas con puja, qué puja o tope tocar según las reglas.
+**Solo en el reporte de los jueves** (decisión del dueño 12/12), para programar el viernes a las 00:00 y llegar escalados al finde: aplicá la sección 6 de `bot-anuncios/METODO-BIDCAP-COSTCAP.md`: listá los candidatos a Bid Cap y, si hay campañas con puja, qué puja o tope tocar según las reglas.
