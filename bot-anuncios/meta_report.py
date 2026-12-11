@@ -147,6 +147,38 @@ def main():
     data["anuncios_nuevos"] = nuevos
     data["anuncios_activos"] = ads
 
+    # Candidatos a Bid Cap (METODO-BIDCAP-COSTCAP.md, sección 6): últimos 14 días, agrupado por nombre de anuncio,
+    # con el desglose por segmento de público (prospecting = público nuevo).
+    r14 = json.dumps({"since": str(today - timedelta(days=14)), "until": str(today - timedelta(days=1))})
+    seg = {}
+    try:
+        for r in get(f"{ACT}/insights", level="ad", time_range=r14, limit=500, breakdowns="user_segment_key",
+                     fields="ad_name," + FIELDS):
+            s = seg.setdefault(r["ad_name"], {"rows": [], "nuevo": 0.0})
+            s["rows"].append(r)
+            if r.get("user_segment_key") == "prospecting":
+                s["nuevo"] += float(r.get("spend", 0))
+    except Exception as e:
+        data.setdefault("alertas", []).append(f"No se pudo leer el desglose por público: {e}")
+    ref_pago = data["ult_7d"].get("costo_pago") or 0
+    cands = []
+    for name, s in seg.items():
+        tot = {"spend": 0.0, "actions": {}, "action_values": {}}
+        for r in s["rows"]:
+            tot["spend"] += float(r.get("spend", 0))
+            for k in ("actions", "action_values"):
+                for a in r.get(k, []) or []:
+                    tot[k][a["action_type"]] = tot[k].get(a["action_type"], 0) + float(a["value"])
+        row = {"spend": tot["spend"], **{k: [{"action_type": t, "value": v} for t, v in tot[k].items()] for k in ("actions", "action_values")}}
+        m = metrics(row)
+        if m["gasto"] < c.get("bidcap_gasto_min", 150000):
+            continue
+        pct_nuevo = round(100 * s["nuevo"] / m["gasto"]) if m["gasto"] else 0
+        ok = (m["roas"] >= c.get("roas_escalar", 2.6) and (m["costo_pago"] or 1e12) <= ref_pago and pct_nuevo >= 70)
+        cands.append({"anuncio": name, **m, "pct_nuevo": pct_nuevo, "califica": ok})
+    cands.sort(key=lambda x: (-x["califica"], -x["roas"]))
+    data["bidcap_candidatos"] = cands
+
     md = render(data, c)
     if "--stdout" in sys.argv:
         print(md)
@@ -192,6 +224,16 @@ def render(d, c):
           "| Anuncio | Campaña | Subido | Días | Gasto | Compras | ROAS | Carritos | $/carrito | Pagos inic. | $/pago inic. | CTR | Alerta |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in d.get("anuncios_nuevos", []):
         L.append(f"| {x['anuncio']} | {x['campania']} | {x['creado']} | {x['dias']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {x['carrito']} | {money(x['costo_carrito'])} | {x['inicio_pago']} | {money(x['costo_pago'])} | {x['ctr']} | {'SIN PRESUPUESTO' if x['sin_presupuesto'] else ''} |")
+    cs = d.get("bidcap_candidatos", [])
+    if cs:
+        n_ok = sum(x["califica"] for x in cs)
+        cpas = [x["cpa"] for x in cs if x["califica"] and x["cpa"]]
+        L += ["", "## Candidatos a Bid Cap (últimos 14 días, todas las campañas)", "",
+              f"Criterio: ≥ {money(c.get('bidcap_gasto_min', 150000))} gastados, ROAS ≥ {c.get('roas_escalar', 2.6)}, pago iniciado ≤ promedio de la cuenta ({money(d['ult_7d'].get('costo_pago'))}) y ≥ 70% del gasto en público nuevo.",
+              f"Califican: **{n_ok}** (ideal 6)." + (f" CPA promedio {money(sum(cpas) / len(cpas))} → puja central ×2 ≈ {money(2 * sum(cpas) / len(cpas))}." if cpas else ""), "",
+              "| Anuncio | Gasto | Compras | ROAS | CPA | $/pago inic. | % gasto público nuevo | Califica |", "|---|---|---|---|---|---|---|---|"]
+        for x in cs:
+            L.append(f"| {x['anuncio']} | {money(x['gasto'])} | {x['compras']} | {x['roas']} | {money(x['cpa'])} | {money(x['costo_pago'])} | {x['pct_nuevo']}% | {'✅' if x['califica'] else ''} |")
     return "\n".join(L)
 
 
