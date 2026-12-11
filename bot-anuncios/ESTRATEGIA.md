@@ -50,6 +50,7 @@
   - **Anuncio:** "Guante – réplicas ganadoras Meta" (1884314818066578), con 4 videos (AD101, AD100, AD01, AD43) publicados desde @catshoparg como Spark.
     - Botón "Comprar ahora", link a la página del guante y 2 textos cortos.
     - Sin mejoras automáticas ni videos agregados por TikTok.
+- **Activada por el bot con OK del dueño (12/12).** Campaña, grupo y anuncio quedaron en ENABLE; anuncio y grupo en revisión de TikTok. Arranca a las 00:00 del 12/12.
 - **Permiso:** el dueño autorizó (12/12) que las herramientas de TikTok se usen sin pedirle aprobación (regla en .claude/settings.json). Límites vigentes: el bot no prende la campaña sin su OK, no pasa de $50.000/día en total y le consulta antes de pausar la campaña o tocar pago o cuenta.
 
 ## Campaña de escala: plan del dueño (10/12/2026)
