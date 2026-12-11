@@ -29,6 +29,12 @@
   - Campaña de ventas en el sitio web optimizando para compras: 1 grupo con público amplio en Argentina, ubicación solo TikTok y 5-6 videos (AD101, AD100, AD01, AD43 y AD102 si funciona). Texto corto.
   - **Regla de corte:** si a los ~$250.000 gastados la venta sale a más de $25.000 y casi no hay pagos iniciados, se pausa y se prueban otros videos.
   - El píxel junta datos durante el finde sin gastar.
+- **Conector TikTok for Business conectado (11/12).** Estado de la cuenta y lo que encontró el bot:
+  - Cuenta publicitaria "Cat Shop_1h73wk" (7718145861896945716): ARS, horario de Buenos Aires. Está en **STATUS_CONTRACT_PENDING** con saldo $0: falta que el dueño cargue el medio de pago y acepte el contrato en Ads Manager.
+  - Centro de negocios CatShop_ (7718145141890138164).
+  - El píxel DCE5TLBC77U876P2BSD0 todavía figura sin actividad (se creó el 11/12).
+  - La cuenta @catshoparg está disponible para anuncios Spark (se puede publicar con la cuenta de TikTok).
+  - Los videos de AD101, AD100, AD01 y AD43 están en 9:16 a 720p y se pueden pasar de Meta a TikTok por URL.
 
 ## Campaña de escala: plan del dueño (10/12/2026)
 - **ABO "Maximizar ROAS"** con 3 conjuntos de **$40.000/día** cada uno, con pisos de ROAS **1,8, 1,9 y 2,0**. Es la misma estructura de la M. ROAS que le funcionó en septiembre.
