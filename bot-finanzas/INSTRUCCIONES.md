@@ -13,7 +13,7 @@ Antes de cada reporte: `git pull` y leé `cerebro/costos.json`, `aprendizajes.md
 ## Formato del mensaje (para el celular, corto)
 ```
 💰 Cat Shop — <hoy/semana/mes> (<hora>)
-Pedidos N · Facturación $X · Meta $Y · Retorno real R
+Pedidos N · Facturación $X · Meta $Y · TikTok $T · Retorno real R
 Ganancia neta estimada $Z (margen M%)  vs ayer / semana anterior: ...
 🔎 Lo importante: 1-3 líneas (qué cambió y por qué: costo por pedido, ticket, mix de pagos, upsells)
 ⚠️ Falta en la cuenta: (lista corta de costos sin dato)
@@ -35,7 +35,8 @@ Facturación cobrada (Tiendanube, pedidos pagos)
 − Impuestos sobre ventas − costos fijos prorrateados − otros costos variables (reenvíos, cambios)
 = GANANCIA NETA ESTIMADA
 ```
-- "Retorno real" = facturación cobrada en Tiendanube ÷ gasto en Meta (no lo que se atribuye Meta).
+- "Retorno real" = facturación cobrada en Tiendanube ÷ **publicidad total (Meta + TikTok)** (no lo que se atribuye cada plataforma).
+- **TikTok Ads (desde 12/12/2026):** el gasto diario se lee de `cerebro/tiktok_gasto.json`. Antes de cada reporte, si tenés las herramientas `mcp__TikTok_for_Business__*`, actualizá ese archivo con `report_integrated_get` (BASIC, AUCTION_ADVERTISER, dimensiones `advertiser_id` + `stat_time_day`, métricas `spend`, `complete_payment`, `total_purchase_value`; cuenta 7718145861896945716). Si no las tenés, el bot de anuncios lo carga a la noche; los días sin dato aparecen en "⚠️ Falta en la cuenta". En el mensaje mostrá "Meta $X · TikTok $Y". Las compras de TikTok se superponen con las de Meta: los pedidos salen siempre de Tiendanube.
 - Los costos sin dato (`null` en `cerebro/costos.json`) **no se restan**: se listan en "⚠️ Falta en la cuenta". Cuando el dueño pase un dato, cargalo en `cerebro/costos.json`, commit y push, y decíselo.
 
 ## Costos que hay que pedirle al dueño (los "ocultos")

@@ -44,6 +44,34 @@ def gasto_meta(desde, hasta):
             "facturacion_meta": vals.get("purchase", 0.0)}
 
 
+TIKTOK_ARCHIVO = os.path.join(RAIZ, "cerebro", "tiktok_gasto.json")
+TIKTOK_INICIO = datetime(2026, 12, 12).date()  # primera campaña de TikTok Ads (antes no hubo gasto)
+
+
+def gasto_tiktok(desde, hasta):
+    """Gasto en TikTok Ads entre dos fechas (inclusive), leído de cerebro/tiktok_gasto.json.
+
+    El archivo lo carga el bot (desde el conector TikTok for Business) antes de cada reporte:
+    {"dias": {"AAAA-MM-DD": {"gasto": 12345.6, "compras": 3, "valor": 98765}}, "actualizado": "..."}
+    Devuelve (gasto, compras, días sin dato).
+    """
+    try:
+        dias = json.load(open(TIKTOK_ARCHIVO, encoding="utf-8")).get("dias", {})
+    except (OSError, ValueError):
+        dias = {}
+    gasto, compras, sin_dato = 0.0, 0, []
+    d = max(desde, TIKTOK_INICIO)
+    while d <= hasta:
+        x = dias.get(d.isoformat())
+        if x is None:
+            sin_dato.append(d.strftime("%d/%m"))
+        else:
+            gasto += float(x.get("gasto", 0))
+            compras += int(x.get("compras", 0))
+        d += timedelta(days=1)
+    return gasto, compras, sin_dato
+
+
 def periodo(nombre, ini, fin, dias_equiv):
     """ini/fin: datetimes ART (fin exclusivo). dias_equiv: días que representa (para prorratear fijos)."""
     orders = tn.pedidos(ini, fin)
@@ -62,9 +90,15 @@ def periodo(nombre, ini, fin, dias_equiv):
         faltan.append("packaging por pedido")
     gan_bruta = t.get("ganancia_bruta", 0)  # ya descuenta mercadería, comisiones, envío a cargo y packaging (si está cargado)
 
-    pub = m["gasto"]
+    tt, compras_tt, tt_sin = gasto_tiktok(ini.date(), (fin - timedelta(seconds=1)).date())
+    hay_tiktok = (fin - timedelta(seconds=1)).date() >= TIKTOK_INICIO
+    if tt_sin:
+        faltan.append("gasto de TikTok Ads sin cargar para: " + ", ".join(tt_sin))
+    if hay_tiktok:
+        faltan.append("impuestos sobre la factura de TikTok (IVA/percepciones)")
+    pub = m["gasto"] + tt
     pct_imp_pub = imp.get("publicidad_pct")
-    imp_pub = pub * pct_imp_pub / 100 if pct_imp_pub is not None else 0
+    imp_pub = m["gasto"] * pct_imp_pub / 100 if pct_imp_pub is not None else 0
     if pct_imp_pub is None:
         faltan.append("impuestos sobre la factura de Meta (IVA/percepciones)")
     contribucion = gan_bruta - pub - imp_pub
@@ -99,11 +133,12 @@ def periodo(nombre, ini, fin, dias_equiv):
         "descuentos": t.get("descuentos", 0), "costo_mercaderia": t.get("costo_mercaderia", 0),
         "comisiones": t.get("comisiones", 0), "envio_a_cargo": t.get("envio_a_cargo", 0),
         "packaging": (packaging or 0) * n, "ganancia_bruta": gan_bruta,
-        "publicidad_meta": pub, "impuestos_publicidad": imp_pub, "contribucion": contribucion,
+        "publicidad_meta": m["gasto"], "publicidad_tiktok": tt, "publicidad_total": pub, "hay_tiktok": hay_tiktok,
+        "compras_tiktok": compras_tt, "impuestos_publicidad": imp_pub, "contribucion": contribucion,
         "impuestos_ventas": imp_ventas, "fijos_prorrateados": fijos, "otros_variables": otros, "ganancia_neta": neta,
         "margen_neto_pct": neta / ventas_netas * 100 if ventas_netas else 0,
         "roas_real": cobrado / pub if pub else 0, "costo_publicidad_por_pedido": pub / n if n else 0,
-        "compras_meta": m["compras_meta"], "roas_meta": m["facturacion_meta"] / pub if pub else 0,
+        "compras_meta": m["compras_meta"], "roas_meta": m["facturacion_meta"] / m["gasto"] if m["gasto"] else 0,
         "mix_pago_pct": a["mix_pago_pct"], "pct_pedidos_con": a["pct_pedidos_con"],
         "faltan": faltan,
     }
@@ -125,6 +160,7 @@ def cascada(p):
         ("− Packaging", -p["packaging"]),
         ("= Ganancia bruta", p["ganancia_bruta"]),
         ("− Publicidad Meta", -p["publicidad_meta"]),
+    ] + ([("− Publicidad TikTok", -p["publicidad_tiktok"])] if p.get("hay_tiktok") else []) + [
         ("− Impuestos sobre la publicidad", -p["impuestos_publicidad"]),
         ("= Contribución", p["contribucion"]),
         ("− Otros impuestos (cheque, etc.)", -p["impuestos_ventas"]),
@@ -147,14 +183,18 @@ def render(tipo, P):
     L = [f"# Reporte {tipo} — {datetime.now(ART).strftime('%d/%m/%Y %H:%M')}", ""]
     L += ["| | " + " | ".join(p["nombre"] for p in P) + " |", "|---" * (len(P) + 1) + "|"]
     for k, lab, fmt in [("pedidos", "Pedidos", lambda x: f"{x:.0f}" if float(x).is_integer() else f"{x:.1f}"), ("facturacion_cobrada", "Facturación", money),
-                        ("publicidad_meta", "Publicidad Meta", money), ("roas_real", "Retorno real", lambda x: f"{x:.2f}"),
+                        ("publicidad_meta", "Publicidad Meta", money)] + (
+                        [("publicidad_tiktok", "Publicidad TikTok", money), ("publicidad_total", "Publicidad total", money)]
+                        if any(p.get("hay_tiktok") for p in P) else []) + [("roas_real", "Retorno real", lambda x: f"{x:.2f}"),
                         ("costo_publicidad_por_pedido", "Publicidad por pedido", money),
                         ("ganancia_bruta", "Ganancia bruta", money), ("ganancia_neta", "Ganancia neta est.", money),
                         ("margen_neto_pct", "Margen neto", lambda x: f"{x:.1f}%")]:
         L.append(f"| {lab} | " + " | ".join(fmt(p[k]) for p in P) + " |")
     L += ["", f"## Cascada de rentabilidad — {p0['nombre']} ({p0['desde']} → {p0['hasta']})", "", "| Concepto | Monto |", "|---|---|",
           cascada(p0), "",
-          f"Meta se atribuye {p0['compras_meta']} compras (retorno según Meta {p0['roas_meta']:.2f}) vs. {p0['pedidos']} pedidos reales en Tiendanube.",
+          f"Meta se atribuye {p0['compras_meta']} compras (retorno según Meta {p0['roas_meta']:.2f})"
+          + (f", TikTok {p0['compras_tiktok']} (se superponen)" if p0.get("hay_tiktok") else "")
+          + f" vs. {p0['pedidos']} pedidos reales en Tiendanube. Retorno real = facturación ÷ publicidad total.",
           "", "## ⚠️ Costos que todavía NO están en la cuenta", ""] + [f"- {x}" for x in p0["faltan"]]
     return "\n".join(L)
 
@@ -167,7 +207,7 @@ def main():
         P = [periodo("Hoy (hasta ahora)", hoy, ahora, ahora.hour / 24 + ahora.minute / 1440),
              periodo("Ayer", hoy - timedelta(days=1), hoy, 1)]
         p7 = periodo("Prom. 7 días previos", hoy - timedelta(days=8), hoy - timedelta(days=1), 7)
-        for k in ["pedidos", "facturacion_cobrada", "publicidad_meta", "costo_publicidad_por_pedido", "ganancia_bruta", "ganancia_neta"]:
+        for k in ["pedidos", "facturacion_cobrada", "publicidad_meta", "publicidad_tiktok", "publicidad_total", "costo_publicidad_por_pedido", "ganancia_bruta", "ganancia_neta"]:
             if k != "costo_publicidad_por_pedido":
                 p7[k] = p7[k] / 7
         P.append(p7)
