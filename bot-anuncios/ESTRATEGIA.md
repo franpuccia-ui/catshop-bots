@@ -226,6 +226,7 @@ Propuesta:
 
 ## Rutina diaria
 - **20:00 — charla de campañas.** El bot manda el reporte y conversa con el dueño: qué apagar, qué anuncios nuevos subir, qué escalar.
+- **20:00 también: TikTok para finanzas.** Cargar en `cerebro/tiktok_gasto.json` el gasto, compras (complete_payment) y valor de cada día de TikTok desde el 12/12. Se saca con report_integrated_get (BASIC, AUCTION_ADVERTISER, advertiser_id + stat_time_day). Corregir también el día anterior ya cerrado. Commit y push. El bot de finanzas no tiene el conector de TikTok y lee de ahí.
 - **00:00 — se aplican los cambios.** El dueño programa todo para que arranque con el nuevo día publicitario. Las recomendaciones se escriben como "programar para las 00:00".
 
 ## Reglas de escala
