@@ -68,3 +68,6 @@ Cuando el dueño corrija algo ("esto no lo recomiendes", "para mí este número 
 - Los anuncios que hace la fábrica se llaman `CS-AAAAMMDD-angulo-NN` (mismo nombre en Meta). Su ficha (ángulo, gancho, voz, estilo) está en `fabrica-videos/REGISTRO.md`.
 - En cada reporte nocturno, actualizá `fabrica-videos/RESULTADOS.md` con los anuncios `CS-` activos: días, gasto, compras, retorno, CTR y veredicto (ganador / en prueba / se cansó / apagar).
 - Si ves un patrón (un ángulo, un gancho o una voz que gana), escribilo en "Pedidos del bot de anuncios a la fábrica". Commit y push.
+
+## Escala con Bid Cap / Cost Cap
+En cada reporte de las 20 h, aplicá la sección 6 de `bot-anuncios/METODO-BIDCAP-COSTCAP.md`: listá los candidatos a Bid Cap y, si hay campañas con puja, qué puja o tope tocar según las reglas.

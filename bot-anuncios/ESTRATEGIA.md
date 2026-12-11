@@ -81,6 +81,9 @@
   2. Cuando aparezcan nuevos anuncios ganadores, armar conjuntos nuevos con las pujas que se vayan validando.
 - **Cómo la sigue el bot:** en el reporte de las 20 h, una línea por conjunto con gasto, ventas, ROAS y costo por venta. Un conjunto que gasta poco los primeros días es normal con un piso de ROAS; no es una señal para tocarlo.
 
+## Bid Cap + Cost Cap (clase guardada el 12/12/2026)
+El método completo y su adaptación a Cat Shop están en `bot-anuncios/METODO-BIDCAP-COSTCAP.md`. Se revisa **todos los días** en el reporte de las 20 h: candidatos a Bid Cap y reglas de Cost Cap.
+
 ## Método Lauti Cardoso (video, 10/12/2026) y cómo aplicarlo a Cat Shop
 **Lo que plantea el video:**
 - **CBO Madre:**
