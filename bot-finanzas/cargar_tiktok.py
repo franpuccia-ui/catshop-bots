@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Carga en cerebro/tiktok_gasto.json la respuesta de report_integrated_get (TikTok for Business).
+"""Métricas a pedir: spend, complete_payment, total_complete_payment_rate (= valor de las compras CompletePayment).
+
+Carga en cerebro/tiktok_gasto.json la respuesta de report_integrated_get (TikTok for Business).
 
 Uso: python3 bot-finanzas/cargar_tiktok.py DESDE HASTA < respuesta.json
   DESDE/HASTA: AAAA-MM-DD (el mismo rango que se consultó). Los días del rango sin filas
@@ -26,7 +28,7 @@ for f in filas:
     dia = f["dimensions"]["stat_time_day"][:10]
     m = f["metrics"]
     dias[dia] = {"gasto": float(m.get("spend") or 0), "compras": int(float(m.get("complete_payment") or 0)),
-                 "valor": float(m.get("total_purchase_value") or 0)}
+                 "valor": float(m.get("total_complete_payment_rate") or m.get("total_purchase_value") or 0)}
 datos["dias"] = dict(sorted(dias.items()))
 datos["actualizado"] = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y %H:%M")
 json.dump(datos, open(ARCH, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
