@@ -372,3 +372,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **AD99 se queda.** Del 7 al 11/12 da ROAS 2,04 y costo por compra $18.572: está en equilibrio. Se vigila; no se apaga mientras la ventana de 7 días siga arriba de 1,88.
 - **La CBO Madre sube de $276.000 a $330.000 por día (+20%)** para el finde. La aprobó el dueño. Se evalúa con 2 días completos desde el cambio, el lunes 14/12 a la noche. Si el sábado y el domingo dan pérdida real, se vuelve a $276.000.
 - Campaña ROAS, Renov. 13 y TikTok: sin cambios hasta el lunes.
+- **13/12: la Madre vuelve a $276.000.** Con $330.000 hubo 2 días de ROAS 2,06 y menos ganancia real (~$156k y ~$160k, contra ~$205k con $276k). AD101 se cansó. **Se vuelve a subir cuando haya un anuncio ganador nuevo** que absorba el presupuesto.
