@@ -7,7 +7,7 @@
 | — | X2 Huellitas lavarropas | — | upsell | — | 5,1% de los pedidos |
 | 02/12/2026 | Contenedor plegable | 8 | propuesto para reactivar | [análisis](fichas/2026-12-02-contenedor-reactivacion.md) | 1.183 pedidos (abr-nov). Costo $19.975. Se frenó por AD03 cansado + CPM alto; bajarlo a $46.990 achicó la ganancia sin mejorar el costo por venta |
 | — | Pelota inteligente, rascador, alfombra, cama cueva, dona | — | en catálogo | — | ventas bajas; costos sin cargar |
-| 02/12/2026 | Alfombra rascadora autoadhesiva (sillón) | 8 | propuesto — **recomendado para el primer test** | [ficha](fichas/2026-12-02-alfombra-rascadora-sillon.md) | Idea del dueño. Falta el costo de China |
+| 02/12/2026 | Alfombra rascadora autoadhesiva (sillón) 40×70 | 8 | **elegido** (14/12): costo $4.500, armando oferta por packs ([oferta](fichas/2026-12-14-alfombra-rascadora-oferta.md)) | [ficha](fichas/2026-12-02-alfombra-rascadora-sillon.md) | Idea del dueño. Falta el costo de China |
 | 02/12/2026 | Sticks de Matatabi | 7 (upsell) | propuesto como upsell | [ficha](fichas/2026-12-02-sticks-matatabi.md) | Idea del dueño (Mascotillas lo vende bien). Ojo con SENASA si se importa |
 | 02/12/2026 | Rascador Interactivo 3 en 1 | 6 | en catálogo ($29.900) — guardar | [ficha](fichas/2026-12-02-rascador-interactivo-3en1.md) | 1 venta en 180 días, sin anuncios. ML ~$13-14k. Testear solo si el costo puesto es ≤ ~$8.000 |
 
