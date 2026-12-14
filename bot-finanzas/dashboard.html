@@ -46,7 +46,7 @@
         <option value="30d">Últimos 30 días</option><option value="custom">Elegir fechas…</option>
       </select>
       <span class="cs-fechas" id="cs-fechas" hidden>
-        <input type="date" id="cs-desde" aria-label="Desde"> a <input type="date" id="cs-hasta" aria-label="Hasta">
+        <input type="date" id="cs-desde" aria-label="Desde" data-draw="limites"> a <input type="date" id="cs-hasta" aria-label="Hasta" data-draw="limites">
       </span>
       <span class="cs-rango" data-draw="rango">—</span>
     </div>
@@ -194,7 +194,8 @@
     const fecha_ok = (i) => i.value && i.validity.valid;
     de.forEach((i) => i.addEventListener('change', () => { if (fecha_ok(i)) dash.setParams({desde: i.value}); }));
     ha.forEach((i) => i.addEventListener('change', () => { if (fecha_ok(i)) dash.setParams({hasta: i.value}); }));
-    dash.onData(() => { const r = rows('dias'); if (r && r.length) { [...de, ...ha].forEach((i) => { i.min = r[0].fecha; i.max = r[r.length - 1].fecha; }); } sync(); });
+    dash.onData(sync);
+    dash.draw('limites', (i) => { const r = rows('dias'); if (r && r.length) { i.min = r[0].fecha; i.max = r[r.length - 1].fecha; } });
   }
 
   dash.draw('actualizado', (el) => {
