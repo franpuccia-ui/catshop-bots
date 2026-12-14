@@ -86,7 +86,7 @@ def periodo(nombre, ini, fin, dias_equiv):
     ventas_netas = t.get("productos_neto", 0)
     envio_cliente = cobrado - ventas_netas
     packaging = COSTOS.get("packaging_por_pedido")
-    if not packaging:
+    if not packaging and not COSTOS.get("packaging_no_contar"):
         faltan.append("packaging por pedido")
     gan_bruta = t.get("ganancia_bruta", 0)  # ya descuenta mercadería, comisiones, envío a cargo y packaging (si está cargado)
 

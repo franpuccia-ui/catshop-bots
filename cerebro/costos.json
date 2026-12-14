@@ -54,8 +54,7 @@
     "_nota_ventas": "Monotributo en fijos. En ventas por Pago Nube, la retención de IIBB ya viene dentro de la tasa ('Tasa Pago Nube + IVA + IIBB'), así que se cubre con la comisión. Queda pendiente: impuesto al cheque/bancos y ventas fuera de Pago Nube."
   },
   "fijos_mensuales": {
-    "plan Tiendanube": null,
-    "Scalafy": null,
+    "plan Tiendanube": 30000,
     "apps de Tiendanube": null,
     "monotributo": 5000,
     "contadora": 100000,
@@ -64,5 +63,8 @@
   "otros_variables_mensuales": {
     "reenvíos y devoluciones del correo": null,
     "cambios/garantía 60 días": null
-  }
+  },
+  "packaging_no_contar": true,
+  "_nota_packaging": "El dueño pidió no calcular packaging (14/12/2026): no se resta ni se lista como faltante.",
+  "_nota_fijos": "Scalafy dado de baja (14/12/2026). Plan Tiendanube $30.000/mes (dato del dueño 14/12/2026)."
 }
