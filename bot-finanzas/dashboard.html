@@ -1,16 +1,23 @@
 <meta name="dash-one-writer">
 <meta name="dash-form" content="dashboard">
 <style>
-.cs{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:var(--cds-gap-lg)}
-.cs-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0}
-.cs-lead{margin:6px 0 0;font-size:var(--cds-font-size-body);color:var(--color-fg)}
-.cs-upd{margin:4px 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+@font-face{font-family:"CS Poppins";font-weight:400;font-display:swap;src:url(/_blob/8d0e4a67486a61def11c469e78340fd8) format("woff2")}
+@font-face{font-family:"CS Poppins";font-weight:600;font-display:swap;src:url(/_blob/a5c92224cf7466e492fd7437bf6e1289) format("woff2")}
+@font-face{font-family:"CS Poppins";font-weight:700;font-display:swap;src:url(/_blob/c9db9f6f5d04e34c87122a8f078929c4) format("woff2")}
+.cs{--cs-azul:light-dark(#1F3A5F,#B9CDE6);--cs-cta:#4F7CAC;--cs-celeste:light-dark(#DCE6F2,#1B2A3D);--cs-texto:light-dark(#4A5568,#CBD3DE);--cs-borde:light-dark(#E5E7EB,#2C3C52)}
+.cs{font-family:"CS Poppins",var(--font-anthropic-sans);color:var(--cs-texto);display:grid;gap:var(--cds-gap-lg)}
+.cs-head{background:var(--cs-celeste);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.cs-brand{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.cs-logo{height:44px;width:auto;display:block}
+.cs-head h1{font-family:inherit;font-weight:600;font-size:clamp(20px,2.6vw,26px);line-height:1.15;margin:0;color:var(--cs-azul)}
+.cs-lead{margin:10px 0 0;font-size:var(--cds-font-size-body);color:var(--cs-azul);font-weight:600}
+.cs-upd{margin:4px 0 0;font-size:var(--cds-font-size-caption);color:var(--cs-texto)}
 .cs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
-.cs-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
-.cs-card h2,.cs-card h3{margin:0;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
-.cs-big{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cs-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
-.cs-hero{border-color:var(--color-fg)}
+.cs-card{background:var(--color-panel);border:1px solid var(--cs-borde);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.cs-card h2,.cs-card h3{margin:0;font-size:var(--cds-font-size-caption);font-weight:600;color:var(--cs-azul)}
+.cs-big{font-family:inherit;font-weight:600;color:var(--cs-azul);font-size:var(--cds-font-size-title);margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cs-sub{font-size:var(--cds-font-size-caption);color:var(--cs-texto);margin-top:4px}
+.cs-hero{border-color:var(--cs-cta);border-width:2px}
 .cs-pos{color:var(--color-ok)}.cs-neg{color:var(--color-bad)}
 .cs-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-md)}
 .cs-fig{position:relative;height:260px;margin-top:var(--cds-gap-sm)}
@@ -23,14 +30,14 @@
 .cs table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-body)}
 .cs th,.cs td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
 .cs th:first-child,.cs td:first-child{text-align:left}
-.cs th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.cs th{font-size:var(--cds-font-size-caption);color:var(--cs-azul);font-weight:var(--cds-font-weight-medium)}
 .cs-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:var(--cds-gap-md);font-size:var(--cds-font-size-body)}
-.cs-ctrl label{font-weight:var(--cds-font-weight-medium)}
+.cs-ctrl label{font-weight:600;color:var(--cs-azul)}
 .cs-ctrl input{font:inherit;font-size:16px;padding:4px 6px;border:1px solid var(--color-border-line);border-radius:6px;background:var(--color-bg);color:var(--color-fg)}
-.cs-rango{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.cs-op{border-left:4px solid var(--color-fg)}
+.cs-rango{color:var(--cs-texto);font-size:var(--cds-font-size-caption)}
+.cs-op{border-left:4px solid var(--cs-cta);background:var(--cs-celeste)}
 .cs-op-meta{margin:6px 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.cs .cs-op-tit{margin:4px 0 8px;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);color:var(--color-fg);line-height:1.25}
+.cs .cs-op-tit{margin:4px 0 8px;font-family:inherit;font-weight:600;font-size:var(--cds-font-size-heading);color:var(--cs-azul);line-height:1.25}
 .cs-op-txt p{margin:0 0 8px;max-width:75ch;line-height:1.5}
 .cs-op-ant{margin-top:6px}
 .cs-op-ant article{border-top:1px solid var(--color-border-line);padding-top:8px;margin-top:8px}
@@ -40,7 +47,7 @@
 
 <div class="cs">
   <header class="cs-head" id="titulo">
-    <h1>Cat Shop en vivo</h1>
+    <div class="cs-brand"><img class="cs-logo" src="/_blob/aa94fda68cd80b1c6413a84dba05a22c" alt="Cat Shop"><h1>Rentabilidad en vivo</h1></div>
     <p class="cs-lead" data-draw="resumen">—</p>
     <p class="cs-upd">Datos actualizados: <span data-draw="actualizado">—</span> · se actualizan solos cada hora</p>
     <div class="cs-ctrl" id="periodo">
@@ -91,7 +98,7 @@
     <div class="cs-card" id="ritmo" data-embeddable data-source="horas">
       <h3>Facturación acumulada por hora: hoy vs. ayer</h3>
       <div class="cs-fig dash-skeleton" data-draw="ritmo"></div>
-      <div class="cs-legend"><span><i style="background:var(--color-fg)"></i>Hoy</span><span><i style="background:var(--cds-chart-muted)"></i>Ayer</span></div>
+      <div class="cs-legend"><span><i style="background:var(--cs-azul)"></i>Hoy</span><span><i style="background:var(--cds-chart-muted)"></i>Ayer</span></div>
     </div>
     <div class="cs-card" id="dias-chart" data-embeddable data-source="dias">
       <h3>Ganancia neta por día del período</h3>
@@ -259,7 +266,7 @@
     svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat($k)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'));
     const line = (k) => d3.line().defined((d) => d[k] != null).x((d) => x(d.hora)).y((d) => y(d[k]));
     svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--cds-chart-muted)').attr('stroke-width', 2).attr('d', line('facturacion_ayer'));
-    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--color-fg)').attr('stroke-width', 2.5).attr('d', line('facturacion_hoy'));
+    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--cs-azul)').attr('stroke-width', 2.5).attr('d', line('facturacion_hoy'));
     const t = tip(el);
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
       .on('pointermove', (e) => { const h = Math.max(0, Math.min(23, Math.round(x.invert(d3.pointer(e)[0])))); const d = r[h]; if (!d) return;
@@ -286,7 +293,7 @@
     const t = tip(el);
     svg.selectAll('rect.b').data(r).join('rect').attr('class', 'b').attr('x', (d) => x(d.fecha)).attr('width', x.bandwidth())
       .attr('y', (d) => y(Math.max(0, d.ganancia_neta))).attr('height', (d) => Math.abs(y(d.ganancia_neta) - y(0)))
-      .style('fill', (d) => d.ganancia_neta < 0 ? 'var(--cds-chart-status-critical)' : dash.colors[0]).style('opacity', (d) => d.es_hoy ? 0.55 : 1)
+      .style('fill', (d) => d.ganancia_neta < 0 ? 'var(--cds-chart-status-critical)' : 'var(--cs-cta)').style('opacity', (d) => d.es_hoy ? 0.55 : 1)
       .on('pointermove', (e, d) => { t.hidden = false; t.textContent = `${fecha(d.fecha)}: ${$k(d.ganancia_neta)} · ${d.pedidos} pedidos · margen ${d.margen_pct}%`; t.style.left = Math.min(x(d.fecha), W - t.offsetWidth) + 'px'; t.style.top = '0px'; })
       .on('pointerleave', () => { t.hidden = true; });
   });
