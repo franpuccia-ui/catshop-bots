@@ -17,3 +17,17 @@ Nombres: `CS-AAAAMMDD-alfombra-angulo-NN`. Cuatro formatos distintos entre sí (
 4. **Gato rascando la lámina** (la demostración clave; varias tomas, distintos gatos si se puede).
 5. Sillón con la lámina puesta, limpio y prolijo (después).
 6. Gato arañando el sillón (antes).
+
+## Voces (15/12): al menos 3 con voz en off del dueño (#1, #3 y #4); el meme (#2) va sin voz
+Sin precios en la voz: la oferta va en una píldora o en una frase de cierre que se graba aparte cuando esté confirmada.
+
+**#1 Antes / después**
+"Así me dejaba el sillón mi gato. Probé de todo y nada. Hasta que le puse esto: una alfombra rascadora que se pega sola en el costado del sillón. Ahora rasca acá y el sillón se salvó. La recortás a la medida y la pegás donde quieras. Pedila desde el link de abajo."
+
+**#3 Problema primero ("dejá de tapar el sillón")**
+"Si tenés el sillón tapado con una manta para que el gato no lo rompa, mirá esto. Es una alfombra rascadora autoadhesiva: la pegás en la esquina del sillón y el gato rasca ahí. Sin taladro, sin tornillos, y la recortás a la medida que quieras. Destapá el sillón de una vez. Link abajo."
+
+**#4 Tutorial ("así se pone")**
+"Te muestro cómo se pone, es rapidísimo. Sacás el papel de atrás, la recortás si hace falta y la pegás en la esquina del sillón. Listo. Ahora el gato rasca acá y no en el sillón. También la podés poner en la pared. Pedila desde el link de abajo."
+
+**Cierre con la oferta (grabar aparte cuando esté confirmada):** "Hoy está a [precio] y la pagás en [cuotas]." / "Llevando dos, [oferta pack]."
