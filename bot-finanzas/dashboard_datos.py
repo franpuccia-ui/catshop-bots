@@ -2,7 +2,7 @@
 """Datos del dashboard "Cat Shop en vivo" (solo lectura).
 
 Genera dos archivos JSON {rows, meta} para el dashboard:
-  dias.json  → un renglón por día (últimos 15 días, hoy incluido hasta ahora):
+  dias.json  → un renglón por día (últimos 95 días, hoy incluido hasta ahora):
                pedidos, facturación, ventas netas, ganancia bruta, Meta, TikTok, fijos, ganancia neta.
   horas.json → pedidos y facturación acumulados hora por hora, hoy vs. ayer.
 
@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.join(RAIZ, "cerebro"))
 import tiendanube as tn  # noqa: E402
 
 ART = tn.ART
-DIAS = 15
+DIAS = 95  # alcanza para comparar "mes pasado" con el mes anterior
 cfg = json.load(open(os.path.join(RAIZ, "bot-anuncios", "config.json"), encoding="utf-8"))
 
 

@@ -24,6 +24,10 @@
 .cs th,.cs td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
 .cs th:first-child,.cs td:first-child{text-align:left}
 .cs th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.cs-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:var(--cds-gap-md);font-size:var(--cds-font-size-body)}
+.cs-ctrl label{font-weight:var(--cds-font-weight-medium)}
+.cs-ctrl input{font:inherit;font-size:16px;padding:4px 6px;border:1px solid var(--color-border-line);border-radius:6px;background:var(--color-bg);color:var(--color-fg)}
+.cs-rango{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
 .cs details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -32,33 +36,47 @@
     <h1>Cat Shop en vivo</h1>
     <p class="cs-lead" data-draw="resumen">—</p>
     <p class="cs-upd">Datos actualizados: <span data-draw="actualizado">—</span> · se actualizan solos cada hora</p>
+    <div class="cs-ctrl" id="periodo">
+      <label for="cs-per">Período</label>
+      <select class="dash-select" id="cs-per" aria-label="Período">
+        <option value="hoy">Hoy</option><option value="ayer">Ayer</option>
+        <option value="semana">Esta semana (lun a hoy)</option><option value="semana_pasada">Semana pasada (lun a dom)</option>
+        <option value="7d">Últimos 7 días</option>
+        <option value="mes">Este mes</option><option value="mes_pasado">Mes pasado</option>
+        <option value="30d">Últimos 30 días</option><option value="custom">Elegir fechas…</option>
+      </select>
+      <span class="cs-fechas" id="cs-fechas" hidden>
+        <input type="date" id="cs-desde" aria-label="Desde"> a <input type="date" id="cs-hasta" aria-label="Hasta">
+      </span>
+      <span class="cs-rango" data-draw="rango">—</span>
+    </div>
   </header>
 
-  <section class="cs-kpis" id="hoy" data-source="dias">
+  <section class="cs-kpis" id="kpis" data-source="periodo">
     <div class="cs-card cs-hero" id="kpi-ganancia" data-embeddable>
-      <h2>Ganancia neta hoy</h2>
-      <div class="cs-big dash-skeleton" data-draw="k-neta" data-source="dias" data-field="ganancia_neta" data-row="14">—</div>
-      <div class="cs-sub">ayer <span data-draw="a-neta" data-source="dias" data-field="ganancia_neta" data-row="13">—</span></div>
+      <h2>Ganancia neta</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-neta" data-source="periodo" data-field="ganancia_neta" data-where="periodo=actual">—</div>
+      <div class="cs-sub"><span data-draw="c-label">—</span> <span data-draw="a-neta" data-source="periodo" data-field="ganancia_neta" data-where="periodo=anterior">—</span></div>
     </div>
     <div class="cs-card" id="kpi-margen">
-      <h2>Margen neto hoy</h2>
-      <div class="cs-big dash-skeleton" data-draw="k-margen" data-source="dias" data-field="margen_pct" data-row="14">—</div>
-      <div class="cs-sub">ayer <span data-draw="a-margen" data-source="dias" data-field="margen_pct" data-row="13">—</span></div>
+      <h2>Margen neto</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-margen" data-source="periodo" data-field="margen_pct" data-where="periodo=actual">—</div>
+      <div class="cs-sub"><span data-draw="c-label">—</span> <span data-draw="a-margen" data-source="periodo" data-field="margen_pct" data-where="periodo=anterior">—</span></div>
     </div>
     <div class="cs-card" id="kpi-fact">
-      <h2>Facturación hoy</h2>
-      <div class="cs-big dash-skeleton" data-draw="k-fact" data-source="dias" data-field="facturacion" data-row="14">—</div>
-      <div class="cs-sub"><span data-draw="k-ped" data-source="dias" data-field="pedidos" data-row="14">—</span> pedidos · ayer <span data-draw="a-ped" data-source="dias" data-field="pedidos" data-row="13">—</span></div>
+      <h2>Facturación</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-fact" data-source="periodo" data-field="facturacion" data-where="periodo=actual">—</div>
+      <div class="cs-sub"><span data-draw="k-ped" data-source="periodo" data-field="pedidos" data-where="periodo=actual">—</span> pedidos · <span data-draw="c-label">—</span> <span data-draw="a-ped" data-source="periodo" data-field="pedidos" data-where="periodo=anterior">—</span></div>
     </div>
     <div class="cs-card" id="kpi-pub">
-      <h2>Publicidad hoy</h2>
-      <div class="cs-big dash-skeleton" data-draw="k-pub" data-source="dias" data-field="publicidad" data-row="14">—</div>
-      <div class="cs-sub">Meta <span data-draw="k-meta" data-source="dias" data-field="meta" data-row="14">—</span> · TikTok <span data-draw="k-tt" data-source="dias" data-field="tiktok" data-row="14">—</span></div>
+      <h2>Publicidad</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-pub" data-source="periodo" data-field="publicidad" data-where="periodo=actual">—</div>
+      <div class="cs-sub">Meta <span data-draw="k-meta" data-source="periodo" data-field="meta" data-where="periodo=actual">—</span> · TikTok <span data-draw="k-tt" data-source="periodo" data-field="tiktok" data-where="periodo=actual">—</span></div>
     </div>
     <div class="cs-card" id="kpi-roas">
-      <h2>Retorno real hoy</h2>
-      <div class="cs-big dash-skeleton" data-draw="k-roas" data-source="retorno" data-field="retorno" data-row="14">—</div>
-      <div class="cs-sub">facturación ÷ publicidad · ayer <span data-draw="a-roas" data-source="retorno" data-field="retorno" data-row="13">—</span></div>
+      <h2>Retorno real</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-roas" data-source="periodo" data-field="retorno" data-where="periodo=actual">—</div>
+      <div class="cs-sub">facturación ÷ publicidad · <span data-draw="c-label">—</span> <span data-draw="a-roas" data-source="periodo" data-field="retorno" data-where="periodo=anterior">—</span></div>
     </div>
   </section>
 
@@ -69,9 +87,9 @@
       <div class="cs-legend"><span><i style="background:var(--color-fg)"></i>Hoy</span><span><i style="background:var(--cds-chart-muted)"></i>Ayer</span></div>
     </div>
     <div class="cs-card" id="dias-chart" data-embeddable data-source="dias">
-      <h3>Ganancia neta por día (últimos 15 días)</h3>
+      <h3>Ganancia neta por día del período</h3>
       <div class="cs-fig dash-skeleton" data-draw="barras"></div>
-      <div class="cs-legend"><span><i style="background:var(--cds-chart-status-critical)"></i>Día con pérdida</span><span>Hoy va hasta ahora</span></div>
+      <div class="cs-legend"><span><i style="background:var(--cds-chart-status-critical)"></i>Día con pérdida</span><span>El día de hoy va hasta ahora</span></div>
     </div>
   </section>
 
@@ -99,31 +117,85 @@
   const fecha = (s) => { const [y, m, d] = s.split('-'); const dt = new Date(+y, m - 1, +d); return dt.toLocaleDateString('es-AR', {weekday: 'short', day: 'numeric', month: 'numeric'}); };
   const rows = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
 
-  dash.calc('retorno', {
-    title: 'Retorno real por día',
-    description: 'Facturación de Tiendanube dividida por la publicidad total (Meta + TikTok).',
+  const PER = {hoy: 'Hoy', ayer: 'Ayer', semana: 'Esta semana', semana_pasada: 'Semana pasada', '7d': 'Últimos 7 días', mes: 'Este mes', mes_pasado: 'Mes pasado', '30d': 'Últimos 30 días', custom: 'Fechas elegidas'};
+  const CMP = {hoy: 'ayer', ayer: 'día anterior', semana: 'mismo tramo semana pasada', semana_pasada: 'semana anterior', '7d': '7 días anteriores', mes: 'mismo tramo mes pasado', mes_pasado: 'mes anterior', '30d': '30 días anteriores', custom: 'mismos días antes'};
+  const add = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const diff = (a, b) => Math.round((new Date(b + 'T12:00:00Z') - new Date(a + 'T12:00:00Z')) / 864e5);
+  const dow = (s) => (new Date(s + 'T12:00:00Z').getUTCDay() + 6) % 7;
+  const mesIni = (s) => s.slice(0, 8) + '01';
+  const finMes = (s) => add(mesIni(add(mesIni(s), 32)), -1);
+  // Devuelve [desde, hasta, desdeAnt, hastaAnt] para el período elegido
+  window.csRango = (hoy, p) => {
+    const per = p.periodo || 'hoy';
+    let d, h, da, ha;
+    if (per === 'ayer') { d = h = add(hoy, -1); }
+    else if (per === 'semana') { d = add(hoy, -dow(hoy)); h = hoy; da = add(d, -7); ha = add(h, -7); }
+    else if (per === 'semana_pasada') { d = add(hoy, -dow(hoy) - 7); h = add(d, 6); }
+    else if (per === '7d') { d = add(hoy, -6); h = hoy; }
+    else if (per === '30d') { d = add(hoy, -29); h = hoy; }
+    else if (per === 'mes') { d = mesIni(hoy); h = hoy; da = mesIni(add(d, -1)); ha = add(da, diff(d, h)); if (ha > add(d, -1)) ha = add(d, -1); }
+    else if (per === 'mes_pasado') { h = add(mesIni(hoy), -1); d = mesIni(h); ha = add(d, -1); da = mesIni(ha); }
+    else if (per === 'custom' && p.desde && p.hasta) { d = p.desde <= p.hasta ? p.desde : p.hasta; h = p.desde <= p.hasta ? p.hasta : p.desde; if (h > hoy) h = hoy; }
+    else { d = h = hoy; }
+    if (!da) { const n = diff(d, h) + 1; ha = add(d, -1); da = add(ha, -(n - 1)); }
+    return [d, h, da, ha];
+  };
+
+  dash.calc('periodo', {
+    title: 'Totales del período elegido',
+    description: 'Suma de los días del período elegido (fila "actual") y del período con el que se compara (fila "anterior").',
     inputs: ['dias'],
-    fn: (dias) => dias.map((r) => ({fecha: r.fecha, retorno: r.publicidad ? Math.round(r.facturacion / r.publicidad * 100) / 100 : 0}))
+    fn: (dias) => {
+      const hoy = (dias.find((r) => r.es_hoy) || dias[dias.length - 1] || {}).fecha;
+      if (!hoy) return [];
+      const [d, h, da, ha] = window.csRango(hoy, dash.params());
+      const suma = (nombre, x, y) => {
+        const r = dias.filter((f) => f.fecha >= x && f.fecha <= y);
+        const t = {periodo: nombre, desde: x, hasta: y, dias: r.length};
+        for (const k of ['pedidos', 'facturacion', 'ventas_netas', 'ganancia_bruta', 'meta', 'tiktok', 'publicidad', 'fijos', 'ganancia_neta']) t[k] = r.reduce((s, f) => s + (Number(f[k]) || 0), 0);
+        t.margen_pct = t.ventas_netas ? Math.round(t.ganancia_neta / t.ventas_netas * 1000) / 10 : 0;
+        t.retorno = t.publicidad ? Math.round(t.facturacion / t.publicidad * 100) / 100 : 0;
+        return t;
+      };
+      return [suma('actual', d, h), suma('anterior', da, ha)];
+    }
   });
 
-  const val = (name, id, i, field, fmt, signColor) => dash.draw(name, (el) => {
-    const r = rows(id); el.classList.remove('dash-skeleton');
-    if (!r || !r[i]) { el.textContent = '—'; return; }
-    const v = r[i][field]; el.textContent = fmt(v);
+  const per = (nombre) => { const r = rows('periodo'); return r ? r.find((x) => x.periodo === nombre) : null; };
+  const val = (name, fila, field, fmt, signColor) => dash.draw(name, (el) => {
+    el.classList.remove('dash-skeleton');
+    const r = per(fila);
+    if (!r || !r.dias) { el.textContent = '—'; return; }
+    const v = r[field]; el.textContent = fmt(v);
     if (signColor) { el.classList.toggle('cs-neg', v < 0); el.classList.toggle('cs-pos', v > 0); }
   });
-  val('k-neta', 'dias', 14, 'ganancia_neta', $k, true);
-  val('a-neta', 'dias', 13, 'ganancia_neta', $k);
-  val('k-margen', 'dias', 14, 'margen_pct', (v) => v.toLocaleString('es-AR') + '%', true);
-  val('a-margen', 'dias', 13, 'margen_pct', (v) => v.toLocaleString('es-AR') + '%');
-  val('k-fact', 'dias', 14, 'facturacion', $k);
-  val('k-ped', 'dias', 14, 'pedidos', String);
-  val('a-ped', 'dias', 13, 'pedidos', String);
-  val('k-pub', 'dias', 14, 'publicidad', $k);
-  val('k-meta', 'dias', 14, 'meta', $k);
-  val('k-tt', 'dias', 14, 'tiktok', $k);
-  val('k-roas', 'retorno', 14, 'retorno', (v) => v.toLocaleString('es-AR'));
-  val('a-roas', 'retorno', 13, 'retorno', (v) => v.toLocaleString('es-AR'));
+  const pct = (v) => v.toLocaleString('es-AR') + '%';
+  val('k-neta', 'actual', 'ganancia_neta', $k, true);
+  val('a-neta', 'anterior', 'ganancia_neta', $k);
+  val('k-margen', 'actual', 'margen_pct', pct, true);
+  val('a-margen', 'anterior', 'margen_pct', pct);
+  val('k-fact', 'actual', 'facturacion', $k);
+  val('k-ped', 'actual', 'pedidos', String);
+  val('a-ped', 'anterior', 'pedidos', String);
+  val('k-pub', 'actual', 'publicidad', $k);
+  val('k-meta', 'actual', 'meta', $k);
+  val('k-tt', 'actual', 'tiktok', $k);
+  val('k-roas', 'actual', 'retorno', (v) => v.toLocaleString('es-AR'));
+  val('a-roas', 'anterior', 'retorno', (v) => v.toLocaleString('es-AR'));
+  dash.draw('c-label', (el) => { el.textContent = (CMP[dash.params().periodo || 'hoy'] || 'antes'); });
+  const corto = (s) => s.slice(8) + '/' + s.slice(5, 7);
+  dash.draw('rango', (el) => { const r = per('actual'); el.textContent = r ? (r.desde === r.hasta ? fecha(r.desde) : corto(r.desde) + ' al ' + corto(r.hasta)) : '—'; });
+
+  // Control del período: solo escucha y fija valores
+  {
+    const sel = document.querySelectorAll('#cs-per'), fx = document.querySelectorAll('#cs-fechas'), de = document.querySelectorAll('#cs-desde'), ha = document.querySelectorAll('#cs-hasta');
+    const sync = () => { const p = dash.params(); sel.forEach((s) => { s.value = p.periodo || 'hoy'; }); fx.forEach((f) => { f.hidden = (p.periodo || 'hoy') !== 'custom'; }); de.forEach((i) => { if (document.activeElement !== i) i.value = p.desde || ''; }); ha.forEach((i) => { if (document.activeElement !== i) i.value = p.hasta || ''; }); };
+    sel.forEach((s) => s.addEventListener('change', () => { const v = s.value; const p = {periodo: v}; if (v === 'custom' && !dash.params().desde) { const r = rows('dias'); if (r && r.length) { const h = r[r.length - 1].fecha; p.desde = add(h, -13); p.hasta = h; } } dash.setParams(p); sync(); }));
+    const fecha_ok = (i) => i.value && i.validity.valid;
+    de.forEach((i) => i.addEventListener('change', () => { if (fecha_ok(i)) dash.setParams({desde: i.value}); }));
+    ha.forEach((i) => i.addEventListener('change', () => { if (fecha_ok(i)) dash.setParams({hasta: i.value}); }));
+    dash.onData(() => { const r = rows('dias'); if (r && r.length) { [...de, ...ha].forEach((i) => { i.min = r[0].fecha; i.max = r[r.length - 1].fecha; }); } sync(); });
+  }
 
   dash.draw('actualizado', (el) => {
     const d = dash.data('dias');
@@ -132,13 +204,13 @@
   });
 
   dash.draw('resumen', (el) => {
-    const r = rows('dias');
-    if (!r || r.length < 15) { el.textContent = '—'; return; }
-    const h = r[14], a = r[13];
-    const sem = r.slice(7, 14).reduce((s, x) => s + x.ganancia_neta, 0) / 7;
-    el.textContent = h.ganancia_neta >= 0
-      ? `Hoy va ganando ${$k(h.ganancia_neta)} con ${h.pedidos} pedidos (ayer cerró en ${$k(a.ganancia_neta)}; promedio de 7 días ${$k(sem)} por día).`
-      : `Hoy va perdiendo ${$k(-h.ganancia_neta)} con ${h.pedidos} pedidos: la publicidad está costando ${$k(h.publicidad / Math.max(h.pedidos, 1))} por pedido.`;
+    const c = per('actual'), p = per('anterior');
+    if (!c || !c.dias) { el.textContent = '—'; return; }
+    const nom = (PER[dash.params().periodo || 'hoy'] || 'El período');
+    const cmp = p && p.dias ? ` (${CMP[dash.params().periodo || 'hoy']}: ${$k(p.ganancia_neta)})` : '';
+    el.textContent = c.ganancia_neta >= 0
+      ? `${nom}: ganancia neta de ${$k(c.ganancia_neta)} con ${c.pedidos} pedidos y margen de ${pct(c.margen_pct)}${cmp}.`
+      : `${nom}: pérdida de ${$k(-c.ganancia_neta)} con ${c.pedidos} pedidos; la publicidad costó ${$k(c.publicidad / Math.max(c.pedidos, 1))} por pedido${cmp}.`;
   });
 
   const tip = (box) => { let t = box.querySelector('.cs-tip'); if (!t) { t = document.createElement('div'); t.className = 'cs-tip'; t.hidden = true; box.appendChild(t); } return t; };
@@ -167,15 +239,18 @@
 
   dash.draw('barras', (el) => {
     el.classList.remove('dash-skeleton');
-    const r = rows('dias'); el.replaceChildren();
-    if (!r) { el.textContent = dash.data('dias').status === 'error' ? 'No se pudo cargar.' : '—'; return; }
+    const all = rows('dias'), c = per('actual'); el.replaceChildren();
+    if (!all || !c) { el.textContent = dash.data('dias').status === 'error' ? 'No se pudo cargar.' : '—'; return; }
+    const desde = c.dias >= 7 ? c.desde : add(c.hasta, -13);
+    const r = all.filter((d) => d.fecha >= desde && d.fecha <= c.hasta);
+    if (!r.length) { el.textContent = 'Sin datos en el período.'; return; }
     const W = el.clientWidth, H = el.clientHeight, m = {t: 18, r: 8, b: 24, l: 64};
     const x = d3.scaleBand(r.map((d) => d.fecha), [m.l, W - m.r]).padding(0.25);
     const ext = d3.extent(r, (d) => d.ganancia_neta);
     const y = d3.scaleLinear([Math.min(0, ext[0]), Math.max(0, ext[1])], [H - m.b, m.t]).nice();
-    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Ganancia neta por día, últimos 15 días');
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Ganancia neta por día del período elegido');
     svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat($k)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'));
-    const step = W < 480 ? 3 : 2;
+    const step = Math.max(1, Math.ceil(r.length / Math.max(3, Math.floor((W - 70) / 52))));
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(r.filter((d, i) => (r.length - 1 - i) % step === 0).map((d) => d.fecha)).tickFormat((s) => s.slice(8) + '/' + s.slice(5, 7)).tickSize(0)).call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'));
     const t = tip(el);
     svg.selectAll('rect.b').data(r).join('rect').attr('class', 'b').attr('x', (d) => x(d.fecha)).attr('width', x.bandwidth())
@@ -186,9 +261,10 @@
   });
 
   dash.draw('filas', (tb) => {
-    const r = rows('dias'); tb.replaceChildren();
-    if (!r) return;
-    r.slice().reverse().slice(0, 8).forEach((d) => {
+    const all = rows('dias'), c = per('actual'); tb.replaceChildren();
+    if (!all || !c) return;
+    const desde = c.dias >= 7 ? c.desde : add(c.hasta, -6);
+    all.filter((d) => d.fecha >= desde && d.fecha <= c.hasta).reverse().forEach((d) => {
       const tr = document.createElement('tr');
       [fecha(d.fecha) + (d.es_hoy ? ' (hasta ahora)' : ''), d.pedidos, $(d.facturacion), $(d.meta), $(d.tiktok), $k(d.ganancia_neta), d.margen_pct.toLocaleString('es-AR') + '%']
         .forEach((v, i) => { const td = document.createElement('td'); td.textContent = v; if (i === 5) td.className = d.ganancia_neta < 0 ? 'cs-neg' : ''; tr.appendChild(td); });
