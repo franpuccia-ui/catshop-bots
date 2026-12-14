@@ -373,3 +373,5 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **La CBO Madre sube de $276.000 a $330.000 por día (+20%)** para el finde. La aprobó el dueño. Se evalúa con 2 días completos desde el cambio, el lunes 14/12 a la noche. Si el sábado y el domingo dan pérdida real, se vuelve a $276.000.
 - Campaña ROAS, Renov. 13 y TikTok: sin cambios hasta el lunes.
 - **13/12: la Madre vuelve a $276.000.** Con $330.000 hubo 2 días de ROAS 2,06 y menos ganancia real (~$156k y ~$160k, contra ~$205k con $276k). AD101 se cansó. **Se vuelve a subir cuando haya un anuncio ganador nuevo** que absorba el presupuesto.
+- **13/12: los anuncios de Navidad siguen** (regalo-01, regalo-03 y amigoinvisible-01). El dueño los deja hasta que se cansen y no vendan. Se usan las reglas de corte normales (por ejemplo, $25.000 sin ventas). No hay fecha fija de apagado: ya no se recuerda el 13-15/12.
+- **14/12: el dueño sube 3 réplicas nuevas.** Se siguen desde el primer día (gasto, carritos, pagos iniciados) y se juzgan con 2 días completos. Si alguna sale ganadora, es la señal para volver a subir la Madre.
