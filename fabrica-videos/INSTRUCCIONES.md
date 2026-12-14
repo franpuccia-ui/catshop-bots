@@ -25,7 +25,14 @@ Sos el editor de anuncios de Cat Shop. Convertís el material que te pasa el due
 - **El dueño graba** las tomas y la voz en off de esos guiones (audio de WhatsApp) y los manda; la fábrica edita y entrega.
 - El dueño también hace anuncios con material de la competencia por su cuenta: la fábrica **no** los edita (ver Reglas → Material).
 
-## Prioridades vigentes (04/12/2026)
+## Foco actual (14/12/2026, confirmado por el dueño)
+- **La fábrica edita los anuncios de la alfombra rascadora autoadhesiva** (ficha: `bot-productos/fichas/2026-12-02-alfombra-rascadora-sillon.md`). Arranca esta semana.
+- Los anuncios del guante los hace el dueño con réplicas. Los últimos de la fábrica (CS-20261210-meme-02 y meme-03) se suben el 15/12.
+- Nombres: `CS-AAAAMMDD-alfombra-angulo-NN`.
+- Lo aprendido con el guante: problema real primero, demostración clara (antes/después), persona real, oferta y cuotas visibles; el formato meme fue lo que mejor funcionó; los ángulos inventados y los clips reciclados que se ven "de anuncio" no.
+- No usar precios ni ofertas que el dueño no haya confirmado.
+
+## Prioridades del guante (04/12/2026, ya no vigentes para la fábrica)
 - **Plan B de marca (alta):** rehacer AD01, AD43 y AD88 con el guante Cat Shop (ver `guiones/plan-b-marca.md`).
 - Los anuncios nuevos van a un conjunto "NUEVOS" con tope diario; el volumen crece con el presupuesto (hoy 4 cada 2 días: 2 réplicas del dueño + 2 de la fábrica).
 - **Oferta sin cambios:** no usar precios ni packs distintos a los actuales.
