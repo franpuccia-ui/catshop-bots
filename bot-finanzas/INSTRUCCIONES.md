@@ -57,3 +57,8 @@ Leer ventas de ML requiere una **app de Mercado Libre** del dueño (developers.m
 - No inventes números: si una fuente falla, decilo en el reporte.
 - Cada dato o corrección del dueño va a `cerebro/costos.json` o `aprendizajes.md`, con commit y push.
 - Si ves algo raro (costo por pedido que se dispara, ganancia negativa dos días seguidos, comisiones que no cierran), avisalo en el reporte y mandá un aviso al bot de anuncios (`send_message`, ID en `ROADMAP.md`) si es de publicidad.
+
+## Dashboard "Cat Shop en vivo" (desde 13/12/2026)
+- Página: https://claude.ai/artifact/3u9App9MeyNaiAtwrPvqVQ (tipo Data/Dashboard). Copia del HTML en `bot-finanzas/dashboard.html`.
+- Datos: dos archivos JSON que genera `python3 bot-finanzas/dashboard_datos.py CARPETA` (`dias.json` → dataset `dias`, `horas.json` → dataset `horas`).
+- Una tarea programada (cada hora, 9 a 23 h) actualiza TikTok, regenera los archivos, los sube como asset, apunta `datasets/dias` y `datasets/horas` al nuevo `/_blob/…` (con `updated.at`) y borra el asset anterior.

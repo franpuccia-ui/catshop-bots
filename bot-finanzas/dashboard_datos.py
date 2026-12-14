@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Datos del dashboard "Cat Shop en vivo" (solo lectura).
+
+Genera dos archivos JSON {rows, meta} para el dashboard:
+  dias.json  → un renglón por día (últimos 15 días, hoy incluido hasta ahora):
+               pedidos, facturación, ventas netas, ganancia bruta, Meta, TikTok, fijos, ganancia neta.
+  horas.json → pedidos y facturación acumulados hora por hora, hoy vs. ayer.
+
+Fuentes: pedidos pagos de Tiendanube (cerebro/tiendanube.py), gasto de Meta (Graph API, por día),
+gasto de TikTok (cerebro/tiktok_gasto.json, que se actualiza con bot-finanzas/cargar_tiktok.py),
+costos fijos de cerebro/costos.json prorrateados por día (/30).
+
+Uso: python3 bot-finanzas/dashboard_datos.py CARPETA_SALIDA
+"""
+import collections
+import json
+import os
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RAIZ, "cerebro"))
+import tiendanube as tn  # noqa: E402
+
+ART = tn.ART
+DIAS = 15
+cfg = json.load(open(os.path.join(RAIZ, "bot-anuncios", "config.json"), encoding="utf-8"))
+
+
+def meta_por_dia(desde, hasta):
+    q = {"time_range": json.dumps({"since": desde.isoformat(), "until": hasta.isoformat()}),
+         "time_increment": 1, "fields": "spend", "limit": 100}
+    url = f"https://graph.facebook.com/{cfg['api_version']}/{cfg['ad_account_id']}/insights?{urllib.parse.urlencode(q)}"
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return {x["date_start"]: float(x["spend"]) for x in json.load(r).get("data", [])}
+
+
+def tiktok_por_dia():
+    try:
+        dias = json.load(open(os.path.join(RAIZ, "cerebro", "tiktok_gasto.json"), encoding="utf-8")).get("dias", {})
+    except (OSError, ValueError):
+        dias = {}
+    return {k: float(v.get("gasto", 0)) for k, v in dias.items()}
+
+
+def main(salida):
+    ahora = datetime.now(ART)
+    hoy = ahora.replace(hour=0, minute=0, second=0, microsecond=0)
+    ini = hoy - timedelta(days=DIAS - 1)
+    orders = tn.pedidos(ini, ahora)
+    pagos = [o for o in orders if o.get("status") != "cancelled" and o.get("payment_status") in ("paid", "authorized")]
+    por_dia = collections.defaultdict(list)
+    for o in pagos:
+        t = datetime.fromisoformat(o["created_at"].replace("+0000", "+00:00")).astimezone(ART)
+        por_dia[t.date().isoformat()].append(o)
+    meta = meta_por_dia(ini.date(), hoy.date())
+    tt = tiktok_por_dia()
+    fijos_dia = sum(v for v in (tn.COSTOS.get("fijos_mensuales") or {}).values() if isinstance(v, (int, float))) / 30
+
+    filas = []
+    for i in range(DIAS):
+        d = (ini + timedelta(days=i)).date()
+        k = d.isoformat()
+        a = tn.analizar(por_dia.get(k, []))
+        t = a["totales"]
+        parte = (ahora - hoy).total_seconds() / 86400 if d == hoy.date() else 1
+        m, k_tt = round(meta.get(k, 0)), round(tt.get(k, 0))
+        bruta = t.get("ganancia_bruta", 0)
+        fijos = round(fijos_dia * parte)
+        neta = bruta - m - k_tt - fijos
+        netas = t.get("productos_neto", 0)
+        filas.append({"fecha": k, "pedidos": a["pedidos_pagos"], "facturacion": t.get("total_cobrado", 0),
+                      "ventas_netas": netas, "ganancia_bruta": bruta, "meta": m, "tiktok": k_tt,
+                      "publicidad": m + k_tt, "fijos": fijos, "ganancia_neta": round(neta),
+                      "margen_pct": round(neta / netas * 100, 1) if netas else 0,
+                      "es_hoy": d == hoy.date()})
+
+    horas = []
+    for nombre, dia in (("hoy", hoy), ("ayer", hoy - timedelta(days=1))):
+        acum_p, acum_f = [0] * 24, [0.0] * 24
+        for o in por_dia.get(dia.date().isoformat(), []):
+            h = datetime.fromisoformat(o["created_at"].replace("+0000", "+00:00")).astimezone(ART).hour
+            acum_p[h] += 1
+            acum_f[h] += tn.f(o["total"])
+        p = f_ = 0
+        for h in range(24):
+            p += acum_p[h]
+            f_ += acum_f[h]
+            if nombre == "hoy" and h > ahora.hour:
+                break
+            if nombre == "hoy":
+                horas.append({"hora": h, "pedidos_hoy": p, "facturacion_hoy": round(f_)})
+            else:
+                horas[h].update({"pedidos_ayer": p, "facturacion_ayer": round(f_)}) if h < len(horas) else \
+                    horas.append({"hora": h, "pedidos_ayer": p, "facturacion_ayer": round(f_)})
+    for r in horas:
+        r.setdefault("pedidos_hoy", None)
+        r.setdefault("facturacion_hoy", None)
+
+    codigo = open(os.path.abspath(__file__), encoding="utf-8").read()
+    actualizado = ahora.isoformat(timespec="seconds")
+    info = [{"label": "dashboard_datos.py", "value": codigo, "type": "code", "lang": "python"},
+            {"label": "Fuentes", "value": "Pedidos pagos de Tiendanube · gasto de Meta Ads (por día) · gasto de TikTok Ads · costos de cerebro/costos.json"},
+            {"label": "Actualizado", "value": actualizado}]
+    os.makedirs(salida, exist_ok=True)
+    json.dump({"rows": filas, "meta": info}, open(os.path.join(salida, "dias.json"), "w"), ensure_ascii=False)
+    json.dump({"rows": horas, "meta": info}, open(os.path.join(salida, "horas.json"), "w"), ensure_ascii=False)
+    print(actualizado, filas[-1])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else ".")

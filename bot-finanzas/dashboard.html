@@ -1,0 +1,199 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.cs{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:grid;gap:var(--cds-gap-lg)}
+.cs-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0}
+.cs-lead{margin:6px 0 0;font-size:var(--cds-font-size-body);color:var(--color-fg)}
+.cs-upd{margin:4px 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.cs-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.cs-card h2,.cs-card h3{margin:0;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.cs-big{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cs-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
+.cs-hero{border-color:var(--color-fg)}
+.cs-pos{color:var(--color-ok)}.cs-neg{color:var(--color-bad)}
+.cs-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-md)}
+.cs-fig{position:relative;height:260px;margin-top:var(--cds-gap-sm)}
+.cs-fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cs-fig text{font-size:12px;fill:var(--cds-text-secondary)}
+.cs-legend{display:flex;gap:14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:6px;flex-wrap:wrap}
+.cs-legend i{display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:5px}
+.cs-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 8px;font-size:12px;white-space:nowrap}
+.cs-scroll{overflow-x:auto}
+.cs table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-body)}
+.cs th,.cs td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.cs th:first-child,.cs td:first-child{text-align:left}
+.cs th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.cs details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+</style>
+
+<div class="cs">
+  <header class="cs-head" id="titulo">
+    <h1>Cat Shop en vivo</h1>
+    <p class="cs-lead" data-draw="resumen">—</p>
+    <p class="cs-upd">Datos actualizados: <span data-draw="actualizado">—</span> · se actualizan solos cada hora</p>
+  </header>
+
+  <section class="cs-kpis" id="hoy" data-source="dias">
+    <div class="cs-card cs-hero" id="kpi-ganancia" data-embeddable>
+      <h2>Ganancia neta hoy</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-neta" data-source="dias" data-field="ganancia_neta" data-row="14">—</div>
+      <div class="cs-sub">ayer <span data-draw="a-neta" data-source="dias" data-field="ganancia_neta" data-row="13">—</span></div>
+    </div>
+    <div class="cs-card" id="kpi-margen">
+      <h2>Margen neto hoy</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-margen" data-source="dias" data-field="margen_pct" data-row="14">—</div>
+      <div class="cs-sub">ayer <span data-draw="a-margen" data-source="dias" data-field="margen_pct" data-row="13">—</span></div>
+    </div>
+    <div class="cs-card" id="kpi-fact">
+      <h2>Facturación hoy</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-fact" data-source="dias" data-field="facturacion" data-row="14">—</div>
+      <div class="cs-sub"><span data-draw="k-ped" data-source="dias" data-field="pedidos" data-row="14">—</span> pedidos · ayer <span data-draw="a-ped" data-source="dias" data-field="pedidos" data-row="13">—</span></div>
+    </div>
+    <div class="cs-card" id="kpi-pub">
+      <h2>Publicidad hoy</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-pub" data-source="dias" data-field="publicidad" data-row="14">—</div>
+      <div class="cs-sub">Meta <span data-draw="k-meta" data-source="dias" data-field="meta" data-row="14">—</span> · TikTok <span data-draw="k-tt" data-source="dias" data-field="tiktok" data-row="14">—</span></div>
+    </div>
+    <div class="cs-card" id="kpi-roas">
+      <h2>Retorno real hoy</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-roas" data-source="retorno" data-field="retorno" data-row="14">—</div>
+      <div class="cs-sub">facturación ÷ publicidad · ayer <span data-draw="a-roas" data-source="retorno" data-field="retorno" data-row="13">—</span></div>
+    </div>
+  </section>
+
+  <section class="cs-charts">
+    <div class="cs-card" id="ritmo" data-embeddable data-source="horas">
+      <h3>Facturación acumulada por hora: hoy vs. ayer</h3>
+      <div class="cs-fig dash-skeleton" data-draw="ritmo"></div>
+      <div class="cs-legend"><span><i style="background:var(--color-fg)"></i>Hoy</span><span><i style="background:var(--cds-chart-muted)"></i>Ayer</span></div>
+    </div>
+    <div class="cs-card" id="dias-chart" data-embeddable data-source="dias">
+      <h3>Ganancia neta por día (últimos 15 días)</h3>
+      <div class="cs-fig dash-skeleton" data-draw="barras"></div>
+      <div class="cs-legend"><span><i style="background:var(--cds-chart-status-critical)"></i>Día con pérdida</span><span>Hoy va hasta ahora</span></div>
+    </div>
+  </section>
+
+  <section class="cs-card" id="tabla-dias">
+    <h3>Día por día</h3>
+    <div class="cs-scroll">
+      <table data-source="dias" data-row-key="fecha">
+        <thead><tr><th data-field="fecha">Día</th><th data-field="pedidos">Pedidos</th><th data-field="facturacion">Facturación</th><th data-field="meta">Meta</th><th data-field="tiktok">TikTok</th><th data-field="ganancia_neta">Ganancia neta</th><th data-field="margen_pct">Margen</th></tr></thead>
+        <tbody data-draw="filas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>Cómo se calcula y qué falta</summary>
+    <p>Ganancia neta = ventas de productos (sin envío) − mercadería − comisiones de Pago Nube − envío gratis − Meta − TikTok − costos fijos del día (monotributo y contadora ÷ 30). Retorno real = facturación de Tiendanube ÷ publicidad total.</p>
+    <p>Todavía no incluye: packaging, plan de Tiendanube, Scalafy, apps, impuesto al cheque, impuestos de las facturas de publicidad, reenvíos y Mercado Libre. Por eso la ganancia real es algo menor.</p>
+  </details>
+</div>
+
+<script>
+{
+  const $ = (n) => '$' + Math.round(n).toLocaleString('es-AR');
+  const $k = (n) => Math.abs(n) >= 1e6 ? (n < 0 ? '−' : '') + '$' + (Math.abs(n) / 1e6).toLocaleString('es-AR', {maximumFractionDigits: 2}) + ' M' : (n < 0 ? '−$' : '$') + Math.round(Math.abs(n)).toLocaleString('es-AR');
+  const fecha = (s) => { const [y, m, d] = s.split('-'); const dt = new Date(+y, m - 1, +d); return dt.toLocaleDateString('es-AR', {weekday: 'short', day: 'numeric', month: 'numeric'}); };
+  const rows = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+
+  dash.calc('retorno', {
+    title: 'Retorno real por día',
+    description: 'Facturación de Tiendanube dividida por la publicidad total (Meta + TikTok).',
+    inputs: ['dias'],
+    fn: (dias) => dias.map((r) => ({fecha: r.fecha, retorno: r.publicidad ? Math.round(r.facturacion / r.publicidad * 100) / 100 : 0}))
+  });
+
+  const val = (name, id, i, field, fmt, signColor) => dash.draw(name, (el) => {
+    const r = rows(id); el.classList.remove('dash-skeleton');
+    if (!r || !r[i]) { el.textContent = '—'; return; }
+    const v = r[i][field]; el.textContent = fmt(v);
+    if (signColor) { el.classList.toggle('cs-neg', v < 0); el.classList.toggle('cs-pos', v > 0); }
+  });
+  val('k-neta', 'dias', 14, 'ganancia_neta', $k, true);
+  val('a-neta', 'dias', 13, 'ganancia_neta', $k);
+  val('k-margen', 'dias', 14, 'margen_pct', (v) => v.toLocaleString('es-AR') + '%', true);
+  val('a-margen', 'dias', 13, 'margen_pct', (v) => v.toLocaleString('es-AR') + '%');
+  val('k-fact', 'dias', 14, 'facturacion', $k);
+  val('k-ped', 'dias', 14, 'pedidos', String);
+  val('a-ped', 'dias', 13, 'pedidos', String);
+  val('k-pub', 'dias', 14, 'publicidad', $k);
+  val('k-meta', 'dias', 14, 'meta', $k);
+  val('k-tt', 'dias', 14, 'tiktok', $k);
+  val('k-roas', 'retorno', 14, 'retorno', (v) => v.toLocaleString('es-AR'));
+  val('a-roas', 'retorno', 13, 'retorno', (v) => v.toLocaleString('es-AR'));
+
+  dash.draw('actualizado', (el) => {
+    const d = dash.data('dias');
+    const m = d.status === 'ok' && (d.meta || []).find((x) => x.label === 'Actualizado');
+    el.textContent = m ? new Date(m.value).toLocaleString('es-AR', {weekday: 'short', hour: '2-digit', minute: '2-digit'}) : '—';
+  });
+
+  dash.draw('resumen', (el) => {
+    const r = rows('dias');
+    if (!r || r.length < 15) { el.textContent = '—'; return; }
+    const h = r[14], a = r[13];
+    const sem = r.slice(7, 14).reduce((s, x) => s + x.ganancia_neta, 0) / 7;
+    el.textContent = h.ganancia_neta >= 0
+      ? `Hoy va ganando ${$k(h.ganancia_neta)} con ${h.pedidos} pedidos (ayer cerró en ${$k(a.ganancia_neta)}; promedio de 7 días ${$k(sem)} por día).`
+      : `Hoy va perdiendo ${$k(-h.ganancia_neta)} con ${h.pedidos} pedidos: la publicidad está costando ${$k(h.publicidad / Math.max(h.pedidos, 1))} por pedido.`;
+  });
+
+  const tip = (box) => { let t = box.querySelector('.cs-tip'); if (!t) { t = document.createElement('div'); t.className = 'cs-tip'; t.hidden = true; box.appendChild(t); } return t; };
+
+  dash.draw('ritmo', (el) => {
+    el.classList.remove('dash-skeleton');
+    const r = rows('horas'); el.replaceChildren();
+    if (!r) { el.textContent = dash.data('horas').status === 'error' ? 'No se pudo cargar.' : '—'; return; }
+    const W = el.clientWidth, H = el.clientHeight, m = {t: 10, r: 12, b: 24, l: 64};
+    const x = d3.scaleLinear([0, 23], [m.l, W - m.r]);
+    const max = d3.max(r, (d) => Math.max(d.facturacion_hoy || 0, d.facturacion_ayer || 0)) || 1;
+    const y = d3.scaleLinear([0, max], [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Facturación acumulada por hora, hoy contra ayer');
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 420 ? 4 : 8).tickFormat((h) => h + ' h')).call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat($k)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'));
+    const line = (k) => d3.line().defined((d) => d[k] != null).x((d) => x(d.hora)).y((d) => y(d[k]));
+    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--cds-chart-muted)').attr('stroke-width', 2).attr('d', line('facturacion_ayer'));
+    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--color-fg)').attr('stroke-width', 2.5).attr('d', line('facturacion_hoy'));
+    const t = tip(el);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+      .on('pointermove', (e) => { const h = Math.max(0, Math.min(23, Math.round(x.invert(d3.pointer(e)[0])))); const d = r[h]; if (!d) return;
+        t.hidden = false; t.textContent = `${h} h · hoy ${d.facturacion_hoy == null ? '—' : $k(d.facturacion_hoy) + ' (' + d.pedidos_hoy + ')'} · ayer ${$k(d.facturacion_ayer || 0)} (${d.pedidos_ayer || 0})`;
+        t.style.left = Math.min(x(h), W - t.offsetWidth) + 'px'; t.style.top = '0px'; })
+      .on('pointerleave', () => { t.hidden = true; });
+  });
+
+  dash.draw('barras', (el) => {
+    el.classList.remove('dash-skeleton');
+    const r = rows('dias'); el.replaceChildren();
+    if (!r) { el.textContent = dash.data('dias').status === 'error' ? 'No se pudo cargar.' : '—'; return; }
+    const W = el.clientWidth, H = el.clientHeight, m = {t: 18, r: 8, b: 24, l: 64};
+    const x = d3.scaleBand(r.map((d) => d.fecha), [m.l, W - m.r]).padding(0.25);
+    const ext = d3.extent(r, (d) => d.ganancia_neta);
+    const y = d3.scaleLinear([Math.min(0, ext[0]), Math.max(0, ext[1])], [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Ganancia neta por día, últimos 15 días');
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat($k)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'));
+    const step = W < 480 ? 3 : 2;
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(r.filter((d, i) => (r.length - 1 - i) % step === 0).map((d) => d.fecha)).tickFormat((s) => s.slice(8) + '/' + s.slice(5, 7)).tickSize(0)).call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'));
+    const t = tip(el);
+    svg.selectAll('rect.b').data(r).join('rect').attr('class', 'b').attr('x', (d) => x(d.fecha)).attr('width', x.bandwidth())
+      .attr('y', (d) => y(Math.max(0, d.ganancia_neta))).attr('height', (d) => Math.abs(y(d.ganancia_neta) - y(0)))
+      .style('fill', (d) => d.ganancia_neta < 0 ? 'var(--cds-chart-status-critical)' : dash.colors[0]).style('opacity', (d) => d.es_hoy ? 0.55 : 1)
+      .on('pointermove', (e, d) => { t.hidden = false; t.textContent = `${fecha(d.fecha)}: ${$k(d.ganancia_neta)} · ${d.pedidos} pedidos · margen ${d.margen_pct}%`; t.style.left = Math.min(x(d.fecha), W - t.offsetWidth) + 'px'; t.style.top = '0px'; })
+      .on('pointerleave', () => { t.hidden = true; });
+  });
+
+  dash.draw('filas', (tb) => {
+    const r = rows('dias'); tb.replaceChildren();
+    if (!r) return;
+    r.slice().reverse().slice(0, 8).forEach((d) => {
+      const tr = document.createElement('tr');
+      [fecha(d.fecha) + (d.es_hoy ? ' (hasta ahora)' : ''), d.pedidos, $(d.facturacion), $(d.meta), $(d.tiktok), $k(d.ganancia_neta), d.margen_pct.toLocaleString('es-AR') + '%']
+        .forEach((v, i) => { const td = document.createElement('td'); td.textContent = v; if (i === 5) td.className = d.ganancia_neta < 0 ? 'cs-neg' : ''; tr.appendChild(td); });
+      tr.dataset.key = d.fecha; tb.appendChild(tr);
+    });
+  });
+}
+</script>
