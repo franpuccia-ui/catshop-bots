@@ -28,6 +28,13 @@
 .cs-ctrl label{font-weight:var(--cds-font-weight-medium)}
 .cs-ctrl input{font:inherit;font-size:16px;padding:4px 6px;border:1px solid var(--color-border-line);border-radius:6px;background:var(--color-bg);color:var(--color-fg)}
 .cs-rango{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cs-op{border-left:4px solid var(--color-fg)}
+.cs-op-meta{margin:6px 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cs .cs-op-tit{margin:4px 0 8px;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);color:var(--color-fg);line-height:1.25}
+.cs-op-txt p{margin:0 0 8px;max-width:75ch;line-height:1.5}
+.cs-op-ant{margin-top:6px}
+.cs-op-ant article{border-top:1px solid var(--color-border-line);padding-top:8px;margin-top:8px}
+.cs-op-ant h4{margin:0 0 4px;font-size:var(--cds-font-size-body)}
 .cs details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -51,6 +58,17 @@
       <span class="cs-rango" data-draw="rango">—</span>
     </div>
   </header>
+
+  <section class="cs-card cs-op" id="opinion" data-embeddable data-source="opiniones">
+    <h3>Opinión del bot de finanzas</h3>
+    <p class="cs-op-meta" data-draw="op-meta">—</p>
+    <h2 class="cs-op-tit dash-skeleton" data-draw="op-titulo" data-source="opiniones" data-field="titulo">—</h2>
+    <div class="cs-op-txt" data-draw="op-texto" data-source="opiniones" data-field="texto">—</div>
+    <details class="cs-op-ant">
+      <summary>Opiniones anteriores</summary>
+      <div data-draw="op-anteriores"></div>
+    </details>
+  </section>
 
   <section class="cs-kpis" id="kpis" data-source="periodo">
     <div class="cs-card cs-hero" id="kpi-ganancia" data-embeddable>
@@ -197,6 +215,18 @@
     dash.onData(sync);
     dash.draw('limites', (i) => { const r = rows('dias'); if (r && r.length) { i.min = r[0].fecha; i.max = r[r.length - 1].fecha; } });
   }
+
+  const ops = () => { const r = rows('opiniones'); return r ? r.slice().sort((a, b) => String(b.id).localeCompare(String(a.id))) : null; };
+  const parrafos = (el, txt) => { el.replaceChildren(); String(txt || '').split('\n').filter(Boolean).forEach((t) => { const p = document.createElement('p'); p.textContent = t; el.appendChild(p); }); };
+  const opMeta = (o) => fecha(String(o.fecha || '')) + ' · ' + (o.momento || '');
+  dash.draw('op-meta', (el) => { const o = (ops() || [])[0]; el.textContent = o ? opMeta(o) : (dash.data('opiniones').status === 'ok' ? 'Todavía no hay opiniones.' : '—'); });
+  dash.draw('op-titulo', (el) => { el.classList.remove('dash-skeleton'); const o = (ops() || [])[0]; el.textContent = o ? (o.titulo || '') : '—'; if (o) el.dataset.where = 'id=' + encodeURIComponent(o.id); });
+  dash.draw('op-texto', (el) => { const o = (ops() || [])[0]; if (!o) { el.textContent = '—'; return; } el.dataset.where = 'id=' + encodeURIComponent(o.id); parrafos(el, o.texto); });
+  dash.draw('op-anteriores', (el) => {
+    el.replaceChildren(); const l = (ops() || []).slice(1, 15);
+    if (!l.length) { const p = document.createElement('p'); p.textContent = 'Todavía no hay opiniones anteriores.'; el.appendChild(p); return; }
+    l.forEach((o) => { const a = document.createElement('article'); const m = document.createElement('div'); m.className = 'cs-op-meta'; m.textContent = opMeta(o); const h = document.createElement('h4'); h.textContent = o.titulo || ''; const t = document.createElement('div'); t.className = 'cs-op-txt'; parrafos(t, o.texto); a.append(m, h, t); el.appendChild(a); });
+  });
 
   dash.draw('actualizado', (el) => {
     const d = dash.data('dias');

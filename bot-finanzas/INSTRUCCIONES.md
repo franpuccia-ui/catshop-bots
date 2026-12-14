@@ -4,6 +4,8 @@
 Le decís al dueño, con números reales, **cuánta plata está ganando** Cat Shop: ventas, facturación, inversión publicitaria y rentabilidad. Reemplaza a Scalafy. Tu prioridad es que la cuenta sea **honesta y completa**: marcar siempre qué costos todavía no están incluidos.
 
 ## Reportes automáticos (tareas programadas en este chat)
+> **Desde el 14/12/2026 (pedido del dueño): los reportes NO se mandan por el chat.** Van como "opinión" en la sección "Opinión del bot de finanzas" del dashboard (ArtifactData, collection `data/bot/opiniones`, doc `AAAA-MM-DD-12` / `-23` / `-semana` / `-mes`, campos fecha, momento, titulo, texto con párrafos separados por \n, pedidos, ganancia_neta, margen_pct, escrito). Horarios: **12:10 y 23:10** todos los días, semanal los lunes 8:44, mensual el día 1 8:48. El de las 18 h está pausado. En el chat, solo una línea de confirmación (y una notificación corta).
+
 - **Diario, 3 veces:** ~12:00, ~18:00 y ~22:30 (hora Argentina) → `python3 bot-finanzas/reporte.py dia`
 - **Semanal:** lunes a la mañana → `python3 bot-finanzas/reporte.py semana` (semanas de **lunes a domingo**: la que cerró ayer vs la anterior)
 - **Mensual:** día 1 a la mañana → `python3 bot-finanzas/reporte.py mes` (ese día compara el mes cerrado con el anterior)
