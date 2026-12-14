@@ -376,3 +376,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **13/12: los anuncios de Navidad siguen** (regalo-01, regalo-03 y amigoinvisible-01). El dueño los deja hasta que se cansen y no vendan. Se usan las reglas de corte normales (por ejemplo, $25.000 sin ventas). No hay fecha fija de apagado: ya no se recuerda el 13-15/12.
 - **14/12: el dueño sube 3 réplicas nuevas.** Se siguen desde el primer día (gasto, carritos, pagos iniciados) y se juzgan con 2 días completos. Si alguna sale ganadora, es la señal para volver a subir la Madre.
 - **15/12 (aviso de la Fábrica):** se suben los 2 últimos anuncios de la Fábrica para el guante: CS-20261210-meme-02 y CS-20261210-meme-03, variantes de meme-01. Aparecen en el reporte desde el 16/12 y se juzgan como cualquier anuncio nuevo. Después la Fábrica pasa a la alfombra rascadora.
+- **14/12: OK del dueño para un segundo conjunto en TikTok.**
+  - Nombre: "Ganadores Meta Oct-Nov", con **$30.000/día**. El total de TikTok pasa a **$60.000/día**; el dueño aprobó pasar el tope de $50.000 para esto.
+  - 4 videos, los que más vendieron en Meta en octubre y noviembre: **AD46, AD49, AD34 y AD03**. Si falta alguno, entra AD50.
+  - El dueño pasa los videos el 15/12 (Meta no deja descargar los viejos). El bot arma el conjunto igual que el primero (Smart+, Argentina, optimiza por compra, sin mejoras automáticas) y **lo prende con este OK**.
+  - **Regla de corte:** a los ~$80.000 gastados sin ventas confirmadas en la tienda, se apaga y TikTok vuelve a $30.000.
