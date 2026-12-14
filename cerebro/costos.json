@@ -11,7 +11,14 @@
     },
     "huellitas": {
       "costo": 2399,
-      "nombre": "X2 Huellitas Quitapelos para Lavarropas"
+      "nombre": "X2 Huellitas Quitapelos para Lavarropas",
+      "cambios": [
+        {
+          "desde": "2026-12-15",
+          "costo": 3000,
+          "nota": "Dato del dueño 14/12/2026"
+        }
+      ]
     },
     "contenedor": {
       "costo": 19975,

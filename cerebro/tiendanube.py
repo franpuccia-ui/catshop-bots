@@ -72,11 +72,16 @@ def f(x):
         return 0.0
 
 
-def costo_producto(nombre):
+def costo_producto(nombre, fecha=None):
+    """Costo unitario del producto. Si tiene "cambios" [{desde: AAAA-MM-DD, costo}], usa el vigente en `fecha`."""
     n = nombre.lower()
     for clave, c in COSTOS["productos"].items():
         if clave in n:
-            return c["costo"], clave
+            costo = c["costo"]
+            for cambio in sorted(c.get("cambios", []), key=lambda x: x["desde"]):
+                if fecha and fecha >= cambio["desde"]:
+                    costo = cambio["costo"]
+            return costo, clave
     return None, None
 
 
@@ -119,7 +124,7 @@ def analizar(orders):
         for p in o.get("products", []):
             q = int(p.get("quantity") or 1)
             unidades += q
-            c, clave = costo_producto(p.get("name", ""))
+            c, clave = costo_producto(p.get("name", ""), dia)
             if c is None:
                 sin_costo[p.get("name", "?")[:50]] += q
                 c, clave = 0, "otro"
