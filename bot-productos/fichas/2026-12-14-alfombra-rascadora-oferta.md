@@ -1,6 +1,6 @@
 # Alfombra rascadora 40×70 cm — oferta por packs (propuesta 14/12/2026)
 
-Costo: **$4.500** por unidad (baja comprando cantidad). Estado: **propuesta, falta OK del dueño**.
+Costo: **$4.500** por unidad (baja comprando cantidad). Estado: **aprobada por el dueño (14/12)**: producto único, sin kits ni regalos. Los selectores de packs y upsells los carga el dueño.
 
 ## Qué hacen los competidores escalados (anuncios activos en Meta + marketplaces)
 - **Superpets 🇦🇷** (el que más escala acá, ~11 anuncios): "Protegé tu sillón por **$19.999**" (1 unidad, 100×50). En ML: 200×50 "más vendido", 5% OFF, 6 cuotas, envío gratis.
@@ -25,7 +25,7 @@ Costo: **$4.500** por unidad (baja comprando cantidad). Estado: **propuesta, fal
 - Sin regalos, el incentivo para 3 y 4 es **el precio por unidad** (mostrarlo grande en cada opción: "$12.330 c/u", "$10.998 c/u") y el uso ("sillón + pared", "casa completa").
 
 ## Extras
-- **Kit "Sillón impecable"** (guante + 2 alfombras) a $44.990 → cruza el envío gratis. Ganancia ~$21.000 aun pagando el envío. Para los 6.000+ clientes del guante y como upsell (es un combo de productos, no un regalo).
+- ~~Kit "Sillón impecable"~~: descartado por el dueño (14/12), quiere publicitarla como producto único.
 - **Garantía:** "Si tu gato no la usa en 30 días, te devolvemos la plata" (como los 60 días del guante).
 
 ## Próximos pasos (con OK del dueño)
