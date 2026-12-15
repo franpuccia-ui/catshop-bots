@@ -1,6 +1,6 @@
 # Alfombra rascadora — tanda de testeo 01 (4 anuncios) · BORRADOR
 
-Estado: esperando la oferta final y la landing (el dueño las pasa el 15/12) y el banco de clips crudos. **Sin precios hasta que el dueño los confirme.**
+Estado: **oferta aprobada por el dueño el 14/12** (ver `tienda/pedido-alfombra-rascadora.md`): 1 × $24.990 (tachado $34.990) · **2 × $29.990 "las 2 esquinas del sillón"** · 3 × $36.990 · 4 × $43.990. Producto único, sin regalos. Falta: banco de clips crudos, voces y la landing final. Garantía y cuotas: sin confirmar, no usarlas.
 Nombres: `CS-AAAAMMDD-alfombra-angulo-NN`. Cuatro formatos distintos entre sí (regla del 05/12) y como máximo 3 píldoras en los formatos sin voz (regla del 06/12).
 
 | # | Formato | Gancho (píldora 0-3 s) | Estructura | Voz |
@@ -30,4 +30,4 @@ Sin precios en la voz: la oferta va en una píldora o en una frase de cierre que
 **#4 Tutorial ("así se pone")**
 "Te muestro cómo se pone, es rapidísimo. Sacás el papel de atrás, la recortás si hace falta y la pegás en la esquina del sillón. Listo. Ahora el gato rasca acá y no en el sillón. También la podés poner en la pared. Pedila desde el link de abajo."
 
-**Cierre con la oferta (grabar aparte cuando esté confirmada):** "Hoy está a [precio] y la pagás en [cuotas]." / "Llevando dos, [oferta pack]."
+**Cierre con la oferta (opcional, grabar aparte):** "Llevando dos te sale veintinueve mil novecientos noventa: una para cada esquina del sillón." — o la oferta solo en una píldora: "2 por $29.990" 🛋️
