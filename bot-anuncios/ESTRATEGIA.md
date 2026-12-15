@@ -381,3 +381,12 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - 4 videos, los que más vendieron en Meta en octubre y noviembre: **AD46, AD49, AD34 y AD03**. Si falta alguno, entra AD50.
   - El dueño pasa los videos el 15/12 (Meta no deja descargar los viejos). El bot arma el conjunto igual que el primero (Smart+, Argentina, optimiza por compra, sin mejoras automáticas) y **lo prende con este OK**.
   - **Regla de corte:** a los ~$80.000 gastados sin ventas confirmadas en la tienda, se apaga y TikTok vuelve a $30.000.
+- **14/12 noche ("programá todo para las 00"):**
+  - **Meta:**
+    - El bot apagó AD101 en la Madre (3 días con ROAS ~0,9). AD102 ya estaba apagado por el dueño.
+    - A las 00:01 del 15/12 el bot sube ROAS 1,9 y ROAS 2,1 a $50.000 (tarea programada). ROAS 2,0 sigue en $40.000.
+    - Primera vez que el bot publica cambios en Meta, con la orden explícita del dueño.
+  - **TikTok:** conjunto "Ganadores Meta Oct-Nov – Compras – $30k" (1884599350251569) creado APAGADO en la campaña 1884314749686801.
+    - Misma configuración que el de AD101.
+    - Videos: AD46, AD49, AD34 y AD50 (AD50 reemplaza a AD03).
+    - **Bloqueo:** el bot no puede subir archivos a TikTok (la herramienta solo acepta links públicos, y Meta no deja descargar ni subir con el acceso de lectura). El dueño tiene que subir los 4 .mp4 a la biblioteca de TikTok Ads Manager. Después el bot crea el anuncio y prende el conjunto.
