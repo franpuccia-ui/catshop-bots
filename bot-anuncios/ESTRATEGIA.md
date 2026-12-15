@@ -395,3 +395,5 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
       - Estado: en revisión de TikTok. Arranca el 15/12 a las 00:00.
       - **TikTok total: $60.000/día** (dos conjuntos de $30.000).
     - **Cómo subir videos a TikTok de acá en adelante:** el dueño los sube a la biblioteca de TikTok Ads Manager y el bot los toma de ahí con `file_video_ad_search`. La portada sale de `video_cover_url` con `file_image_ad_upload` por URL.
+- **15/12 00:05: el dueño frenó la suba de los conjuntos ROAS** ("déjalo así hoy, no subas ningún presupuesto"). Los 3 siguen en $40.000. Se reevalúa en el reporte del 15/12 a la noche.
+  - Quedó un cambio cargado en borrador en Meta, sin publicar, que pasa ROAS 1,9 y 2,1 a $50.000. No tiene efecto. Hay que descartarlo o publicarlo según lo que se decida a la noche.
