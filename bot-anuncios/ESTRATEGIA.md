@@ -390,3 +390,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Misma configuración que el de AD101.
     - Videos: AD46, AD49, AD34 y AD50 (AD50 reemplaza a AD03).
     - **Bloqueo:** el bot no puede subir archivos a TikTok (la herramienta solo acepta links públicos, y Meta no deja descargar ni subir con el acceso de lectura). El dueño tiene que subir los 4 .mp4 a la biblioteca de TikTok Ads Manager. Después el bot crea el anuncio y prende el conjunto.
+    - **Resuelto 14/12 21:24:** el dueño subió los videos a la biblioteca. El bot creó el anuncio "Guante – ganadores Meta Oct-Nov" (1884599624997074) y prendió el conjunto.
+      - 4 videos con portada, los mismos 2 textos, botón de la cartera CTA 7718152386304314389 y página del guante. Sin mejoras automáticas.
+      - Estado: en revisión de TikTok. Arranca el 15/12 a las 00:00.
+      - **TikTok total: $60.000/día** (dos conjuntos de $30.000).
+    - **Cómo subir videos a TikTok de acá en adelante:** el dueño los sube a la biblioteca de TikTok Ads Manager y el bot los toma de ahí con `file_video_ad_search`. La portada sale de `video_cover_url` con `file_image_ad_upload` por URL.
