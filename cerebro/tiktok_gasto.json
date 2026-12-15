@@ -1,6 +1,6 @@
 {
   "_nota": "Gasto diario de TikTok Ads (cuenta 7718145861896945716, ARS, horario Buenos Aires). Lo carga el bot que tenga el conector TikTok for Business (report_integrated_get BASIC / AUCTION_ADVERTISER / dimensiones advertiser_id + stat_time_day / métricas spend, complete_payment, total_complete_payment_rate). compras = complete_payment (se superponen con Meta: NO sumarlas a los pedidos).",
-  "actualizado": "14/12/2026 22:02",
+  "actualizado": "14/12/2026 23:02",
   "dias": {
     "2026-12-12": {
       "gasto": 29679.23,
@@ -13,7 +13,7 @@
       "valor": 141542.36
     },
     "2026-12-14": {
-      "gasto": 26863.23,
+      "gasto": 28680.28,
       "compras": 0,
       "valor": 0.0
     }
