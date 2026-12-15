@@ -397,3 +397,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - **Cómo subir videos a TikTok de acá en adelante:** el dueño los sube a la biblioteca de TikTok Ads Manager y el bot los toma de ahí con `file_video_ad_search`. La portada sale de `video_cover_url` con `file_image_ad_upload` por URL.
 - **15/12 00:05: el dueño frenó la suba de los conjuntos ROAS** ("déjalo así hoy, no subas ningún presupuesto"). Los 3 siguen en $40.000. Se reevalúa en el reporte del 15/12 a la noche.
   - Quedó un cambio cargado en borrador en Meta, sin publicar, que pasa ROAS 1,9 y 2,1 a $50.000. No tiene efecto. Hay que descartarlo o publicarlo según lo que se decida a la noche.
+- **15/12 noche: el dueño aprobó 2 subas para las 00:01 del 16/12.**
+  - **Meta:** conjuntos ROAS 2,0 y ROAS 2,1 de $40.000 a $50.000. ROAS 1,9 queda en $40.000.
+    - En 5 días: 2,0 dio ROAS 2,72 y 2,1 dio 2,77 (los dos superan la marca de escala de 2,6). 1,9 dio 2,40.
+  - **TikTok:** conjunto "AR amplio" (AD101 y compañía) de $30.000 a $40.000. El conjunto Ganadores Oct-Nov queda en $30.000. TikTok pasa a $70.000/día.
+  - Los borradores de Meta ya están cargados. A las 00:01 una tarea programada los publica y cambia TikTok.
