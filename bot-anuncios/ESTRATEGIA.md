@@ -413,3 +413,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Salen el 17/12 a las 00:00** con una tarea programada. Se juzgan con 2 días completos.
   - **Cómo se suben videos a Meta:** el dueño los sube a la biblioteca de medios de Meta, el bot los encuentra con `ads_get_ad_videos` y arma el anuncio (ads_create_creative + ads_create_ad). El bot no puede subir archivos a Meta por ahora.
 - **16/12: el dueño frena pedidos a la Fábrica.** No se le encargan videos (ni del guante ni nuevos) hasta que el dueño se siente con ella a definir estilo, referencias y videos. El bot no le pide nada a la Fábrica por su cuenta. Mientras tanto, los creativos nuevos para la Madre salen de réplicas del dueño y de ganadores viejos.
+- **16/12: el dueño dijo que no se carguen los ganadores viejos** (AD46, AD49, AD34) en la Madre. Los creativos nuevos de la Madre los decide él.
