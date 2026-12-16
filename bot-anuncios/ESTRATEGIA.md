@@ -407,3 +407,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Meta: ROAS 2,0 en $50.000, ROAS 2,1 en $50.000 y ROAS 1,9 en $40.000. La campaña ROAS queda en $140.000/día.
   - TikTok: "AR amplio" en $40.000 y "Ganadores Oct-Nov" en $30.000, total $70.000/día.
   - Ojo: en Meta, si se publica un conjunto sin cambios pendientes, solo se activa y no aplica nada. Siempre verificar el monto con la API después de publicar.
+- **16/12: 4 anuncios nuevos en la Madre (conjunto ABIERTO), cargados en borrador por el bot.**
+  - **Anuncios:** 16/12 AD103 y 16/12 AD104 (réplicas del dueño), y CS-20261210-meme-02 y meme-03 (Fábrica).
+  - **Configuración:** el mismo texto, título y botón que AD100, y todas las mejoras automáticas de Meta apagadas.
+  - **Salen el 17/12 a las 00:00** con una tarea programada. Se juzgan con 2 días completos.
+  - **Cómo se suben videos a Meta:** el dueño los sube a la biblioteca de medios de Meta, el bot los encuentra con `ads_get_ad_videos` y arma el anuncio (ads_create_creative + ads_create_ad). El bot no puede subir archivos a Meta por ahora.
