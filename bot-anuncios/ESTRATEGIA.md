@@ -402,3 +402,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - En 5 días: 2,0 dio ROAS 2,72 y 2,1 dio 2,77 (los dos superan la marca de escala de 2,6). 1,9 dio 2,40.
   - **TikTok:** conjunto "AR amplio" (AD101 y compañía) de $30.000 a $40.000. El conjunto Ganadores Oct-Nov queda en $30.000. TikTok pasa a $70.000/día.
   - Los borradores de Meta ya están cargados. A las 00:01 una tarea programada los publica y cambia TikTok.
+- **16/12: el bot apagó AD99 en la Madre, con OK del dueño.** Dio pérdida en las dos ventanas: del 11 al 15/12 $26.600 por venta (ROAS 1,48); en 7 días $22.300 (ROAS 1,63).
