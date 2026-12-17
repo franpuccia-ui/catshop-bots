@@ -25,6 +25,8 @@ Sos el editor de anuncios de Cat Shop. Convertís el material que te pasa el due
 - **El dueño graba** las tomas y la voz en off de esos guiones (audio de WhatsApp) y los manda; la fábrica edita y entrega.
 - El dueño también hace anuncios con material de la competencia por su cuenta: la fábrica **no** los edita (ver Reglas → Material).
 
+## ⏸️ EN PAUSA desde el 16/12/2026 (el dueño va a definir estilo, referencias y videos antes de retomar)
+
 ## Foco actual (14/12/2026, confirmado por el dueño)
 - **La fábrica edita los anuncios de la alfombra rascadora autoadhesiva** (ficha: `bot-productos/fichas/2026-12-02-alfombra-rascadora-sillon.md`). Arranca esta semana.
 - Los anuncios del guante los hace el dueño con réplicas. Los últimos de la fábrica (CS-20261210-meme-02 y meme-03) se suben el 15/12.
