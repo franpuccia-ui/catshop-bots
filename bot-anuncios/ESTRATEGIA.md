@@ -420,3 +420,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - AD103: 3 ventas, ROAS 2,8, $36.000 gastados.
     - Todavía con poco gasto. Propuesta: un conjunto nuevo "ROAS 2,0 – nuevos" con los dos, a $40.000, cuando junten más datos.
 - **17/12: el dueño decide esperar un día más.** El viernes 18/12 a la noche se revisan meme-03 y AD103. Si siguen con ROAS ≥ 2,5, el bot propone armar "ROAS 2,0 – nuevos" ($40.000) para el sábado 19/12 a las 00:00, y lo arma solo con un OK nuevo del dueño.
+- **17/12: en TikTok se apagaron AD43 y AD50 (OK del dueño).** Del 12 al 17/12 tenían 0 ventas y la gente los miraba 2-3 segundos. Siguen: AD101, AD100 y AD01 en "AR amplio"; AD34, AD46 y AD49 en "Ganadores Oct-Nov".
+  - TikTok del 12 al 17/12: 17 pedidos confirmados en la tienda por $708.500, con $282.400 gastados (ROAS real 2,5).
+  - Próximo paso: sumar creativos nuevos (meme-03 y AD103 si siguen bien en Meta). El dueño los sube a la biblioteca de TikTok.
