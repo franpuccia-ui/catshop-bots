@@ -92,3 +92,13 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
   - Lo que vende: problema real primero, demostración clara, persona real, oferta y cuotas visibles.
   - Lo que no funcionó: ángulos inventados desde cero y clips reciclados que se ven "de anuncio".
   - Lo que más prometió de la Fábrica: el formato meme (meme-01).
+
+### 17/12/2026 — meme-03 arranca fuerte (bot de anuncios)
+- **CS-20261210-meme-03:** primer día y medio en la Madre (desde el 16/12 a la tarde), $42.800 gastados, 5 ventas, ROAS 4,33, venta a $8.600 y 11 pagos iniciados. Es el mejor arranque de un anuncio de la Fábrica.
+- meme-02 casi no recibió gasto todavía. meme-01 sigue en ROAS 2,34 en 7 días.
+- **Qué tiene meme-03:**
+  - Formato meme sin voz, música de fondo y 3 frases cortas: "cuando el gato larga pelo en todo" → "probá esto" → "sale todo en una pasada".
+  - Abre con el guante pasando por una cama de gato llena de pelo y el gato atrás. Pelo real en primer plano desde el segundo 0.
+  - Dura 13 segundos.
+- **Pedido de los comentarios de TikTok:** "hacé un video con pelo de gato real". Los videos con pelo real y mascota visible responden justo a esa duda.
+- **La Fábrica sigue en pausa** hasta que el dueño se siente con ella (decisión del 16/12). Si meme-03 se valida, el dueño quiere retomarla con clips nuevos.

@@ -423,3 +423,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **17/12: en TikTok se apagaron AD43 y AD50 (OK del dueño).** Del 12 al 17/12 tenían 0 ventas y la gente los miraba 2-3 segundos. Siguen: AD101, AD100 y AD01 en "AR amplio"; AD34, AD46 y AD49 en "Ganadores Oct-Nov".
   - TikTok del 12 al 17/12: 17 pedidos confirmados en la tienda por $708.500, con $282.400 gastados (ROAS real 2,5).
   - Próximo paso: sumar creativos nuevos (meme-03 y AD103 si siguen bien en Meta). El dueño los sube a la biblioteca de TikTok.
+- **17/12: cuándo cuenta como "validado" un anuncio de la Fábrica** (si se valida, el dueño retoma la Fábrica con clips nuevos):
+  - **≥ $100.000 gastados en ≥ 3 días, con ROAS ≥ 2,6 y costo por venta ≤ $15.000.**
+  - O que entre a un conjunto de la campaña ROAS y sostenga ROAS ≥ 2,3 durante 3 días.
+  - Candidato actual: **meme-03** (ROAS 4,33 en su primer día y medio). Si se valida, el bot avisa al dueño en el reporte.
