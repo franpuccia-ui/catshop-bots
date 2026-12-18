@@ -427,3 +427,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **≥ $100.000 gastados en ≥ 3 días, con ROAS ≥ 2,6 y costo por venta ≤ $15.000.**
   - O que entre a un conjunto de la campaña ROAS y sostenga ROAS ≥ 2,3 durante 3 días.
   - Candidato actual: **meme-03** (ROAS 4,33 en su primer día y medio). Si se valida, el bot avisa al dueño en el reporte.
+- **17/12 noche, plan del finde. Se decide con el dueño en el reporte del viernes 18/12:**
+  - Lectura de finanzas: lunes a jueves, 136 pedidos contra 95, pero la ganancia neta casi igual ($713k contra $672k). El margen bajó de 21% a 16,5%.
+  - Para el viernes: no subir presupuestos.
+  - TikTok baja a $60.000 si el viernes cierra con ROAS real < 2,3.
+  - AD104 se apaga si no mejora (ROAS < 1,88).
+  - Conjunto "ROAS 2,0 – nuevos" (meme-03 + AD103) solo si se sostienen.
