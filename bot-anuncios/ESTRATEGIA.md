@@ -414,3 +414,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Cómo se suben videos a Meta:** el dueño los sube a la biblioteca de medios de Meta, el bot los encuentra con `ads_get_ad_videos` y arma el anuncio (ads_create_creative + ads_create_ad). El bot no puede subir archivos a Meta por ahora.
 - **16/12: el dueño frena pedidos a la Fábrica.** No se le encargan videos (ni del guante ni nuevos) hasta que el dueño se siente con ella a definir estilo, referencias y videos. El bot no le pide nada a la Fábrica por su cuenta. Mientras tanto, los creativos nuevos para la Madre salen de réplicas del dueño y de ganadores viejos.
 - **16/12: el dueño dijo que no se carguen los ganadores viejos** (AD46, AD49, AD34) en la Madre. Los creativos nuevos de la Madre los decide él.
+- **17/12 22:14: conjunto ROAS 1,9 apagado (pedido del dueño).** En 2 días con la suba dio ROAS 0,97. Los presupuestos quedan: ROAS 2,0 en $50.000 y ROAS 2,1 en $50.000. La campaña ROAS pasa a $100.000/día.
+  - **Candidatos para un conjunto nuevo:**
+    - meme-03: 5 ventas, ROAS 4,33, $43.000 gastados.
+    - AD103: 3 ventas, ROAS 2,8, $36.000 gastados.
+    - Todavía con poco gasto. Propuesta: un conjunto nuevo "ROAS 2,0 – nuevos" con los dos, a $40.000, cuando junten más datos.
