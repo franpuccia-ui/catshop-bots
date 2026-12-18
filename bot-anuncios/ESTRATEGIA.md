@@ -419,3 +419,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - meme-03: 5 ventas, ROAS 4,33, $43.000 gastados.
     - AD103: 3 ventas, ROAS 2,8, $36.000 gastados.
     - Todavía con poco gasto. Propuesta: un conjunto nuevo "ROAS 2,0 – nuevos" con los dos, a $40.000, cuando junten más datos.
+- **17/12: el dueño decide esperar un día más.** El viernes 18/12 a la noche se revisan meme-03 y AD103. Si siguen con ROAS ≥ 2,5, el bot propone armar "ROAS 2,0 – nuevos" ($40.000) para el sábado 19/12 a las 00:00, y lo arma solo con un OK nuevo del dueño.
