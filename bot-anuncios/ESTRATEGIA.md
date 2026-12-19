@@ -449,3 +449,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Mientras tanto quedan ROAS 2,0 y 2,1 viejos en $50.000 cada uno, y los 3 conjuntos nuevos en $40.000 cada uno: la campaña ROAS gasta $220.000 por día.
   - TikTok sigue en $70.000 (AR amplio $40.000 + Ganadores $30.000).
   - A la noche: proponer de nuevo con los datos del sábado la baja de ROAS 2,0/2,1 viejos a $30.000 y la de TikTok Ganadores a $20.000.
+- **19/12 12:12: meme-03 validado** según el criterio de la Fábrica: $130.200 gastados, 12 ventas, ROAS 3,78 y venta a $10.800. Se puede reactivar la Fábrica cuando el dueño se siente con ella; el bot no le pide nada.

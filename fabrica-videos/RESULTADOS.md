@@ -102,3 +102,11 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
   - Dura 13 segundos.
 - **Pedido de los comentarios de TikTok:** "hacé un video con pelo de gato real". Los videos con pelo real y mascota visible responden justo a esa duda.
 - **La Fábrica sigue en pausa** hasta que el dueño se siente con ella (decisión del 16/12). Si meme-03 se valida, el dueño quiere retomarla con clips nuevos.
+
+## 19/12 — meme-03 VALIDADO
+- Del 16 al 19/12 (a las 12:12): $130.200 gastados, 12 ventas, ROAS 3,78 y venta a $10.800.
+  - Pasa la vara de validación: más de $100.000 en 3 días o más, ROAS ≥2,6 y costo por venta ≤$15.000.
+  - Solo en la Madre también la pasa: $102.300 gastados, 9 ventas, ROAS ≈3,27.
+- Primer día en la campaña ROAS (19/12, parcial): el conjunto 2,1 hizo 3 ventas con $7.700. Los conjuntos 1,9 y 2,0 todavía no venden; el 2,0 tiene 6 carritos.
+- El dueño lo ve igual: "está increíble en métricas, la rompió".
+- **Siguiente paso:** reactivar la Fábrica cuando el dueño se siente a definir estilo, referencias y clips nuevos. La fórmula que funcionó es un meme sin voz, con 3 frases, primer plano de pelo real desde el segundo 0 y 13 segundos de duración.
