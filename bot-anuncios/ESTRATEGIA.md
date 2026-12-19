@@ -458,3 +458,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **19/12 18:29: el dueño elige la opción A.** "Ganadores Meta Dic" se prende con $30.000, arranca el 20/12 a las 00:00 y está en revisión de TikTok.
   - **TikTok queda en $100.000 por día:** AR amplio $40.000 + Ganadores Oct-Nov $30.000 + Ganadores Dic $30.000.
   - El tope de presupuesto que aprobó el dueño para TikTok sube a $100.000.
+- **19/12: la Madre no se sube (decisión del dueño).** Se escala por la campaña ROAS: los conjuntos "– nuevos" que sostengan ROAS ≥2,3 por 2-3 días suben +20% (empezar a revisarlo el lunes 21/12).
