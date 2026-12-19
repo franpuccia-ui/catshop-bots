@@ -455,3 +455,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Anuncio 1885041215464513 con meme-03, AD103 y AD104. Mismos textos, landing, CTA y píxel que "Ganadores Oct-Nov", y sin mejoras automáticas de TikTok.
   - Programado para arrancar el 20/12 a las 00:00, pero queda apagado hasta que el dueño dé el OK y defina el presupuesto en el reporte de la noche (prenderlo es acción que necesita OK).
   - Opciones: $30.000 (TikTok sube a $100.000) o $20.000 bajando "Ganadores Oct-Nov" a $20.000 (TikTok en $80.000).
+- **19/12 18:29: el dueño elige la opción A.** "Ganadores Meta Dic" se prende con $30.000, arranca el 20/12 a las 00:00 y está en revisión de TikTok.
+  - **TikTok queda en $100.000 por día:** AR amplio $40.000 + Ganadores Oct-Nov $30.000 + Ganadores Dic $30.000.
+  - El tope de presupuesto que aprobó el dueño para TikTok sube a $100.000.
