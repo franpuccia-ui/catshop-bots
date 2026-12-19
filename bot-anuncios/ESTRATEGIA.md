@@ -433,3 +433,15 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - TikTok baja a $60.000 si el viernes cierra con ROAS real < 2,3.
   - AD104 se apaga si no mejora (ROAS < 1,88).
   - Conjunto "ROAS 2,0 – nuevos" (meme-03 + AD103) solo si se sostienen.
+- **18/12 noche: plan del finde (OK del dueño).**
+  - La Madre queda igual en $276.000, porque viene bien.
+  - Campaña ROAS: los conjuntos 2,0 y 2,1 bajan de $50.000 a $30.000 a las 00:01 del 19/12 (tarea programada). Si el domingo 20/12 a la noche siguen mal, se apagan.
+  - Conjuntos nuevos con meme-03 + AD103, a $40.000 cada uno, desde las 00:00 del 19/12:
+    - "ROAS 1.9 – nuevos" (120252765873980738)
+    - "ROAS 2.0 – nuevos" (120252765876180738)
+    - "ROAS 2.1 – nuevos" (120252765876520738)
+  - La campaña ROAS pasa de $100.000 a $180.000 por día.
+  - TikTok: "Ganadores Oct-Nov" baja de $30.000 a $20.000. "AR amplio" queda en $40.000, y TikTok pasa a $60.000 en total.
+  - AD104 sigue prendido.
+  - Comentarios de TikTok: 6 negativos ocultos en "AR amplio"; "Ganadores Oct-Nov" no tenía negativos.
+  - Si meme-03 hace ROAS ≥2,3 por 3 días en estos conjuntos, queda validado y se reactiva la Fábrica.
