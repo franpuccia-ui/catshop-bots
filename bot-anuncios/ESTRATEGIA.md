@@ -445,3 +445,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - AD104 sigue prendido.
   - Comentarios de TikTok: 6 negativos ocultos en "AR amplio"; "Ganadores Oct-Nov" no tenía negativos.
   - Si meme-03 hace ROAS ≥2,3 por 3 días en estos conjuntos, queda validado y se reactiva la Fábrica.
+- **19/12: no se aplicó la tarea de las 00:01** (se cortó al pedir la aprobación). El dueño decide no hacerla ahora y analizarla en el reporte de esta noche.
+  - Mientras tanto quedan ROAS 2,0 y 2,1 viejos en $50.000 cada uno, y los 3 conjuntos nuevos en $40.000 cada uno: la campaña ROAS gasta $220.000 por día.
+  - TikTok sigue en $70.000 (AR amplio $40.000 + Ganadores $30.000).
+  - A la noche: proponer de nuevo con los datos del sábado la baja de ROAS 2,0/2,1 viejos a $30.000 y la de TikTok Ganadores a $20.000.
