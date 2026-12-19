@@ -450,3 +450,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - TikTok sigue en $70.000 (AR amplio $40.000 + Ganadores $30.000).
   - A la noche: proponer de nuevo con los datos del sábado la baja de ROAS 2,0/2,1 viejos a $30.000 y la de TikTok Ganadores a $20.000.
 - **19/12 12:12: meme-03 validado** según el criterio de la Fábrica: $130.200 gastados, 12 ventas, ROAS 3,78 y venta a $10.800. Se puede reactivar la Fábrica cuando el dueño se siente con ella; el bot no le pide nada.
+- **19/12 18:23: TikTok, conjunto nuevo "Ganadores Meta Dic – Compras – $30k" (1885041185976370), armado APAGADO.**
+  - El dueño pidió renovar TikTok con los ganadores nuevos de Meta y subió los videos a la biblioteca.
+  - Anuncio 1885041215464513 con meme-03, AD103 y AD104. Mismos textos, landing, CTA y píxel que "Ganadores Oct-Nov", y sin mejoras automáticas de TikTok.
+  - Programado para arrancar el 20/12 a las 00:00, pero queda apagado hasta que el dueño dé el OK y defina el presupuesto en el reporte de la noche (prenderlo es acción que necesita OK).
+  - Opciones: $30.000 (TikTok sube a $100.000) o $20.000 bajando "Ganadores Oct-Nov" a $20.000 (TikTok en $80.000).
