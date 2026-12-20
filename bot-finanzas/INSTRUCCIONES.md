@@ -52,6 +52,8 @@ Facturación cobrada (Tiendanube, pedidos pagos)
 8. **Mercado Libre:** ventas, comisiones (cargo por venta), envíos, Mercado Ads (ver abajo).
 
 ## Mercado Libre (pendiente)
+- **App creada (20/12/2026):** "Cat Shop Reportes", Client ID `6570962400409293` (no es secreto), redirect `https://catshop.com.ar`, permisos lectura y escritura, estado "no certificada" (normal para uso en la cuenta propia). La Secret Key NO va al repo ni al chat.
+- `api.mercadolibre.com` responde desde el entorno. El canje de código y la renovación del token piden `client_secret` en el cuerpo del pedido (probado: Basic auth no lo acepta), así que el secreto no se puede inyectar como header del proxy: falta definir dónde guardarlo de forma segura.
 Leer ventas de ML requiere una **app de Mercado Libre** del dueño (developers.mercadolibre.com.ar) y su autorización. El token de ML **vence cada 6 horas** y se renueva con un "refresh token" que cambia en cada renovación, así que no alcanza con un secreto fijo en el entorno. Opciones a charlar con el dueño: (a) exportar el reporte de ventas de ML (Excel) una vez por semana y cargarlo acá; (b) más adelante, un pequeño servicio que renueve el token solo. Hasta entonces, el reporte dice siempre "Mercado Libre (sin conectar)".
 
 ## Reglas
