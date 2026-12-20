@@ -468,3 +468,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Se mantienen los positivos (Vane, Adri, Gaby, Autum Leaves, Ellie Sol).
   - Ojo: varios dicen "lo tengo" o "lo compré" y que no funciona como en el video. Pueden ser clientes reales (nuestros o de otra tienda); se avisa al dueño.
 - **20/12: la Fábrica retoma por pedido del dueño** con una tanda de 3 memes: CS-20261220-meme-04 (cama), meme-05 (gato inocente) y meme-06 (siesta). Se los mandé al dueño; él los sube a la Madre con esos nombres. Si venden, después pasan a TikTok.
+- **20/12: el bot ya puede subir videos solo a Meta y TikTok (probado con meme-04).**
+  1. Se sube el mp4 a la carpeta de Drive "Cat Shop – anuncios" (177MuCEwHGyaE_IDbnp4cpJwqCvM6wr1B) con create_file (base64Content = referencia sha256:<hash>:<ruta>).
+  2. Se comparte con share_file permissionId=anyoneWithLink, role=reader.
+  3. Link directo: https://drive.usercontent.google.com/download?id=<ID>&export=download (devuelve video/mp4, verificado con curl).
+  4. Meta: ads_creative_upload_media upload_source=URL, media_type=VIDEO. Esperar video_status "ready" con ads_get_ad_videos. TikTok: file_video_ad_upload UPLOAD_BY_URL con video_url.
+  - meme-04 quedó así: Meta video 1687542146348205 (ready) y TikTok v10033g50000dck2hvnog65upjqbssfg.
+  - Todo sigue pasando por el OK del dueño antes de publicar. El dueño ya no necesita subir videos a las bibliotecas.
