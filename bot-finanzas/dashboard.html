@@ -42,6 +42,8 @@
 .cs-op-ant{margin-top:6px}
 .cs-op-ant article{border-top:1px solid var(--color-border-line);padding-top:8px;margin-top:8px}
 .cs-op-ant h4{margin:0 0 4px;font-size:var(--cds-font-size-body)}
+.cs-ml td{color:var(--cs-texto);font-style:italic}
+.cs-nota{margin:8px 0 0;font-size:var(--cds-font-size-caption);color:var(--cs-texto);max-width:90ch}
 .cs details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -82,6 +84,11 @@
       <div class="cs-big dash-skeleton" data-draw="k-fact" data-source="periodo" data-field="facturacion" data-where="periodo=actual">—</div>
       <div class="cs-sub"><span data-draw="k-ped" data-source="periodo" data-field="pedidos" data-where="periodo=actual">—</span> pedidos · <span data-draw="c-label">—</span> <span data-draw="a-ped" data-source="periodo" data-field="pedidos" data-where="periodo=anterior">—</span></div>
     </div>
+    <div class="cs-card" id="kpi-ticket">
+      <h2>Ticket promedio</h2>
+      <div class="cs-big dash-skeleton" data-draw="k-ticket" data-source="periodo" data-field="ticket" data-where="periodo=actual">—</div>
+      <div class="cs-sub">facturación ÷ pedidos · <span data-draw="c-label">—</span> <span data-draw="a-ticket" data-source="periodo" data-field="ticket" data-where="periodo=anterior">—</span></div>
+    </div>
     <div class="cs-card" id="kpi-pub">
       <h2>Publicidad</h2>
       <div class="cs-big dash-skeleton" data-draw="k-pub" data-source="periodo" data-field="publicidad" data-where="periodo=actual">—</div>
@@ -92,6 +99,17 @@
       <div class="cs-big dash-skeleton" data-draw="k-roas" data-source="periodo" data-field="retorno" data-where="periodo=actual">—</div>
       <div class="cs-sub">facturación ÷ publicidad · <span data-draw="c-label">—</span> <span data-draw="a-roas" data-source="periodo" data-field="retorno" data-where="periodo=anterior">—</span></div>
     </div>
+  </section>
+
+  <section class="cs-card" id="canales" data-embeddable data-source="canales">
+    <h3>Ventas por canal en el período</h3>
+    <div class="cs-scroll">
+      <table data-source="canales" data-row-key="canal">
+        <thead><tr><th data-field="canal">Canal</th><th data-field="pedidos">Pedidos</th><th data-field="facturacion">Facturación</th><th data-field="participacion">% de la facturación</th><th data-field="ticket">Ticket</th><th data-field="publicidad">Publicidad</th><th data-field="retorno">Retorno</th></tr></thead>
+        <tbody data-draw="canales"></tbody>
+      </table>
+    </div>
+    <p class="cs-nota">El canal sale del link por el que entró el cliente a la tienda: con marca de TikTok va a TikTok Ads, con marca de Facebook o Instagram va a Meta Ads, y el resto (directo, link de la bio, Google) a "Directo y otros". <b>Mercado Libre todavía no está conectado:</b> sus ventas no entran en este dashboard.</p>
   </section>
 
   <section class="cs-charts">
@@ -180,9 +198,28 @@
         for (const k of ['pedidos', 'facturacion', 'ventas_netas', 'ganancia_bruta', 'meta', 'tiktok', 'publicidad', 'fijos', 'ganancia_neta']) t[k] = r.reduce((s, f) => s + (Number(f[k]) || 0), 0);
         t.margen_pct = t.ventas_netas ? Math.round(t.ganancia_neta / t.ventas_netas * 1000) / 10 : 0;
         t.retorno = t.publicidad ? Math.round(t.facturacion / t.publicidad * 100) / 100 : 0;
+        t.ticket = t.pedidos ? Math.round(t.facturacion / t.pedidos) : 0;
         return t;
       };
       return [suma('actual', d, h), suma('anterior', da, ha)];
+    }
+  });
+
+  dash.calc('canales', {
+    title: 'Ventas por canal en el período',
+    description: 'Pedidos y facturación de Tiendanube según el link de entrada (Meta, TikTok, directo y otros), con el gasto de cada plataforma.',
+    inputs: ['dias'],
+    fn: (dias) => {
+      const hoy = (dias.find((r) => r.es_hoy) || dias[dias.length - 1] || {}).fecha;
+      if (!hoy) return [];
+      const [d, h] = window.csRango(hoy, dash.params());
+      const r = dias.filter((f) => f.fecha >= d && f.fecha <= h);
+      const sum = (k) => r.reduce((s, f) => s + (Number(f[k]) || 0), 0);
+      const total = sum('facturacion');
+      return [['meta', 'Meta Ads', 'meta'], ['tiktok', 'TikTok Ads', 'tiktok'], ['otros', 'Directo y otros', null]].map(([k, nombre, gasto]) => {
+        const p = sum(k + '_pedidos'), f = sum(k + '_facturacion'), g = gasto ? sum(gasto) : 0;
+        return {canal: nombre, pedidos: p, facturacion: f, participacion: total ? Math.round(f / total * 1000) / 10 : 0, ticket: p ? Math.round(f / p) : 0, publicidad: g, retorno: g ? Math.round(f / g * 100) / 100 : null};
+      });
     }
   });
 
@@ -202,6 +239,8 @@
   val('k-fact', 'actual', 'facturacion', $k);
   val('k-ped', 'actual', 'pedidos', String);
   val('a-ped', 'anterior', 'pedidos', String);
+  val('k-ticket', 'actual', 'ticket', $);
+  val('a-ticket', 'anterior', 'ticket', $);
   val('k-pub', 'actual', 'publicidad', $k);
   val('k-meta', 'actual', 'meta', $k);
   val('k-tt', 'actual', 'tiktok', $k);
@@ -296,6 +335,14 @@
       .style('fill', (d) => d.ganancia_neta < 0 ? 'var(--cds-chart-status-critical)' : 'var(--cs-cta)').style('opacity', (d) => d.es_hoy ? 0.55 : 1)
       .on('pointermove', (e, d) => { t.hidden = false; t.textContent = `${fecha(d.fecha)}: ${$k(d.ganancia_neta)} · ${d.pedidos} pedidos · margen ${d.margen_pct}%`; t.style.left = Math.min(x(d.fecha), W - t.offsetWidth) + 'px'; t.style.top = '0px'; })
       .on('pointerleave', () => { t.hidden = true; });
+  });
+
+  dash.draw('canales', (tb) => {
+    const r = rows('canales'); tb.replaceChildren();
+    if (!r) return;
+    const add = (vals, key, cls) => { const tr = document.createElement('tr'); if (key) tr.dataset.key = key; vals.forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.appendChild(td); }); if (cls) tr.className = cls; tb.appendChild(tr); };
+    r.forEach((c) => add([c.canal, c.pedidos, $(c.facturacion), c.participacion.toLocaleString('es-AR') + '%', c.pedidos ? $(c.ticket) : '—', c.publicidad ? $(c.publicidad) : '—', c.retorno == null ? '—' : c.retorno.toLocaleString('es-AR')], c.canal));
+    add(['Mercado Libre', '—', 'sin conectar', '—', '—', '—', '—'], null, 'cs-ml');
   });
 
   dash.draw('filas', (tb) => {
