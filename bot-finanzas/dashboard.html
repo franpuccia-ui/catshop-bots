@@ -44,6 +44,14 @@
 .cs-op-ant h4{margin:0 0 4px;font-size:var(--cds-font-size-body)}
 .cs-ml td{color:var(--cs-texto);font-style:italic}
 .cs-nota{margin:8px 0 0;font-size:var(--cds-font-size-caption);color:var(--cs-texto);max-width:90ch}
+.cs-priv summary{cursor:pointer;font-weight:600;color:var(--cs-azul)}
+.cs-priv p{max-width:80ch}
+.cs-mlform{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.cs-mlform label{font-weight:600;color:var(--cs-azul);width:100%}
+.cs-mlform input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--cs-borde);border-radius:8px;min-width:0;flex:1 1 260px;background:var(--color-bg);color:var(--color-fg)}
+.cs-btn{font:inherit;font-weight:600;background:#4F7CAC;color:#fff;border:0;border-radius:8px;padding:9px 18px;cursor:pointer}
+.cs-btn:hover{background:#2C5282}
+.cs-ok{color:var(--color-ok);font-weight:600}.cs-err{color:var(--color-bad);font-weight:600}
 .cs details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -151,6 +159,17 @@
       <div data-draw="op-anteriores"></div>
     </details>
   </section>
+  <details class="cs-card cs-priv" id="ml-conexion">
+    <summary>Conexión con Mercado Libre (privado: solo lo ves vos)</summary>
+    <p>Pegá acá la <b>Secret Key</b> de tu app "Cat Shop Reportes" (en developers.mercadolibre.com.ar, dentro de la app). Se guarda en un espacio privado de tu cuenta: nadie más que abra este dashboard puede leerla, y no queda en el chat ni en el repo. Los bots la usan solo para renovar el acceso de lectura a tus ventas.</p>
+    <form class="cs-mlform" id="cs-ml-form">
+      <label for="cs-ml-secret">Secret Key de Mercado Libre</label>
+      <input type="password" id="cs-ml-secret" autocomplete="off" spellcheck="false">
+      <button type="submit" class="cs-btn" id="cs-ml-btn">Guardar</button>
+    </form>
+    <p class="cs-ok" id="cs-ml-ok" hidden>✓ Guardada. Avisale al bot de finanzas por el chat que ya está.</p>
+    <p class="cs-err" id="cs-ml-err" hidden>No se pudo guardar. Probá de nuevo o avisale al bot de finanzas.</p>
+  </details>
 </div>
 
 <script>
@@ -273,6 +292,22 @@
     if (!l.length) { const p = document.createElement('p'); p.textContent = 'Todavía no hay opiniones anteriores.'; el.appendChild(p); return; }
     l.forEach((o) => { const a = document.createElement('article'); const m = document.createElement('div'); m.className = 'cs-op-meta'; m.textContent = opMeta(o); const h = document.createElement('h4'); h.textContent = o.titulo || ''; const t = document.createElement('div'); t.className = 'cs-op-txt'; parrafos(t, o.texto); a.append(m, h, t); el.appendChild(a); });
   });
+
+  // Formulario privado: guarda la Secret Key de Mercado Libre en el espacio privado del usuario (data/users/<id>/mlsecret)
+  document.querySelectorAll('#cs-ml-form').forEach((f) => f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const inp = f.querySelector('#cs-ml-secret'); const v = (inp && inp.value || '').trim();
+    if (!v) return;
+    let ok = true;
+    try {
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      const id = await user.id();
+      await db.doc(`data/users/${id}/mlsecret`).set({client_id: '6570962400409293', secret: v, guardado: new Date().toISOString()});
+    } catch (err) { ok = false; }
+    inp.value = '';
+    document.querySelectorAll('#cs-ml-ok').forEach((p) => { p.hidden = !ok; });
+    document.querySelectorAll('#cs-ml-err').forEach((p) => { p.hidden = ok; });
+  }));
 
   dash.draw('actualizado', (el) => {
     const d = dash.data('dias');
