@@ -461,3 +461,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **19/12: la Madre no se sube (decisión del dueño).** Se escala por la campaña ROAS: los conjuntos "– nuevos" que sostengan ROAS ≥2,3 por 2-3 días suben +20% (empezar a revisarlo el lunes 21/12).
 - **20/12 00:01: ROAS 2,0 viejo bajado a $30.000** (verificado en Meta). El ROAS 2,1 viejo sigue en $50.000 y la Madre en $276.000.
 - **20/12 00:05: TikTok frenado por saldo $0.** Desde la medianoche gastó $4. A las 00:08 el dueño cargó saldo y espera que se acredite. "Ganadores Meta Dic" está aprobado pero no entrega, porque no hay plata. Arranca solo cuando el dueño cargue saldo.
+- **20/12: limpieza de comentarios en TikTok.** Se ocultaron 5 comentarios negativos:
+  - AR amplio: "Lo tengo y no sirve para nada" (Marianela), la respuesta "X2… por fin alguien que dice la verdad" y "prefiero no tener gato".
+  - Ganadores Dic: "no sirve" y "No me funciona tan así como en el video" (Macarena).
+  - "Sama" ya estaba oculto. Ganadores Oct-Nov no tenía negativos.
+  - Se mantienen los positivos (Vane, Adri, Gaby, Autum Leaves, Ellie Sol).
+  - Ojo: varios dicen "lo tengo" o "lo compré" y que no funciona como en el video. Pueden ser clientes reales (nuestros o de otra tienda); se avisa al dueño.
