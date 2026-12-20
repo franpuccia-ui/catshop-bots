@@ -475,3 +475,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   4. Meta: ads_creative_upload_media upload_source=URL, media_type=VIDEO. Esperar video_status "ready" con ads_get_ad_videos. TikTok: file_video_ad_upload UPLOAD_BY_URL con video_url.
   - meme-04 quedó así: Meta video 1687542146348205 (ready) y TikTok v10033g50000dck2hvnog65upjqbssfg.
   - Todo sigue pasando por el OK del dueño antes de publicar. El dueño ya no necesita subir videos a las bibliotecas.
+- **20/12 16:35: meme-04, meme-05 y meme-06 publicados en la Madre (ABIERTO)**, con inicio programado el 21/12 a las 00:00 y en revisión de Meta.
+  - Anuncios: 120252788807760738 / …770738 / …780738.
+  - Mismos textos que AD100 ("3 cuotas sin interés", "⭐ +6.000 ventas", SHOP_NOW, link del guante) y sin mejoras automáticas.
+  - meme-04 lo subí yo vía Drive; meme-05 y meme-06 los subió el dueño.
