@@ -28,7 +28,7 @@ COSTOS = json.load(open(os.path.join(HERE, "costos.json"), encoding="utf-8"))
 
 ORDER_FIELDS = ("id,number,created_at,status,payment_status,subtotal,discount,discount_coupon,discount_gateway,"
                 "total,shipping_cost_owner,shipping_cost_customer,shipping_option,gateway,gateway_name,"
-                "payment_details,products,cancelled_at")
+                "payment_details,products,cancelled_at,landing_url")
 
 
 def get(path, **params):

@@ -18,6 +18,20 @@ import os
 import sys
 import urllib.parse
 import urllib.request
+
+def canal(o):
+    """Canal del pedido según el link por el que entró el cliente (landing_url de Tiendanube)."""
+    u = o.get("landing_url") or ""
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
+    src = (q.get("utm_source", [""])[0] or "").lower()
+    med = (q.get("utm_medium", [""])[0] or "").lower()
+    if "ttclid" in q or src in ("tiktok", "tt"):
+        return "tiktok"
+    if med in ("social", "referral") and "fbclid" not in q:
+        return "otros"
+    if "fbclid" in q or src in ("fb", "ig", "facebook", "instagram", "meta"):
+        return "meta"
+    return "otros"
 from datetime import datetime, timedelta
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -71,7 +85,13 @@ def main(salida):
         fijos = round(fijos_dia * parte)
         neta = bruta - m - k_tt - fijos
         netas = t.get("productos_neto", 0)
-        filas.append({"fecha": k, "pedidos": a["pedidos_pagos"], "facturacion": t.get("total_cobrado", 0),
+        porc = collections.defaultdict(lambda: [0, 0.0])
+        for o in por_dia.get(k, []):
+            c = canal(o)
+            porc[c][0] += 1
+            porc[c][1] += tn.f(o["total"])
+        extra = {f"{c}_{n}": (round(porc[c][i]) if i else porc[c][i]) for c in ("meta", "tiktok", "otros") for i, n in ((0, "pedidos"), (1, "facturacion"))}
+        filas.append({**extra, "fecha": k, "pedidos": a["pedidos_pagos"], "facturacion": t.get("total_cobrado", 0),
                       "ventas_netas": netas, "ganancia_bruta": bruta, "meta": m, "tiktok": k_tt,
                       "publicidad": m + k_tt, "fijos": fijos, "ganancia_neta": round(neta),
                       "margen_pct": round(neta / netas * 100, 1) if netas else 0,
