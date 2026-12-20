@@ -479,3 +479,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Anuncios: 120252788807760738 / …770738 / …780738.
   - Mismos textos que AD100 ("3 cuotas sin interés", "⭐ +6.000 ventas", SHOP_NOW, link del guante) y sin mejoras automáticas.
   - meme-04 lo subí yo vía Drive; meme-05 y meme-06 los subió el dueño.
+- **20/12 noche: el dueño aprueba los 3 cambios para el lunes 21/12 a las 00:01** (tarea programada; los borradores de Meta ya quedaron cargados):
+  1. ROAS 1,9 / 2,0 / 2,1 – nuevos: de $40.000 a $48.000 cada uno.
+  2. Renov. 13 (120250846420300738) pausada.
+  3. TikTok: AR amplio a $30.000 y Ganadores Oct-Nov a $40.000 (el total sigue en $100.000).
+  - El ROAS 2,0 viejo NO se apaga: el domingo dio ROAS 3,74. Queda en $30.000.
+- **Pendiente para el lunes 21/12: armar anuncios de retargeting.** El dueño avisa que con Renov. 13 (AD43) se apaga algo que "supo retargetear mucho": esa campaña no excluía a los compradores y le llegaba a gente que ya conocía la marca. Hay que proponer una campaña o conjunto de retargeting (visitas a la web, carritos y pagos iniciados sin compra, interacción en IG/FB), con creativos de prueba social, oferta y cuotas.
