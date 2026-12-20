@@ -1,0 +1,71 @@
+{
+  "nombre": "CS-20261220-meme-04",
+  "clips": [
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 8.0,
+      "hasta": 10.0,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.0,
+      "hasta": 6.0,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 26.0,
+      "hasta": 28.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 16.0,
+      "hasta": 18.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 11.5,
+      "hasta": 12.6
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "cuando te acostás y la cama\nes puro pelo",
+      "emoji": "🙃",
+      "desde": 0,
+      "hasta": 2.6,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "probá esto",
+      "emoji": "👀",
+      "desde": 2.7,
+      "hasta": 5.2,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "una pasada y chau",
+      "emoji": "✨",
+      "desde": 5.3,
+      "hasta": 9.1,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 20,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 9.1
+}

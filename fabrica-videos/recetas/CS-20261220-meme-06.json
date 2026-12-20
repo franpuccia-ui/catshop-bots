@@ -1,0 +1,69 @@
+{
+  "nombre": "CS-20261220-meme-06",
+  "clips": [
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.0,
+      "hasta": 7.5
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 8.0,
+      "hasta": 10.5
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 11.3,
+      "hasta": 12.6
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.5
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 14.8,
+      "hasta": 16.9,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "el sillón después de\nla siesta del gato",
+      "emoji": "😩",
+      "desde": 0,
+      "hasta": 2.6,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "una pasada",
+      "emoji": "👀",
+      "desde": 2.7,
+      "hasta": 5.2,
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290
+    },
+    {
+      "texto": "y queda como nuevo",
+      "emoji": "✨",
+      "desde": 5.3,
+      "hasta": 9.9,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-01-happy-gr0za-569345.mp3",
+    "desde": 70,
+    "volumen": 0.9
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 9.9
+}

@@ -467,3 +467,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - "Sama" ya estaba oculto. Ganadores Oct-Nov no tenía negativos.
   - Se mantienen los positivos (Vane, Adri, Gaby, Autum Leaves, Ellie Sol).
   - Ojo: varios dicen "lo tengo" o "lo compré" y que no funciona como en el video. Pueden ser clientes reales (nuestros o de otra tienda); se avisa al dueño.
+- **20/12: la Fábrica retoma por pedido del dueño** con una tanda de 3 memes: CS-20261220-meme-04 (cama), meme-05 (gato inocente) y meme-06 (siesta). Se los mandé al dueño; él los sube a la Madre con esos nombres. Si venden, después pasan a TikTok.
