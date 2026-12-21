@@ -485,3 +485,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   3. TikTok: AR amplio a $30.000 y Ganadores Oct-Nov a $40.000 (el total sigue en $100.000).
   - El ROAS 2,0 viejo NO se apaga: el domingo dio ROAS 3,74. Queda en $30.000.
 - **Pendiente para el lunes 21/12: armar anuncios de retargeting.** El dueño avisa que con Renov. 13 (AD43) se apaga algo que "supo retargetear mucho": esa campaña no excluía a los compradores y le llegaba a gente que ya conocía la marca. Hay que proponer una campaña o conjunto de retargeting (visitas a la web, carritos y pagos iniciados sin compra, interacción en IG/FB), con creativos de prueba social, oferta y cuotas.
+- **21/12 00:01: cambios aplicados y verificados.**
+  - ROAS 1,9 / 2,0 / 2,1 – nuevos en $48.000 cada uno.
+  - Renov. 13 pausada.
+  - TikTok: AR amplio $30.000, Ganadores Oct-Nov $40.000 y Ganadores Dic $30.000 (total $100.000).
+  - meme-04, meme-05 y meme-06 ACTIVOS en la Madre.
+  - **Meta queda en ~$550.000 por día:** Madre $276.000 + ROAS $224.000 (3 × $48.000 + 2,1 viejo $50.000 + 2,0 viejo $30.000).
