@@ -505,3 +505,11 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Si a $40k siguen debajo de 1,88 hasta el jueves 24/12, se propone pausar el peor.
 - **Aprendizaje:** en la campaña ROAS, subir +20% de golpe a conjuntos de 2 días les rompió el rendimiento. Antes de subir, esperar al menos 3-4 días estables.
 - **El retargeting queda para el miércoles 23/12** (decisión del dueño).
+- **22/12: campaña de retargeting en armado (decisión del dueño: solo imágenes, $20.000 por día).**
+  - Campaña "22/12 RT – Guante (imágenes)" 120252820960000738, CBO de $20.000, en BORRADOR.
+  - Conjunto "RT – visitas, carritos, IG y video" 120252820964660738, con inicio 23/12 00:00 y público fijo:
+    - Incluye: Visitas Web 30 d, Agregados al carrito 180 d, Pagos iniciados 180 d, Interacciones IG 180 d y Vieron 50% de un video 365 d.
+    - Excluye: Compradores 180 d.
+  - Faltan los anuncios: el dueño sube 3 imágenes (2 listas + 1 más). Un anuncio por imagen.
+  - Texto propuesto: "¿Seguís con pelos en el sillón? 🐾 El guante que ya eligieron +6.000 clientes. Una pasada y listo." · título "3 cuotas sin interés" · descripción "Envío a todo el país" · botón Comprar.
+  - Se publica solo con el OK del dueño.
