@@ -522,3 +522,24 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - RT-1, RT-2 y RT-3 en revisión de Meta.
   - Meta queda en ~$540.000 por día: Madre $276.000 + ROAS $200.000 (desde las 00:01) + RT $20.000.
   - A evaluar el 25/12 con 3 días: frecuencia (alerta si pasa de 3), ROAS (≥ 2,3) y cuál de las 3 imágenes vende.
+- **22/12: repaso del historial de Meta del guante, para renovar TikTok.**
+  - **Ganadores históricos validados que todavía no estaban en TikTok** (todo el historial, solo campañas de guante):
+
+    | Anuncio | Gasto | Ventas | ROAS | Venta a |
+    |---|---|---|---|---|
+    | AD12 | $1,94M | 187 | 3,72 | $10.400 |
+    | AD11 | $2,48M | 227 | 3,38 | $10.900 |
+    | AD30 | $905k | 95 | 3,86 | $9.500 |
+    | ADMAC2 | $684k | 62 | 3,44 | $11.000 |
+    | AD05 | $808k | 64 | 2,94 | $12.600 |
+    | AD16 | $485k | 36 | 2,86 | $13.500 |
+
+  - **Método nuevo:** ads_get_ad_videos con fields download_hd_url da un link de fbcdn. Ese link se le pasa a TikTok file_video_ad_upload UPLOAD_BY_URL, que lo baja del lado de TikTok, así el contenedor no necesita acceso a fbcdn. Sirve solo para el video original (el de título "AD.. - GUANTE.mp4"); las copias "Últimas unidades" dan null.
+  - **Los 6 ya están en la biblioteca de TikTok** ("(Meta hist)"):
+    - AD12 v10033g50000dcldr2vog65qbng3ap3g
+    - AD11 v10033g50000dcldr8fog65rj1rqq05g
+    - AD30 v10033g50000dcldrd7og65uvqealqb0
+    - ADMAC v10033g50000dcldrevog65uvpvud830
+    - AD16 v10033g50000dcldrgnog65u4tjd0tgg
+    - AD05 v10033g50000dcldrifog65l8rt1qmqg
+  - Falta armar el conjunto, con el OK del dueño.
