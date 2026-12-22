@@ -558,3 +558,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Un anuncio, conjunto o campaña con CPA más alto que $20.800 pero **ROAS ≥ 1,9 se deja**, porque trae pedidos de ticket alto (2+ guantes). Ejemplo: CPA $25.000 con ROAS 2,5 se deja.
   - Se apaga solo si el ROAS está debajo de ~1,9 en la ventana de 7 días, o si llega a ~$20.000 de gasto sin ninguna venta (ROAS 0).
   - Motivo: los costos de publicidad van a seguir subiendo, así que el ROAS refleja mejor si deja plata.
+
+### 22/12 noche — Comentario de gise ocultado (TikTok)
+- Por pedido del dueño se ocultó el comentario de "gise" en Ganadores Meta Dic (id 7722214608307815189): "Yo lo compre y jamás me lo entregaron y nunca me devolvieron la plata". TikTok no deja borrar comentarios de terceros, solo ocultarlos (ella lo sigue viendo).
+- Es un reclamo real: revisar en Tiendanube/Envío Nube si hay un pedido de gise sin entregar y contactarla.
