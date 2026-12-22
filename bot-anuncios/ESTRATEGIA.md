@@ -517,3 +517,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - RT-1 (120252821025070738) y RT-2 (…390738), en 4:5; RT-3 (…690738), cuadrada.
   - Ojo: las imágenes estaban en la biblioteca de otra cuenta del negocio (id 120218703032060738) y por hash daban "Image Not Found". Se cargaron por su URL, que Meta copia a la cuenta.
   - Falta el OK del dueño para publicar (inicio 23/12 00:00).
+- **22/12: retargeting PUBLICADO (OK del dueño).**
+  - Campaña "22/12 RT – Guante (imágenes)" ACTIVA, con $20.000 por día. El conjunto arranca el 23/12 a las 00:00.
+  - RT-1, RT-2 y RT-3 en revisión de Meta.
+  - Meta queda en ~$540.000 por día: Madre $276.000 + ROAS $200.000 (desde las 00:01) + RT $20.000.
+  - A evaluar el 25/12 con 3 días: frecuencia (alerta si pasa de 3), ROAS (≥ 2,3) y cuál de las 3 imágenes vende.
