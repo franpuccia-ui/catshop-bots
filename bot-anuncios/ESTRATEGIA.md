@@ -562,3 +562,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 ### 22/12 noche — Comentario de gise ocultado (TikTok)
 - Por pedido del dueño se ocultó el comentario de "gise" en Ganadores Meta Dic (id 7722214608307815189): "Yo lo compre y jamás me lo entregaron y nunca me devolvieron la plata". TikTok no deja borrar comentarios de terceros, solo ocultarlos (ella lo sigue viendo).
 - Es un reclamo real: revisar en Tiendanube/Envío Nube si hay un pedido de gise sin entregar y contactarla.
+- También se ocultó, por pedido del dueño, el de "GregorioyMono" en Ganadores Oct-Nov (id 7721872664994890548): "el guante de goma de lavar los platos es efectivo como eso".
