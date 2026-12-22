@@ -513,3 +513,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Faltan los anuncios: el dueño sube 3 imágenes (2 listas + 1 más). Un anuncio por imagen.
   - Texto propuesto: "¿Seguís con pelos en el sillón? 🐾 El guante que ya eligieron +6.000 clientes. Una pasada y listo." · título "3 cuotas sin interés" · descripción "Envío a todo el país" · botón Comprar.
   - Se publica solo con el OK del dueño.
+- **22/12 tarde: anuncios de retargeting cargados en borrador.**
+  - RT-1 (120252821025070738) y RT-2 (…390738), en 4:5; RT-3 (…690738), cuadrada.
+  - Ojo: las imágenes estaban en la biblioteca de otra cuenta del negocio (id 120218703032060738) y por hash daban "Image Not Found". Se cargaron por su URL, que Meta copia a la cuenta.
+  - Falta el OK del dueño para publicar (inicio 23/12 00:00).
