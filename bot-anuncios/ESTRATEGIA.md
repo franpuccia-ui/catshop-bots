@@ -498,3 +498,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **22/12: AD105 y AD106 (réplicas del dueño) publicados en la Madre (ABIERTO), con inicio 23/12 00:00 (OK del dueño: "Publicar las dos").**
   - Anuncios 120252820742590738 y 120252820742680738, mismos textos que AD100.
   - Ojo: el video de AD105 dura 1:48 (107,9 s), muy largo comparado con los demás (~15-40 s); se le consultó al dueño.
+- **22/12 16:30: la escala vertical de los ROAS nuevos no funcionó.**
+  - Con $40k (19-20/12) daban ROAS 3,85-5,27. Con $48k (21-22/12) cayeron a 1,42 / 1,71 / 1,75, debajo del equilibrio.
+  - El dueño pide volver a $40.000 (los crearon con ese monto, no con $30.000) y el bot coincide. Borradores cargados; se publican el 23/12 a las 00:01 (tarea programada).
+  - Dato: en esos mismos días los ROAS viejos rindieron bien (2,0: 4,03; 2,1: 3,55), y la caída coincide con un lunes y martes flojos en general.
+  - Si a $40k siguen debajo de 1,88 hasta el jueves 24/12, se propone pausar el peor.
+- **Aprendizaje:** en la campaña ROAS, subir +20% de golpe a conjuntos de 2 días les rompió el rendimiento. Antes de subir, esperar al menos 3-4 días estables.
+- **El retargeting queda para el miércoles 23/12** (decisión del dueño).
