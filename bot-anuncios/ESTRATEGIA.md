@@ -563,3 +563,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - Por pedido del dueño se ocultó el comentario de "gise" en Ganadores Meta Dic (id 7722214608307815189): "Yo lo compre y jamás me lo entregaron y nunca me devolvieron la plata". TikTok no deja borrar comentarios de terceros, solo ocultarlos (ella lo sigue viendo).
 - Es un reclamo real: revisar en Tiendanube/Envío Nube si hay un pedido de gise sin entregar y contactarla.
 - También se ocultó, por pedido del dueño, el de "GregorioyMono" en Ganadores Oct-Nov (id 7721872664994890548): "el guante de goma de lavar los platos es efectivo como eso".
+- **22/12 noche, decisiones del dueño:**
+  - AD100 sigue prendido en la Madre. Se revisa el 23/12 al mediodía; si sigue debajo de ROAS 1,5, se propone pausarlo solo en la Madre.
+  - Confirma que los ROAS 1,9 / 2,0 / 2,1 – nuevos vuelven a $40.000 el 23/12 a las 00:01 (tarea ya programada). A $48k daban 1,4-2,9; a $40k daban 3,9-5,3.
