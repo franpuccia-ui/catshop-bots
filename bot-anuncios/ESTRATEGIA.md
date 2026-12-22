@@ -553,3 +553,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Un video que llega a **~$20.000 de gasto sin ventas** (CPA de equilibrio, mirando los últimos 7 días) se apaga sin pedir permiso, y se avisa en el reporte.
   - Reemplaza al tope anterior de $25.000.
   - A hoy: AD49 $18.000, AD103 $16.500 y AD01 $13.700, todos sin ventas. Siguen prendidos y se revisan cada noche.
+- **22/12: criterio para apagar, según el dueño. Manda el ROAS; el CPA es secundario.**
+  - Equilibrio en Meta y TikTok: **ROAS ~1,9** (CPA ~$20.800 por pedido).
+  - Un anuncio, conjunto o campaña con CPA más alto que $20.800 pero **ROAS ≥ 1,9 se deja**, porque trae pedidos de ticket alto (2+ guantes). Ejemplo: CPA $25.000 con ROAS 2,5 se deja.
+  - Se apaga solo si el ROAS está debajo de ~1,9 en la ventana de 7 días, o si llega a ~$20.000 de gasto sin ninguna venta (ROAS 0).
+  - Motivo: los costos de publicidad van a seguir subiendo, así que el ROAS refleja mejor si deja plata.
