@@ -495,3 +495,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Ni en la Madre ni en la campaña ROAS: "en 7 días tiene muy buen ROAS, seguimos confiando un día más". AD100 en 7 días (15-21/12) en la Madre: $1,29M, 96 ventas, ROAS 3,12. Los últimos 2 días cayó (1,91 y 0,50 a las 12 h).
   - A la tarde-noche se revisa la campaña de escala (ROAS) conjunto por conjunto.
   - Hoy el dueño sube 2 réplicas nuevas y se prepara la campaña de retargeting (está definiendo si con videos o con imágenes).
+- **22/12: AD105 y AD106 (réplicas del dueño) armados en la Madre (ABIERTO), EN BORRADOR, con inicio 23/12 00:00.**
+  - Anuncios 120252820742590738 y 120252820742680738, mismos textos que AD100.
+  - Falta el OK del dueño para publicar.
+  - Ojo: el video de AD105 dura 1:48 (107,9 s), muy largo comparado con los demás (~15-40 s); se le consultó al dueño.
