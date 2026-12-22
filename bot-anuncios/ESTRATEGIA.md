@@ -543,3 +543,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - AD16 v10033g50000dcldrgnog65u4tjd0tgg
     - AD05 v10033g50000dcldrifog65l8rt1qmqg
   - Falta armar el conjunto, con el OK del dueño.
+- **22/12 noche: TikTok "Históricos Meta (tanda 1) – Compras – $30k" (1885309807892529) creado y PRENDIDO** (OK del dueño).
+  - Arranca el 23/12 a las 00:00.
+  - Anuncio 1885309818702882 con AD12, AD30 y AD11 (los 3 mejores del historial). Sin mejoras automáticas; mismos textos, landing y píxel.
+  - **TikTok queda en $130.000 por día:** AR amplio $30.000 + Ganadores Oct-Nov $40.000 + Ganadores Dic $30.000 + Históricos $30.000.
+  - **Decisión del dueño:** usar 3 históricos por tanda. Quedan para la próxima renovación de TikTok ADMAC2, AD05 y AD16, ya subidos a la biblioteca.
+  - Apagar AD49, AD103 y AD01 en TikTok quedó propuesto, sin OK todavía.
