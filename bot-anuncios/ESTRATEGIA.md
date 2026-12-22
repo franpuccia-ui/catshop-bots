@@ -549,3 +549,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **TikTok queda en $130.000 por día:** AR amplio $30.000 + Ganadores Oct-Nov $40.000 + Ganadores Dic $30.000 + Históricos $30.000.
   - **Decisión del dueño:** usar 3 históricos por tanda. Quedan para la próxima renovación de TikTok ADMAC2, AD05 y AD16, ya subidos a la biblioteca.
   - Apagar AD49, AD103 y AD01 en TikTok quedó propuesto, sin OK todavía.
+- **22/12: regla nueva para videos de TikTok (autonomía del dueño).**
+  - Un video que llega a **~$20.000 de gasto sin ventas** (CPA de equilibrio, mirando los últimos 7 días) se apaga sin pedir permiso, y se avisa en el reporte.
+  - Reemplaza al tope anterior de $25.000.
+  - A hoy: AD49 $18.000, AD103 $16.500 y AD01 $13.700, todos sin ventas. Siguen prendidos y se revisan cada noche.
