@@ -491,3 +491,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - TikTok: AR amplio $30.000, Ganadores Oct-Nov $40.000 y Ganadores Dic $30.000 (total $100.000).
   - meme-04, meme-05 y meme-06 ACTIVOS en la Madre.
   - **Meta queda en ~$550.000 por día:** Madre $276.000 + ROAS $224.000 (3 × $48.000 + 2,1 viejo $50.000 + 2,0 viejo $30.000).
+- **22/12 mediodía: el dueño decide no tocar AD100.**
+  - Ni en la Madre ni en la campaña ROAS: "en 7 días tiene muy buen ROAS, seguimos confiando un día más". AD100 en 7 días (15-21/12) en la Madre: $1,29M, 96 ventas, ROAS 3,12. Los últimos 2 días cayó (1,91 y 0,50 a las 12 h).
+  - A la tarde-noche se revisa la campaña de escala (ROAS) conjunto por conjunto.
+  - Hoy el dueño sube 2 réplicas nuevas y se prepara la campaña de retargeting (está definiendo si con videos o con imágenes).
