@@ -566,3 +566,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **22/12 noche, decisiones del dueño:**
   - AD100 sigue prendido en la Madre. Se revisa el 23/12 al mediodía; si sigue debajo de ROAS 1,5, se propone pausarlo solo en la Madre.
   - Confirma que los ROAS 1,9 / 2,0 / 2,1 – nuevos vuelven a $40.000 el 23/12 a las 00:01 (tarea ya programada). A $48k daban 1,4-2,9; a $40k daban 3,9-5,3.
+  - El dueño evaluó dejar el 1,9 – nuevos en $48k (hoy dio 3,63), pero con los días completos los 3 quedaron en ROAS ~1,6-1,7 en 2 días a $48k (el 1,9 hizo 0 el 21/12). Confirma: **los 3 vuelven a $40.000**.
