@@ -580,3 +580,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **23/12 00:01: aplicado y verificado por Graph.**
   - ROAS 1,9 / 2,0 / 2,1 – nuevos en $40.000 cada uno, ACTIVOS.
   - AD105 y AD106 ACTIVOS en la Madre.
+- **23/12 mediodía: revisión de AD100 en la Madre.**
+  - Ayer cerró en ROAS 0,97 ($217k, 5 ventas). Hoy a las 12 h: $90,8k, 4 ventas, ROAS 1,62. En 3 días 1,61; en 7 días 2,75.
+  - No llega al corte de 1,5, así que no se propone pausar. Finanzas sugería pausarlo; se le respondió con estos números.
+  - Se revisa con el día cerrado en el reporte de las 20 h.
+  - El costo por pedido alto de hoy viene sobre todo de la campaña ROAS (nuevos: $54k, 2 ventas).
