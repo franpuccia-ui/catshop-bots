@@ -569,3 +569,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - El dueño evaluó dejar el 1,9 – nuevos en $48k (hoy dio 3,63), pero con los días completos los 3 quedaron en ROAS ~1,6-1,7 en 2 días a $48k (el 1,9 hizo 0 el 21/12). Confirma: **los 3 vuelven a $40.000**.
 - **22/12: el dueño quiere escalar TikTok** ("me sorprendió muy bien"). Pide que el bot avise cada vez que vea lugar para escalar. ROAS de 7 días (16-22/12): píxel 2,88 y pedidos confirmados en la tienda (ttclid) ~2,0. Por conjunto, según el píxel: Oct-Nov 3,14, Dic 3,22 y AR amplio 2,54.
   - Plan propuesto: esta noche no se toca, porque Históricos ya suma $30k (+30%). Desde el jueves 24/12 (o el 26/12, si Navidad distorsiona), los conjuntos con ≥4 días y ROAS ≥2,6 suben +15-20% cada 2-3 días. Se suman conjuntos nuevos con creativos nuevos y, más adelante, se prueba un conjunto con puja por ROAS objetivo. Todo lo que pase de $130k/día necesita el OK del dueño.
+- **22/12: TikTok medido igual que Meta, con pedidos pagos en la tienda (16-22/12).**
+  - Meta (fbclid): 218 pedidos, $8,79M, ROAS 2,63. Coincide con su píxel (2,69).
+  - TikTok (ttclid): 29 pedidos, $1,135M, ROAS 2,03. Su píxel dice 2,88, así que infla bastante más que el de Meta.
+  - Hay 15 pedidos ($617k) sin origen claro; alguno puede venir de TikTok. El ROAS real de TikTok estaría entre 2,0 y ~2,5. Margen fino: con ROAS 2,0 deja ~+$37k por semana.
+  - Conclusión: escalar TikTok con cuidado, solo los conjuntos que en la tienda den ≥2,3. La palanca principal son los creativos nuevos, no el presupuesto. **En los reportes, el ROAS de TikTok se juzga con los pedidos de la tienda, no con el píxel.**
