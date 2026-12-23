@@ -592,3 +592,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Navidad: no se cambia nada.** No traer planes especiales para el 24 ni el 25; se sigue igual.
   - **Fábrica: réplicas de AD01**, la semana que viene o el finde, con la información y los clips que pase el dueño.
 - Dato técnico: smart_plus_ad trae `ad_configuration.utm_params`. Ahí van las UTM de los anuncios nuevos de TikTok.
+- **23/12 noche: ROAS 2,0 – nuevos PAUSADO** (OK del dueño: "ese lo recontra apagaría").
+  - Del 21 al 23/12: $131,7k, 4 ventas, ROAS 1,19, CPA $32.900. Hoy, ya en $40k, va en 0.
+  - 1,9 – nuevos y 2,1 – nuevos siguen en $40k. Del 21 al 23/12 dieron 1,78 y 1,67, pero hoy, de vuelta en $40k, van en 2,40 y 2,22. Se decide con el día de mañana.
+  - Los ROAS viejos andan bien: 2,0 da 3,69 y 2,1 da 3,07 del 21 al 23/12.
+  - La campaña ROAS queda en ~$160k por día: 2,1 viejo $50k + 2,0 viejo $30k + 2 nuevos × $40k.
