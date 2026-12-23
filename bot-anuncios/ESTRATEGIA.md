@@ -574,3 +574,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - TikTok (ttclid): 29 pedidos, $1,135M, ROAS 2,03. Su píxel dice 2,88, así que infla bastante más que el de Meta.
   - Hay 15 pedidos ($617k) sin origen claro; alguno puede venir de TikTok. El ROAS real de TikTok estaría entre 2,0 y ~2,5. Margen fino: con ROAS 2,0 deja ~+$37k por semana.
   - Conclusión: escalar TikTok con cuidado, solo los conjuntos que en la tienda den ≥2,3. La palanca principal son los creativos nuevos, no el presupuesto. **En los reportes, el ROAS de TikTok se juzga con los pedidos de la tienda, no con el píxel.**
+- **23/12: etiquetas UTM en TikTok, solo en los anuncios nuevos** (decisión del dueño). Los que ya están corriendo no se tocan, Históricos tanda 1 incluido.
+  - Link de los anuncios nuevos: `https://catshop.com.ar/productos/guante-quitapelos-catshop-1d8g9/?utm_source=tiktok&utm_medium=paid&utm_campaign=__CAMPAIGN_ID__&utm_term=__AID__&utm_content=__CID__`. Antes de usarlo, confirmar con la documentación de TikTok qué macro es el conjunto y cuál el anuncio.
+  - En el reporte: pedidos de Tiendanube con utm_source=tiktok, agrupados por conjunto y anuncio, para ver el ROAS real de cada video.
