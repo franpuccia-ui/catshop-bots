@@ -577,3 +577,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **23/12: etiquetas UTM en TikTok, solo en los anuncios nuevos** (decisión del dueño). Los que ya están corriendo no se tocan, Históricos tanda 1 incluido.
   - Link de los anuncios nuevos: `https://catshop.com.ar/productos/guante-quitapelos-catshop-1d8g9/?utm_source=tiktok&utm_medium=paid&utm_campaign=__CAMPAIGN_ID__&utm_term=__AID__&utm_content=__CID__`. Antes de usarlo, confirmar con la documentación de TikTok qué macro es el conjunto y cuál el anuncio.
   - En el reporte: pedidos de Tiendanube con utm_source=tiktok, agrupados por conjunto y anuncio, para ver el ROAS real de cada video.
+- **23/12 00:01: aplicado y verificado por Graph.**
+  - ROAS 1,9 / 2,0 / 2,1 – nuevos en $40.000 cada uno, ACTIVOS.
+  - AD105 y AD106 ACTIVOS en la Madre.
