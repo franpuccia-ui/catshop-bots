@@ -585,3 +585,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - No llega al corte de 1,5, así que no se propone pausar. Finanzas sugería pausarlo; se le respondió con estos números.
   - Se revisa con el día cerrado en el reporte de las 20 h.
   - El costo por pedido alto de hoy viene sobre todo de la campaña ROAS (nuevos: $54k, 2 ventas).
+- **23/12 noche: decisiones del dueño.**
+  - **AD01 pausado en la Madre** (anuncio 120252082485650738). Del 21 al 23/12: $85k, 4 ventas, ROAS 1,54, CPA $21.300. Las copias de AD01 en la campaña ROAS siguen.
+  - **AD100 sigue en la Madre un día más.** El dueño prefiere frenar AD01 y no AD100, que tiene más volumen y puede mejorar.
+  - **TikTok: AD103 apagado** en Ganadores Meta Dic (material 144133477647985382 del anuncio 1885041215464513): $19.200 en 7 días sin ventas. Quedan meme-03 y AD104.
+  - **Navidad: no se cambia nada.** No traer planes especiales para el 24 ni el 25; se sigue igual.
+  - **Fábrica: réplicas de AD01**, la semana que viene o el finde, con la información y los clips que pase el dueño.
+- Dato técnico: smart_plus_ad trae `ad_configuration.utm_params`. Ahí van las UTM de los anuncios nuevos de TikTok.
