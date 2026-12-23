@@ -597,3 +597,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - 1,9 – nuevos y 2,1 – nuevos siguen en $40k. Del 21 al 23/12 dieron 1,78 y 1,67, pero hoy, de vuelta en $40k, van en 2,40 y 2,22. Se decide con el día de mañana.
   - Los ROAS viejos andan bien: 2,0 da 3,69 y 2,1 da 3,07 del 21 al 23/12.
   - La campaña ROAS queda en ~$160k por día: 2,1 viejo $50k + 2,0 viejo $30k + 2 nuevos × $40k.
+- **23/12 noche: descartado un borrador del conjunto de retargeting** (OK del dueño). Era una "actualización de público" que generó solo el Ads Manager el 22/12 a las 20:56: mismos públicos, más una casilla de verificación voluntaria y la opción de no ampliar el público. El conjunto publicado sigue ACTIVO, sin cambios. Los ROAS 1,9 y 2,1 – nuevos siguen un día más en $40k (OK del dueño).
