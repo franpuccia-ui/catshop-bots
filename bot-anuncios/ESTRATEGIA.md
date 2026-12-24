@@ -611,3 +611,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Los había creado la integración de Tiendanube el 11/12 y eran el origen probable de los anuncios "Foto" automáticos, que mostraban otros productos.
   - Verificado: el Business Center queda sin catálogos. El píxel (7718146746919976978) sigue ACTIVO.
   - Si el catálogo vuelve a aparecer, es la sincronización de productos de la app de TikTok en Tiendanube: el dueño la tiene que apagar ahí.
+- **24/12 19:15: TikTok "Ganadores Meta Dic" PAUSADO** (opción B del dueño).
+  - 23 y 24/12 sin ventas, y hoy ni carritos. En 7 días: ROAS 1,90 según el píxel, ~1,35 estimado en la tienda.
+  - Se pausó en el momento, en lugar de a las 00:00: le quedaban ~$8k del día y no movía nada.
+  - **TikTok queda en $100.000 por día:** Oct-Nov $40k + AR amplio $30k + Históricos tanda 1 $30k.
+  - ROAS de TikTok en la tienda, 7 días: 1,76.
+  - **Viernes 25/12:** se analiza si sumar un conjunto nuevo (Históricos tanda 2: ADMAC2, AD05 y AD16, con UTM).
