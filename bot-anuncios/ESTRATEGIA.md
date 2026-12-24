@@ -598,3 +598,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Los ROAS viejos andan bien: 2,0 da 3,69 y 2,1 da 3,07 del 21 al 23/12.
   - La campaña ROAS queda en ~$160k por día: 2,1 viejo $50k + 2,0 viejo $30k + 2 nuevos × $40k.
 - **23/12 noche: descartado un borrador del conjunto de retargeting** (OK del dueño). Era una "actualización de público" que generó solo el Ads Manager el 22/12 a las 20:56: mismos públicos, más una casilla de verificación voluntaria y la opción de no ampliar el público. El conjunto publicado sigue ACTIVO, sin cambios. Los ROAS 1,9 y 2,1 – nuevos siguen un día más en $40k (OK del dueño).
+- **24/12: el dueño ve muchos anuncios "Foto" de catálogo en TikTok** (carrusel armado con imágenes de la web; en uno aparece la pelota y no el guante) y pide sacarlos.
+  - Revisión por API: catálogo apagado (catalog_enabled=false), agregado automático de creativos apagado (creative_auto_add_toggle=false) y sin mejoras automáticas.
+  - El reporte por creativo (17-24/12) muestra todo el gasto en los videos, sin ningún carrusel. La API no muestra esas versiones automáticas ni deja apagarlas: **el dueño tiene que desactivarlas en el Ads Manager**.
