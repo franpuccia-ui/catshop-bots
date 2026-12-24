@@ -617,3 +617,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **TikTok queda en $100.000 por día:** Oct-Nov $40k + AR amplio $30k + Históricos tanda 1 $30k.
   - ROAS de TikTok en la tienda, 7 días: 1,76.
   - **Viernes 25/12:** se analiza si sumar un conjunto nuevo (Históricos tanda 2: ADMAC2, AD05 y AD16, con UTM).
+- **24/12 20:00: PAUSADOS, con OK del dueño:**
+  - **ROAS 1,9 – nuevos:** 2 días a $40k con ROAS 1,57.
+  - **Campaña de retargeting "22/12 RT – Guante (imágenes)":** 2 días, $37k, 1 venta, ROAS ~0,85. El dueño: "no sirvió".
+  - **Meta queda en ~$396k por día:** Madre $276k + ROAS $120k (2,1 viejo $50k + 2,0 viejo $30k + 2,1 nuevo $40k). TikTok en $100k.
+  - Aprendizaje: el retargeting solo con imágenes no funcionó. Meta le dio casi todo a una sola imagen.
