@@ -607,3 +607,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - El de marisaromanutti2 en el anuncio "Foto" automático no aparece en la API: lo tiene que ocultar el dueño desde la app.
   - **Reclamos reales:** marisaromanutti2, Lu y gise dicen que no les llegó el pedido y que no les responden los mensajes. Que lo revise atención al cliente.
   - **Tarea programada nueva (pedido del dueño):** revisar y ocultar comentarios negativos todos los días a las 11:35 y a las 17:35 (trig_01FexcacMiEQrVSwv3job6UT).
+- **24/12: borrados los 2 catálogos de TikTok "Cat Shop Catalog"** (7718120635460781844 y 7718121004823889682, Business Center 7718145141890138164), con OK del dueño.
+  - Los había creado la integración de Tiendanube el 11/12 y eran el origen probable de los anuncios "Foto" automáticos, que mostraban otros productos.
+  - Verificado: el Business Center queda sin catálogos. El píxel (7718146746919976978) sigue ACTIVO.
+  - Si el catálogo vuelve a aparecer, es la sincronización de productos de la app de TikTok en Tiendanube: el dueño la tiene que apagar ahí.
