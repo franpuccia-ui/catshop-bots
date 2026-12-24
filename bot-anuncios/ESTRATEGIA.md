@@ -601,3 +601,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **24/12: el dueño ve muchos anuncios "Foto" de catálogo en TikTok** (carrusel armado con imágenes de la web; en uno aparece la pelota y no el guante) y pide sacarlos.
   - Revisión por API: catálogo apagado (catalog_enabled=false), agregado automático de creativos apagado (creative_auto_add_toggle=false) y sin mejoras automáticas.
   - El reporte por creativo (17-24/12) muestra todo el gasto en los videos, sin ningún carrusel. La API no muestra esas versiones automáticas ni deja apagarlas: **el dueño tiene que desactivarlas en el Ads Manager**.
+- **24/12: comentarios de TikTok.**
+  - Ocultados 4: Lu "RESPONDAN LOS MENSAJES", Jorge401 "compré el trucho", Nicolas Alice "pelusas colocadas / odio que mientan" y Damián "se nota la IA".
+  - Los 4 comentarios de marisaromanutti2 que salen en los videos ("estafa, nunca mandan el producto, no responden mensajes") ya estaban ocultos, igual que otro de Lu ("nunca me llegó el envío") y uno de Lautaro.
+  - El de marisaromanutti2 en el anuncio "Foto" automático no aparece en la API: lo tiene que ocultar el dueño desde la app.
+  - **Reclamos reales:** marisaromanutti2, Lu y gise dicen que no les llegó el pedido y que no les responden los mensajes. Que lo revise atención al cliente.
+  - **Tarea programada nueva (pedido del dueño):** revisar y ocultar comentarios negativos todos los días a las 11:35 y a las 17:35 (trig_01FexcacMiEQrVSwv3job6UT).
