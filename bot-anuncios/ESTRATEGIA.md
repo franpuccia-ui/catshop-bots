@@ -632,3 +632,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Motivo: 3 días con $84k y 2 ventas (ROAS 0,75 según el píxel). AD101 se agotó.
   - **TikTok queda en $100k:** Oct-Nov $40k + Históricos 1 $30k + Históricos 2 $30k.
   - **Meta: el finde no se toca.** Excepción aprobada: el domingo 27 a las 00:01, si el sábado ROAS 2,1 – nuevos dio ROAS ≥2,3, sube de $40k a $46k (tarea trig_01WhzkxRjcZdMmjFTjnSLZBZ).
+- **25/12: el dueño pausa por anuncio dentro de la campaña ROAS** (ventana 21-25/12): meme-03 en ROAS 2,1 – nuevos (ROAS 1,17, CPA $29k) y AD01 en ROAS 2,1 (ROAS 1,21, CPA $23,2k). El bot coincide. Además propone AD01 en ROAS 2,0 ($6k, 0 ventas). En ROAS 2,1 – nuevos queda solo AD103 (2,54).
