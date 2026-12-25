@@ -623,3 +623,12 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Meta queda en ~$396k por día:** Madre $276k + ROAS $120k (2,1 viejo $50k + 2,0 viejo $30k + 2,1 nuevo $40k). TikTok en $100k.
   - Aprendizaje: el retargeting solo con imágenes no funcionó. Meta le dio casi todo a una sola imagen.
 - **25/12 revisión de comentarios (la de las 12 h no corrió por un reinicio; se hizo a las 17:40).** 1 ocultado: Carly, "esos no son pelos de gato ni de perro". El de Fany Coronel ("estafa, no saca pelos") ya estaba oculto. Se dejaron los mixtos (AleAcuña "me queda grande", Maice) y las preguntas.
+- **25/12 18:55: plan del finde aprobado por el dueño ("Hacer las dos").**
+  - **TikTok "Históricos Meta (tanda 2) – Compras – $30k" creado y PRENDIDO**, arranca el 26/12 a las 00:00 (conjunto 1885586644223009, anuncio 1885586670311473).
+    - Videos: ADMAC2, AD05 y AD16.
+    - Sin mejoras automáticas y sin agregado automático de creativos.
+    - **Primer anuncio con UTM:** `utm_source=tiktok&utm_medium=paid&utm_campaign=__AID__&utm_content=__CID__`, en el link y en utm_params.
+  - **AR amplio se pausa el 26/12 a las 00:00** (tarea trig_01GHZACAmH7Tw1ebcuyk5zQW). No se pausa si el anuncio de la tanda 2 queda rechazado.
+    - Motivo: 3 días con $84k y 2 ventas (ROAS 0,75 según el píxel). AD101 se agotó.
+  - **TikTok queda en $100k:** Oct-Nov $40k + Históricos 1 $30k + Históricos 2 $30k.
+  - **Meta: el finde no se toca.** Excepción aprobada: el domingo 27 a las 00:01, si el sábado ROAS 2,1 – nuevos dio ROAS ≥2,3, sube de $40k a $46k (tarea trig_01WhzkxRjcZdMmjFTjnSLZBZ).
