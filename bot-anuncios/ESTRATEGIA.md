@@ -622,3 +622,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Campaña de retargeting "22/12 RT – Guante (imágenes)":** 2 días, $37k, 1 venta, ROAS ~0,85. El dueño: "no sirvió".
   - **Meta queda en ~$396k por día:** Madre $276k + ROAS $120k (2,1 viejo $50k + 2,0 viejo $30k + 2,1 nuevo $40k). TikTok en $100k.
   - Aprendizaje: el retargeting solo con imágenes no funcionó. Meta le dio casi todo a una sola imagen.
+- **25/12 revisión de comentarios (la de las 12 h no corrió por un reinicio; se hizo a las 17:40).** 1 ocultado: Carly, "esos no son pelos de gato ni de perro". El de Fany Coronel ("estafa, no saca pelos") ya estaba oculto. Se dejaron los mixtos (AleAcuña "me queda grande", Maice) y las preguntas.
