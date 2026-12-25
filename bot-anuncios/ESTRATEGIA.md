@@ -634,3 +634,5 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Meta: el finde no se toca.** Excepción aprobada: el domingo 27 a las 00:01, si el sábado ROAS 2,1 – nuevos dio ROAS ≥2,3, sube de $40k a $46k (tarea trig_01WhzkxRjcZdMmjFTjnSLZBZ).
 - **25/12: el dueño pausa por anuncio dentro de la campaña ROAS** (ventana 21-25/12): meme-03 en ROAS 2,1 – nuevos (ROAS 1,17, CPA $29k) y AD01 en ROAS 2,1 (ROAS 1,21, CPA $23,2k). El bot coincide. Además propone AD01 en ROAS 2,0 ($6k, 0 ventas). En ROAS 2,1 – nuevos queda solo AD103 (2,54).
   - **Pausados (OK del dueño):** meme-03 en ROAS 2,1 – nuevos (120252765880310738) y AD01 en ROAS 2,1 (120252627870380738). AD01 en ROAS 2,0 sigue prendido, por decisión del dueño.
+- **25/12: plan de renovación del dueño.** El sábado 26 hace réplicas. **Del lunes 28 al viernes 1/1 quiere renovar todos los días**, para encontrar ganadores y poder escalar con Bid Cap y campañas nuevas ("nos faltan anuncios ganadores").
+  - Rol del bot: cada mañana, cargar los nuevos para las 00:00; cada noche, juzgarlos con la regla por anuncio; mover los ganadores a la campaña ROAS y a TikTok.
