@@ -643,3 +643,18 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Históricos tanda 2 aprobado y entregando, con UTM.
   - TikTok activo: Oct-Nov $40k + Históricos 1 $30k + Históricos 2 $30k = $100k por día.
 - **26/12 revisión de comentarios (la de las 12 h corrió tarde por un reinicio).** 1 ocultado: morosan, "malisimo". marisaromanutti2 ("nunca te mandan el producto, no responden reclamos") y Lu ("estafadores") volvieron a comentar, ya ocultos por TikTok. Siguen siendo reclamos reales sin resolver.
+- **26/12: TikTok, campaña de liquidación del contenedor** (pedido del dueño: ~900 unidades en stock; el objetivo es recuperar caja, con empatar alcanza).
+  - **Equilibrio** (costo real $19.975, pedidos con contenedor desde el 01/10):
+    - En promedio: 76 pedidos, ticket $69.300 y ganancia bruta $22.700 por pedido.
+    - Solo el contenedor: 46 pedidos, ticket $63.000 y ganancia bruta $19.000 por pedido.
+    - **Para empatar: CPA ≤ ~$19.000, o ROAS en la tienda ≥ ~3,3.** Precio actual: $46.990 (tachado $68.320).
+  - **Campaña "CS – Contenedor – liquidación 27/12"** (1885660574225409), conjunto "Contenedor – Compras – $30k" (1885660587340961), anuncio 1885660653319298.
+    - Arranca el 27/12 a las 00:00.
+    - Videos (los originales de Meta, copiados a TikTok por URL): AD03 (952 ventas en Meta), AD11 – Tachos (77) y AD06 – Tachos (60).
+    - AD05 no se pudo usar: en Meta solo está en 360p y TikTok rechazó la portada por baja resolución.
+    - Link a la página del contenedor, con UTM. Sin mejoras automáticas.
+  - **TikTok total: $130k por día** (dentro del tope aprobado).
+  - **Cortes:**
+    - Un video con ~$20k y 0 ventas se apaga.
+    - A los 4 días: si el CPA en la tienda es ≤ ~$19-20k, sigue; si es más, se corta.
+    - Riesgo máximo de la prueba: ~$120k.
