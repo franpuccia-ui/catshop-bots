@@ -676,3 +676,11 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - juanse: "dejen de usar IA".
   - Di4B0liK4, comentario y respuesta: "te envían otro similar, no el mismo".
   - Reclamo de producto a revisar: Di4B0liK4 dice que le llegó un guante distinto al del video.
+- **26/12 20:55: el dueño aprueba subir la CBO Madre +15%, de $276.000 a $317.400, desde el 27/12 a las 00:00.**
+  - Excepción a la regla del 19/12, decidida con datos: 4 días seguidos en alza (1,97 · 2,38 · 2,69 · 4,13).
+  - Borrador cargado. Se publica a las 00:00 (tarea trig_01LyZZCdnu1UGRR5ToWQCjwt).
+  - **Regla para volver atrás:**
+    - Si domingo y lunes juntos dan ROAS < 1,9, el martes 29 a las 00:00 vuelve a $276.000.
+    - Si da entre 1,9 y 2,3, queda en $317.400 sin subir más.
+    - Revisión el lunes a las 23:30 (tarea trig_01DPdLEoRbuYqhVerWtGXxwP).
+  - Meta pasa a ~$437k por día: Madre $317,4k + ROAS $120k.
