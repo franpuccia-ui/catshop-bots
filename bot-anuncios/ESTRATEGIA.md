@@ -642,3 +642,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - AR amplio PAUSADO.
   - Históricos tanda 2 aprobado y entregando, con UTM.
   - TikTok activo: Oct-Nov $40k + Históricos 1 $30k + Históricos 2 $30k = $100k por día.
+- **26/12 revisión de comentarios (la de las 12 h corrió tarde por un reinicio).** 1 ocultado: morosan, "malisimo". marisaromanutti2 ("nunca te mandan el producto, no responden reclamos") y Lu ("estafadores") volvieron a comentar, ya ocultos por TikTok. Siguen siendo reclamos reales sin resolver.
