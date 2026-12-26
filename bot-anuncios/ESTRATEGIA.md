@@ -658,3 +658,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Un video con ~$20k y 0 ventas se apaga.
     - A los 4 días: si el CPA en la tienda es ≤ ~$19-20k, sigue; si es más, se corta.
     - Riesgo máximo de la prueba: ~$120k.
+  - **Corrección 26/12: el contenedor está a $44.290** (lo cambió el dueño para quedar debajo del envío gratis desde $45k; el envío lo paga el cliente).
+    - Equilibrio recalculado con los pedidos de 1 unidad desde octubre (descuento ~3%, comisión ~12,5% del cobrado, envío pasado al cliente):
+      - **1 unidad: ganancia ~$15.700 por pedido.**
+      - **2 unidades** ($88.580, con envío gratis): ~$25.900.
+      - **Mezcla real** (72% llevan 1 y 28% llevan 2): ~$18.500.
+    - **Límite para cortar: CPA ≤ ~$16.000** en la tienda; se tolera hasta ~$18.500 si se mantiene la proporción de pedidos de 2.
+    - Se corrigió el texto del anuncio: ya no dice "envío gratis".
