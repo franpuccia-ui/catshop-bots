@@ -665,3 +665,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
       - **Mezcla real** (72% llevan 1 y 28% llevan 2): ~$18.500.
     - **Límite para cortar: CPA ≤ ~$16.000** en la tienda; se tolera hasta ~$18.500 si se mantiene la proporción de pedidos de 2.
     - Se corrigió el texto del anuncio: ya no dice "envío gratis".
+  - **ROAS de equilibrio del contenedor** (facturación = total cobrado en la tienda, con envío, igual que como se mide en la tienda):
+    - 1 unidad: ~$50.600 / $15.700 = **3,2**.
+    - 2 unidades: ~$85.900 / $25.900 = **3,3**.
+    - Mezcla: ~$60.500 / $18.500 = **3,3**.
+    - **Regla del dueño: se deja si cumple CUALQUIERA de los dos, CPA ≤ ~$16.000 o ROAS en la tienda ≥ ~3,3.** Se corta solo si no cumple ninguno de los dos (pierde por los dos lados).
