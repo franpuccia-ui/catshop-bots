@@ -670,3 +670,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - 2 unidades: ~$85.900 / $25.900 = **3,3**.
     - Mezcla: ~$60.500 / $18.500 = **3,3**.
     - **Regla del dueño: se deja si cumple CUALQUIERA de los dos, CPA ≤ ~$16.000 o ROAS en la tienda ≥ ~3,3.** Se corta solo si no cumple ninguno de los dos (pierde por los dos lados).
+- **26/12, revisión de comentarios de las 18 h: 7 ocultados.**
+  - Clamo, 3 comentarios: "Mentira", "No sirve" y "Es una mentira, lo tengo y no junta nada".
+  - Lu: "Estafadores".
+  - juanse: "dejen de usar IA".
+  - Di4B0liK4, comentario y respuesta: "te envían otro similar, no el mismo".
+  - Reclamo de producto a revisar: Di4B0liK4 dice que le llegó un guante distinto al del video.
