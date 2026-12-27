@@ -684,3 +684,6 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Si da entre 1,9 y 2,3, queda en $317.400 sin subir más.
     - Revisión el lunes a las 23:30 (tarea trig_01DPdLEoRbuYqhVerWtGXxwP).
   - Meta pasa a ~$437k por día: Madre $317,4k + ROAS $120k.
+- **27/12: el dueño comparte material de formación sobre escalado en Meta** (guardado en cerebro/formacion/escalado-en-meta-ads.md).
+  - Ideas clave: el motor son los creativos nuevos y las estructuras multiplican; testear de lunes a miércoles y duplicar ganadores de jueves a domingo; parte de la cuenta en puja manual (CostCap, BidCap, ROAS) y parte en automática; CostCap de 7 conjuntos con pujas escalonadas, revisada 4 veces por día y reseteada a la noche.
+  - Propuesta de adaptación pendiente del OK del dueño.
