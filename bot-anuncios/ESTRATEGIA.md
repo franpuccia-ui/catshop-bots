@@ -717,3 +717,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Siguiendo la regla del 22/12 (no subir con menos de 4 días estables): 2 días de prueba a $10k, 2 días más a $10k para confirmar y, si sigue con ROAS ≥ 2,3, +15% por día ($10k → $11,5k → $13,2k → $15,2k…).
     - Una sola suba por día. Si un día da menos de 1,9, no se sube y se espera.
     - Cada suba, con OK del dueño.
+  - **Corrección del dueño: en la ABO se sube desde el día 3.** Si después de los 2 días de prueba un conjunto es ganador (2 o más ventas, ROAS ≥ 2,3), +15% por día desde el día 3. Una suba por día y, si un día da menos de 1,9, no se sube. Excepción a la regla de 4 días, decidida por el dueño para esta ABO.
