@@ -713,3 +713,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - 1 venta: sigue si el ROAS es ≥ 1,9.
     - 2 o más ventas: ganador, pasa a la estructura de escala.
   - **Meta desde el 27/12: ~$487k por día** (Madre $317,4k + ROAS $120k + ABO $50k).
+  - **Si un conjunto de la ABO gana: escala vertical de a +15%** (pedido del dueño).
+    - Siguiendo la regla del 22/12 (no subir con menos de 4 días estables): 2 días de prueba a $10k, 2 días más a $10k para confirmar y, si sigue con ROAS ≥ 2,3, +15% por día ($10k → $11,5k → $13,2k → $15,2k…).
+    - Una sola suba por día. Si un día da menos de 1,9, no se sube y se espera.
+    - Cada suba, con OK del dueño.
