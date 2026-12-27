@@ -687,3 +687,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **27/12: el dueño comparte material de formación sobre escalado en Meta** (guardado en cerebro/formacion/escalado-en-meta-ads.md).
   - Ideas clave: el motor son los creativos nuevos y las estructuras multiplican; testear de lunes a miércoles y duplicar ganadores de jueves a domingo; parte de la cuenta en puja manual (CostCap, BidCap, ROAS) y parte en automática; CostCap de 7 conjuntos con pujas escalonadas, revisada 4 veces por día y reseteada a la noche.
   - Propuesta de adaptación pendiente del OK del dueño.
+- **27/12: idea del dueño (todavía no armar): ABO de "segunda oportunidad"** para anuncios que vendieron bien con poco presupuesto en la Madre.
+  - Candidatos (30 días): AD85 (ROAS 4,21), AD104 (3,78), amigoinvisible-01 (3,88), AD95 (3,78) y AD86 (5,18).
+  - **Formato del dueño:** 1 conjunto por anuncio, **$10.000 por día cada uno, 2 días** (~$20.000 por anuncio, el CPA de equilibrio). Total $50k por día, riesgo máximo ~$100k.
+  - **Decisión a los 2 días:**
+    - 0 ventas: se apaga.
+    - 1 venta (CPA ~$20k, en equilibrio): sigue solo si el ROAS es ≥ 1,9; si no, se apaga.
+    - 2 o más ventas: ganador, pasa a la estructura de escala.
