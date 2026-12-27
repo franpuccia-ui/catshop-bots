@@ -719,3 +719,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Cada suba, con OK del dueño.
   - **Corrección del dueño: en la ABO se sube desde el día 3.** Si después de los 2 días de prueba un conjunto es ganador (2 o más ventas, ROAS ≥ 2,3), +15% por día desde el día 3. Una suba por día y, si un día da menos de 1,9, no se sube. Excepción a la regla de 4 días, decidida por el dueño para esta ABO.
 - **27/12 00:00: la Madre quedó en $317.400** (+15%), aplicado y verificado en Meta. Regla para volver atrás: se revisa el lunes 28 a las 23:30.
+- **27/12 00:01: ROAS 2,1 – nuevos sube de $40.000 a $46.000** (+15%), por la regla aprobada: el sábado 26/12 cerró con ROAS 2,72 ($37k, 3 ventas). Verificado en Meta. Con esto, Meta queda en ~$493k por día.
