@@ -694,3 +694,22 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - 0 ventas: se apaga.
     - 1 venta (CPA ~$20k, en equilibrio): sigue solo si el ROAS es ≥ 1,9; si no, se apaga.
     - 2 o más ventas: ganador, pasa a la estructura de escala.
+- **26/12 noche: PUBLICADA la ABO "27/12 ABO Segunda oportunidad – Guante"** (120252885139840738), con OK del dueño. Arranca el 27/12 a las 00:00, **sin fecha de fin** (lo decide el dueño).
+  - 5 conjuntos a $10.000 por día cada uno ($50k en total), público amplio en Argentina, puja automática, optimización por compra.
+  - Conjuntos y anuncios:
+
+    | Conjunto | Anuncio |
+    |---|---|
+    | SO – AD85 (120252885140400738) | 120252885143070738 |
+    | SO – AD104 (…141580738) | …143210738 |
+    | SO – amigoinvisible-01 (…141620738) | …143350738 |
+    | SO – AD95 (…141650738) | …143410738 |
+    | SO – AD86 (…141680738) | …143570738 |
+
+  - Cada anuncio usa el creativo original (misma publicación, conserva los me gusta). A AD104 se le apagaron los "site links" a otros productos.
+  - En la Madre siguen igual.
+  - **Decisión con ~$20k por anuncio (lunes o martes a la noche):**
+    - 0 ventas: se apaga.
+    - 1 venta: sigue si el ROAS es ≥ 1,9.
+    - 2 o más ventas: ganador, pasa a la estructura de escala.
+  - **Meta desde el 27/12: ~$487k por día** (Madre $317,4k + ROAS $120k + ABO $50k).
