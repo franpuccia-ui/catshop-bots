@@ -110,3 +110,14 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 - Primer día en la campaña ROAS (19/12, parcial): el conjunto 2,1 hizo 3 ventas con $7.700. Los conjuntos 1,9 y 2,0 todavía no venden; el 2,0 tiene 6 carritos.
 - El dueño lo ve igual: "está increíble en métricas, la rompió".
 - **Siguiente paso:** reactivar la Fábrica cuando el dueño se siente a definir estilo, referencias y clips nuevos. La fórmula que funcionó es un meme sin voz, con 3 frases, primer plano de pelo real desde el segundo 0 y 13 segundos de duración.
+
+## 28/12/2026 — La Fábrica vuelve al guante (pedido del dueño)
+- El dueño quiere arrancar de nuevo con anuncios del guante. Primera tanda: **3 anuncios**.
+- El análisis de los 7 días y el pedido completo están en `guiones/pedido-2026-12-28-guante.md`:
+  - unboxing con la oferta primero (fórmula AD43);
+  - meme con pelo real (meme-03 con un arranque nuevo);
+  - "chau rollitos" (comparación con el rodillo adhesivo).
+- La conclusión principal: el texto del anuncio es el mismo en casi todos, así que **gana o pierde el video**.
+  - El primer cuadro tiene que ser pelo real en movimiento.
+  - Hay que mostrar el guante Cat Shop real.
+  - No hay que usar "estafa" como gancho.
