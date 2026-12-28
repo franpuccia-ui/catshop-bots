@@ -735,3 +735,12 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Los videos se bajaron del Higgsfield del dueño. Llevan el mismo texto, título, link y botón que AD100.
   - Todas las mejoras automáticas de Meta están apagadas, incluido el contenido relacionado (extensiones del sitio, productos del catálogo).
   - Verificado en Meta: los 3 están ACTIVE, en revisión, con inicio 29/12 00:00.
+- **28/12: contenedor TikTok +15% aprobado por el dueño:** de $30.000 a $34.500, se aplica el 29/12 a las 00:01 (tarea programada trig_01Ngsea7tFULzzd4u5z8nMbD).
+- **28/12: renovación de TikTok con ganadores de Meta que todavía no estaban en TikTok** (decisión del dueño: antes que los videos de la Fábrica).
+  - Elegidos por resultado en Meta (sep-dic):
+    - AD105: retorno 3,74 y el mejor gancho de la cuenta;
+    - AD51: retorno 3,04, 21 ventas;
+    - AD63: retorno 2,77, 16 ventas.
+  - De reserva para la tanda 4: AD60, AD99, AD95, AD86, AD71 y AD38.
+  - Conjunto "Históricos Meta (tanda 3) – Compras – $30k" (1885856674010161), anuncio 1885856707264545, con UTMs, sin mejoras automáticas e inicio 29/12 00:00.
+  - **Queda APAGADO hasta que el dueño confirme el presupuesto:** con este conjunto TikTok pasaría de $130k a ~$164,5k por día.
