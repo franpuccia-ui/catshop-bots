@@ -727,3 +727,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Pausados:** SO–AD85 ($19,2k, 0 ventas), SO–amigoinvisible ($19,2k, 0 ventas) y SO–AD86 ($21,1k, 1 venta, retorno 1,45).
   - **Siguen:** SO–AD104 ($22,3k, 2 ventas, retorno 3,28) y SO–AD95 ($20,3k, 2 ventas, retorno 4,82), a $10k cada uno.
   - No se suman conjuntos nuevos a la ABO. Los anuncios nuevos van a la Madre.
+- **28/12: la Fábrica entregó la tanda del 29/12 (aprobada por el dueño):** CS-20261229-creen-vs-realidad-01 (30 s, sin voz), CS-20261229-pelo-incrustado-01 (22 s, voz de Kiara) y CS-20261229-unboxing-oferta-01 (15 s, voz de Kiara). Los sube el dueño a la Madre. En cada reporte se miden contra las metas: gancho de 3 s ≥ 35%, CTR ≥ 1,6%, retención al 25% ≥ 20% y pago iniciado ≤ $7.000. Se juzgan con $16-20k.
