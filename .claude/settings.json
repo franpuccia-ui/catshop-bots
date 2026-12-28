@@ -7,6 +7,10 @@
       "Bash(git push origin main)",
       "Bash(git push -q origin main)",
       "Bash(git push -u origin main)",
+      "Bash(git push)",
+      "Bash(git push -q)",
+      "Bash(git status *)",
+      "Bash(git log *)",
       "mcp__TikTok_for_Business"
     ]
   }
