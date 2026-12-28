@@ -750,3 +750,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - ROAS 2.1: $50.000 → $57.500. Retorno del 26 al 28: 7,82 / 3,14 / 3,17.
   - ROAS 2.1 – nuevos: $46.000 → $52.900. Venía de subir el 27/12; 5 días seguidos con retorno ≥ 2,7 (hoy 4,43).
   - El único día flojo fue Navidad (25/12). Meta queda en ~$482k por día.
+- **28/12 noche: SO–AD86 se vuelve a prender a $10.000 a las 00:00** (OK del dueño). Lo pausé a las 17:35 con 1 venta, pero Meta le asignó otra venta tarde y queda con 2 ventas y retorno 4,42 en $21.100: según la regla es ganador. Aprendizaje: antes de pausar por la regla de los $20k, esperar a que cierre el día, porque Meta asigna ventas con atraso.
