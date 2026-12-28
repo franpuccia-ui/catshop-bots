@@ -114,9 +114,10 @@ Todavía no hay anuncios `CS-` en Meta (la tanda del 02/12 no se subió aún). L
 ## 28/12/2026 — La Fábrica vuelve al guante (pedido del dueño)
 - El dueño quiere arrancar de nuevo con anuncios del guante. Primera tanda: **3 anuncios**.
 - El análisis de los 7 días y el pedido completo están en `guiones/pedido-2026-12-28-guante.md`:
-  - unboxing con la oferta primero (fórmula AD43);
-  - meme con pelo real (meme-03 con un arranque nuevo);
-  - "chau rollitos" (comparación con el rodillo adhesivo).
+  - "lo que creen vs. lo que realmente vendemos" (formato AD100);
+  - "pelo incrustado" (el gancho de AD105, en corto);
+  - unboxing con la oferta primero (fórmula AD43).
+- El dueño no va a grabar tomas nuevas: la Fábrica trabaja con `clips/`, Pixabay y el material de proveedores que pase. Los videos de AD100, AD43 y AD105 están en `referencias-ganadores/`, solo como referencia.
 - La conclusión principal: el texto del anuncio es el mismo en casi todos, así que **gana o pierde el video**.
   - El primer cuadro tiene que ser pelo real en movimiento.
   - Hay que mostrar el guante Cat Shop real.

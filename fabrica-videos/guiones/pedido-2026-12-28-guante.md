@@ -1,7 +1,7 @@
 # Pedido del bot de anuncios → Fábrica: 3 anuncios del guante (28/12/2026)
 
 El dueño reactiva la Fábrica para el **guante** (vuelve del foco alfombra). Arrancamos con 3 anuncios para ver qué puede hacer.
-El dueño va a pasar referencias de edición y, si puede, clips en crudo.
+El dueño va a pasar referencias de edición y el material de proveedores que tenga. **No va a grabar tomas nuevas.**
 
 ## 1. Qué funcionó en los últimos 7 días (21-27/12)
 
@@ -62,7 +62,27 @@ El dueño va a pasar referencias de edición y, si puede, clips en crudo.
    → **Mostrar el guante Cat Shop real (el mismo que se envía, con su packaging), pelo de gato real y una persona real.** Nada que parezca IA.
 9. **No usar el gancho "es una estafa":** hoy hay comentarios reales que dicen "estafa", y el chiste se puede leer como confirmación.
 
-## 2. Pedido: 3 anuncios (nombres para Meta: `CS-20261229-<angulo>-01`)
+## 2. Los ganadores por dentro (el dueño pasó los videos el 28/12)
+Están en `fabrica-videos/referencias-ganadores/`: AD100, AD43 y AD105, comprimidos a 540p. **Son solo referencia:** se ven las marcas YOMI PET y PurePath, así que no se recortan ni se reutilizan.
+
+### AD100: el que más vende (37,8 s)
+- **0-9 s:** sillón azul oscuro **completamente cubierto de pelo blanco**. El guante ya pasa en movimiento desde el primer cuadro. Píldora violeta a media altura: **"La gente cree que lo que vendemos es… 🤢"**.
+- **9-38 s:** la píldora cambia a **"Lo que realmente vendemos 😊"**. Sigue **una sola demostración larga y continua** en el mismo sillón: pasadas, la tira de pelo que crece en el guante, la mano que la saca, el guante limpio y una vuelta más.
+- Sin voz, con música. Es una toma real, casera, sin producción.
+- **Por qué funciona:** juego de expectativa contra realidad, más pelo real exagerado y la satisfacción de ver toda la pasada sin cortes. Es el formato meme (como meme-03), pero con una demostración larga.
+
+### AD105: el que mejor frena (1:48)
+- **Ángulo explicativo, "pelo incrustado".** Voz femenina con subtítulos mini blancos: "cuanto más aspirás durante la época de caída de pelo, peor se pone todo… suena contradictorio, lo sé… esto pasa porque la aspiradora no saca el pelo incrustado en las fibras…".
+- **0-3 s:** contradicción en el texto ("cuanto más aspirás… peor") y una imagen rara: pelo en el piso iluminado con luz verde.
+- Después, muchos clips UGC distintos: escoba, aspiradora, lavarropas, alfombra, perro, la explicación de cómo funciona el guante ("funciona por fricción") y el cierre emocional ("ponerte en función de tu perro").
+- El 44% ve los primeros 3 segundos, pero casi nadie llega al final. **El gancho se copia; la duración no.**
+
+### AD43: el más eficiente (16,7 s)
+- Ver `ANALISIS-GANADORES.md`: unboxing UGC en el segundo 0, oferta y cuotas primero, urgencia y 3 llamados a la acción.
+
+## 3. Pedido: 3 anuncios (nombres para Meta: `CS-20261229-<angulo>-01`)
+
+**Condición del dueño (28/12): no va a grabar tomas nuevas.** La Fábrica trabaja con lo que ya hay: `clips/` (proveedor y UGC), Pixabay y el material de proveedores que pase el dueño. Voz: la del dueño solo si la manda. Si no, formatos sin voz con texto en pantalla. **Mostrar siempre el guante que vende Cat Shop**, que es el del proveedor.
 
 Metas para cada uno (las mido yo y las anoto en `RESULTADOS.md`):
 - gancho de 3 s ≥ 35%;
@@ -71,39 +91,39 @@ Metas para cada uno (las mido yo y las anoto en `RESULTADOS.md`):
 - pago iniciado ≤ $7.000.
 Se juzgan con $16-20k de gasto en la Madre.
 
-### Anuncio 1 — `CS-20261229-unboxing-oferta-01` (fórmula AD43 con guante propio)
-- **Objetivo:** el reemplazo eficiente de AD43, con material propio y sin marca ajena (AD43 tiene PurePath).
-- **0-2 s:** persona real (mano o cara) abriendo el **paquete Cat Shop** y sacando el guante. Cartel de oferta fijo arriba: **"3 cuotas sin interés"** (píldora, estilo de la marca).
-- **2-12 s:** 3 antes/después rápidos (sillón → ropa oscura → cama), cortes cada ~2 s. Cierra con la **tira de pelo saliendo del guante**.
-- **12-16 s:** guante lleno de pelo y superficie limpia, más llamado a la acción.
-- **Voz** (del dueño o UGC, rioplatense), corta: "llegó el guante… mirá lo que saca en una pasada… sillón, ropa, cama… 3 cuotas sin interés, entrá al link antes de que se termine".
-- **Duración:** 15-17 s. Subtítulos mini.
-- **Llamado a la acción 3 veces.** "Últimas unidades" solo si el dueño confirma que se puede decir.
+### Anuncio 1 — `CS-20261229-creen-vs-realidad-01` (formato AD100, el que más vende)
+- **0 s:** la superficie **más llena de pelo** que haya en el material, con el guante ya en movimiento. Candidatos:
+  - clip-001, jean negro con pelo blanco (0-6 s);
+  - clip-004, remera bordó (11-22 s);
+  - material nuevo del proveedor.
+- **Píldora** (estilo de la marca, no violeta):
+  - "lo que la gente cree que vendemos… 🤢" (0 s hasta que empieza a juntarse el pelo);
+  - después, "lo que realmente vendemos 😌".
+- **El cuerpo:** una demostración **larga y lo más continua posible** (cortes mínimos), hasta la tira de pelo saliendo de la mano y el guante limpio. Ese momento es lo que retiene.
+- Sin voz, con música bajita. **Duración 25-35 s.**
+- **Sirve para Meta y TikTok:** en TikTok gana la demostración larga.
 
-### Anuncio 2 — `CS-20261229-meme-pelo-real-01` (meme-03 mejorado, con material nuevo)
-- **Objetivo:** recuperar la receta que funcionó (meme corto, 3 frases, sin voz) con un arranque nuevo, sin repetir clip-002.
-- **0 s:** **pasada del guante en movimiento sobre algo lleno de pelo, con el gato a la vista** (sillón, cama o manta). Prohibido arrancar con una toma quieta.
-- **Frases (píldoras, en secuencia):** "mi gato: yo no largo pelo 😇" → "el sillón:" (se ve la tira de pelo saliendo) → "una pasada y chau ✨".
-- **Duración:** 12-14 s. Música bajita, sin voz.
-- **Pensado para Meta (la Madre).** En TikTok no lo subimos: allá el meme no retiene.
+### Anuncio 2 — `CS-20261229-pelo-incrustado-01` (el gancho de AD105, en corto)
+- **0-3 s:** frase contradictoria en píldora: **"cuanto más aspirás, peor se pone 🤯"**. Imagen: aspiradora, escoba o pelo en el piso (Pixabay). Si no hay, una alfombra llena de pelo.
+- **3-15 s:** la explicación en subtítulos mini, sin voz o con voz del dueño si la manda:
+  - "la aspiradora no saca el pelo incrustado en la tela";
+  - "este guante lo levanta con estática";
+  - después, la pasada y la tira de pelo (clip-002 alfombra o sillón, clip-004).
+- **15-20 s:** superficies rápidas (sillón, ropa, cama) y "3 cuotas sin interés". Placa final.
+- **Duración 18-22 s**, no 1:48.
 
-### Anuncio 3 — `CS-20261229-chau-rollitos-01` (comparación con un "enemigo", el ángulo de AD01 sin decir "estafa")
-- **Objetivo:** ángulo nuevo con un enemigo claro, el rodillo adhesivo o la cinta, que es lo que ya usa el cliente.
-- **0-3 s:** rodillo adhesivo gastando hojas sobre ropa con pelo (clip-002 13-14 s o toma nueva del dueño). Gancho en píldora: **"dejá de gastar rollitos"** 🙅.
-- **3-15 s:** el guante en la misma superficie, una pasada, tira de pelo. Después sillón y auto (lista corta, como en el texto del anuncio: sillones, ropa, mantas, auto).
-- **15-20 s:** **guante bajo la canilla** (clip-001 29,6-31,7 s): "se lava y lo usás para siempre, sin repuestos". Placa final.
-- **Voz** (del dueño o UGC): "¿seguís comprando rollitos? … este guante saca el pelo con estática … se lava y listo, no gastás más".
-- **Duración:** 18-22 s. Subtítulos mini.
-- **Sirve para Meta y TikTok:** tiene demostración larga, que es lo que retiene en TikTok.
+### Anuncio 3 — `CS-20261229-unboxing-oferta-01` (fórmula AD43 con material propio)
+- **0-2 s:** persona real con el guante. Candidatos:
+  - clip-005 (UGC chica mostrando el guante a cámara, 0-3 s, sin los textos quemados);
+  - clip-004 o 003 (guante presentado en la mano).
+  **Cartel de oferta fijo arriba: "3 cuotas sin interés".**
+- **2-12 s:** 3 antes/después rápidos (ropa → sillón → cama), cortes cada ~2 s, con la reacción de sorpresa de clip-005 (9-10 s) y la tira de pelo.
+- **12-16 s:** guante lleno de pelo y llamado a la acción. Texto en pantalla (o voz del dueño): "mirá lo que saca en una pasada… 3 cuotas sin interés… entrá al link".
+- **Duración 15-17 s.** Llamado a la acción 3 veces. "Últimas unidades" solo si el dueño confirma que se puede decir.
 
-## 3. Material que necesita la Fábrica del dueño (crudo, vertical, con el guante Cat Shop)
-1. **Unboxing:** mano o persona abriendo el paquete Cat Shop y sacando el guante. 2-3 tomas.
-2. **Pasadas en movimiento con mucho pelo real de gato y el gato a la vista:** sillón, cama, manta. Desde el primer cuadro con el pelo ya visible.
-3. **La tira de pelo saliendo del guante, de cerca.** Es el momento más satisfactorio y el que más se repite en los ganadores.
-4. **Asiento de auto** con pelo y una pasada. Lo mencionan todos los textos y casi no hay tomas.
-5. **Un rodillo adhesivo** usado sobre ropa con pelo, para el anuncio 3.
-6. **Voz en off** del dueño (audio de WhatsApp) para los anuncios 1 y 3, si no hay UGC.
-7. **Los archivos de AD100, AD105, ADMAC y AD43**, si los tiene, para que la Fábrica estudie qué hacen en los primeros 3 s. El bot de anuncios no puede bajar videos de Meta ni de TikTok.
+### De reserva (para la próxima tanda)
+- **"Chau rollitos":** clip-002 rodillo gastando hojas (13-14 s) contra el guante, y el guante bajo la canilla (clip-001 29,6-31,7 s): "se lava, sin repuestos".
+- **meme-03 con otro arranque:** "mi gato: yo no largo pelo 😇" → "el sillón:" → "una pasada y chau ✨". El primer cuadro tiene que ser pelo en movimiento.
 
 ## 4. Reglas que siguen valiendo
 - Solo material propio o del proveedor. **Mostrar el guante Cat Shop**, sin marcas ajenas.
