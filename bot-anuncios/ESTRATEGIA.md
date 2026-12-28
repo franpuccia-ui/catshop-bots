@@ -728,3 +728,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Siguen:** SO–AD104 ($22,3k, 2 ventas, retorno 3,28) y SO–AD95 ($20,3k, 2 ventas, retorno 4,82), a $10k cada uno.
   - No se suman conjuntos nuevos a la ABO. Los anuncios nuevos van a la Madre.
 - **28/12: la Fábrica entregó la tanda del 29/12 (aprobada por el dueño):** CS-20261229-creen-vs-realidad-01 (30 s, sin voz), CS-20261229-pelo-incrustado-01 (22 s, voz de Kiara) y CS-20261229-unboxing-oferta-01 (15 s, voz de Kiara). Los sube el dueño a la Madre. En cada reporte se miden contra las metas: gancho de 3 s ≥ 35%, CTR ≥ 1,6%, retención al 25% ≥ 20% y pago iniciado ≤ $7.000. Se juzgan con $16-20k.
+- **28/12 18:30: la tanda de la Fábrica del 29/12 quedó cargada en la Madre (ABIERTO), programada para el 29/12 a las 00:00** (pedido del dueño):
+  - CS-20261229-creen-vs-realidad-01 (anuncio 120252910687790738);
+  - CS-20261229-pelo-incrustado-01 (120252910688320738);
+  - CS-20261229-unboxing-oferta-01 (120252910688440738).
+  - Los videos se bajaron del Higgsfield del dueño. Llevan el mismo texto, título, link y botón que AD100.
+  - Todas las mejoras automáticas de Meta están apagadas, incluido el contenido relacionado (extensiones del sitio, productos del catálogo).
+  - Verificado en Meta: los 3 están ACTIVE, en revisión, con inicio 29/12 00:00.
