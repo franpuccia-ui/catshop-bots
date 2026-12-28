@@ -40,6 +40,8 @@ ESTILOS = {
     # 02/12: el dueño pidió subtítulos chicos, al centro un poco abajo, sin bloques. Estos son los preferidos.
     "mini": "Style: Txt,Poppins Medium,38,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0,0,1,1.2,1.5,5,70,70,0,1",
     "mini-inter": "Style: Txt,Inter Medium,38,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0,0,1,1.2,1.5,5,70,70,0,1",
+    # 28/12: estilo de la referencia del dueño: Montserrat SemiBold chica, 1-3 palabras, al 75% de la altura (y≈960)
+    "ref": "Style: Txt,Montserrat SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H78000000,&H8C000000,0,0,0,0,100,100,0,0,1,0.8,1.2,5,60,60,0,1",
     "mini-semibold": "Style: Txt,Poppins SemiBold,36,&H00FFFFFF,&H00FFFFFF,&H64000000,&H82000000,0,0,0,0,100,100,0.5,0,1,1.2,1.5,5,70,70,0,1",
 }
 GANCHOS = {

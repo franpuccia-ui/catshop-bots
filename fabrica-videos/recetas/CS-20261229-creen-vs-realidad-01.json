@@ -1,0 +1,50 @@
+{
+  "nombre": "CS-20261229-creen-vs-realidad-01",
+  "clips": [
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 12.0,
+      "hasta": 24.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 1.0,
+      "hasta": 6.5
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 26.0,
+      "hasta": 35.5
+    }
+  ],
+  "carteles": [
+    {
+      "texto": "lo que la gente cree\nque vendemos…",
+      "emoji": "🤢",
+      "desde": 0,
+      "hasta": 4.0,
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290,
+      "tipo": "gancho"
+    },
+    {
+      "texto": "lo que realmente vendemos",
+      "emoji": "😌",
+      "desde": 4.1,
+      "hasta": 27.0,
+      "estilo": "celeste",
+      "tam": 34,
+      "altura": 290,
+      "tipo": "gancho"
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-04-lofi-midnight-alexmorgan-568164.mp3",
+    "desde": 10,
+    "volumen": 0.6
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 27.0
+}
