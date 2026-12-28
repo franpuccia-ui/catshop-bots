@@ -743,4 +743,5 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - AD63: retorno 2,77, 16 ventas.
   - De reserva para la tanda 4: AD60, AD99, AD95, AD86, AD71 y AD38.
   - Conjunto "Históricos Meta (tanda 3) – Compras – $30k" (1885856674010161), anuncio 1885856707264545, con UTMs, sin mejoras automáticas e inicio 29/12 00:00.
-  - **Queda APAGADO hasta que el dueño confirme el presupuesto:** con este conjunto TikTok pasaría de $130k a ~$164,5k por día.
+  - **Prendido con OK del dueño (28/12):** "165.000 más o menos por día me lo puedo bancar". TikTok queda en ~$164,5k por día: guante $130k + contenedor $34,5k. Verificado: activo, en revisión, arranca el 29/12 00:00.
+  - **Tope nuevo de TikTok: ~$165k por día.** Para pasarlo, sigue haciendo falta el OK del dueño.
