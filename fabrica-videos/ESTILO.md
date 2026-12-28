@@ -58,3 +58,9 @@ Nada grotesco. Textos chicos y limpios, como un subtítulo de TikTok/Reels, no c
 - **Corrección 02/12 (después de ver la prueba):** arriba va **una sola cosa: o el gancho de texto o el cartel de oferta, nunca los dos**. El gancho de texto se hace **con el diseño de la píldora** (no texto suelto al centro, que se pierde), **un poco más grande que los subtítulos** (tam ~40) y con **un emoji pegado afuera de la píldora** (campo `emoji` de `cartel`). Queda fijo durante el video, como el sticker de sus ganadores.
 - **02/12:** la píldora va **más abajo, centrada en y≈290** (borde de arriba ~250 px, ~20 % de la altura) para que no la tape la interfaz de Historias en el celular.
 - **02/12 (desde el 3.er anuncio):** el gancho en píldora dura **solo los primeros 3 s** y se va con un fundido. Más prolijo y centrado: el **conjunto píldora + emoji** queda centrado en pantalla, el emoji derecho (sin inclinar), pegado al borde derecho y apenas montado. Un cartel de oferta (`"tipo": "oferta"`) sí puede quedar todo el video.
+
+## Estilo de edición de referencia (28/12/2026, video que pasó el dueño)
+- **Subtítulos como la referencia:** blancos, minúscula, **Montserrat SemiBold ~30 px** (en 720×1280), sin caja, con sombra suave apenas visible, **una sola línea de 1 a 3 palabras** que van cambiando al ritmo de la voz, **centrados en y≈960 (75% de la altura)**.
+- Edición muy simple: sin efectos, sin transiciones raras, sin textos de colores. "No jugársela con cosas random".
+- Fuente instalada en `fuentes/Montserrat-SemiBold.ttf` (OFL, sacada de @fontsource/montserrat).
+- Voz: la voz clonada "Kiara" del dueño en Higgsfield (pendiente de ubicar en la cuenta).
