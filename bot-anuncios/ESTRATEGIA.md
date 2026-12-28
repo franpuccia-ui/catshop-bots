@@ -745,3 +745,8 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Conjunto "Históricos Meta (tanda 3) – Compras – $30k" (1885856674010161), anuncio 1885856707264545, con UTMs, sin mejoras automáticas e inicio 29/12 00:00.
   - **Prendido con OK del dueño (28/12):** "165.000 más o menos por día me lo puedo bancar". TikTok queda en ~$164,5k por día: guante $130k + contenedor $34,5k. Verificado: activo, en revisión, arranca el 29/12 00:00.
   - **Tope nuevo de TikTok: ~$165k por día.** Para pasarlo, sigue haciendo falta el OK del dueño.
+- **28/12: suba del 15% en los 3 conjuntos activos de Maximizar ROAS** (pedido del dueño: "los tres conjuntos están volando"). Se aplica el 29/12 a las 00:02 (borradores cargados, tarea trig_01Q7mwhWtnmDeKJTkb3vNyxy):
+  - ROAS 2.0: $30.000 → $34.500. Retorno del 26 al 28: 3,27 / 4,56 / 8,25 (hoy parcial). 7 días ≈ 4,0.
+  - ROAS 2.1: $50.000 → $57.500. Retorno del 26 al 28: 7,82 / 3,14 / 3,17.
+  - ROAS 2.1 – nuevos: $46.000 → $52.900. Venía de subir el 27/12; 5 días seguidos con retorno ≥ 2,7 (hoy 4,43).
+  - El único día flojo fue Navidad (25/12). Meta queda en ~$482k por día.
