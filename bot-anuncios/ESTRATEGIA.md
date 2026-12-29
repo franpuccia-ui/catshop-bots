@@ -770,4 +770,11 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **29/12: nuevo equilibrio del guante (bot de finanzas):** el proveedor subió el guante de $2.975 a $3.290 desde el 29/12 a las 10:52.
   - **Retorno de equilibrio ~2,0** (antes 1,9) y **costo por venta de equilibrio ~$20.500** (antes ~$20.800). Ya actualizado en config.json (roas_equilibrio 1,98).
   - Margen neto según el retorno: 2,0 → ~1% · 2,3 → ~7% · 2,5 → ~11% · 3,0 → ~18%.
-  - **Las reglas de apagado siguen con 1,9 hasta que el dueño apruebe pasarlas a 2,0.**
+  - **Aprobado por el dueño (29/12): las reglas pasan de 1,9 a 2,0.** Desde hoy:
+    - se apaga un anuncio con retorno de 7 días < 2,0, o con ≥ $20k gastados sin ventas;
+    - un anuncio con costo por venta > $20.500 se mantiene si su retorno es ≥ 2,0;
+    - en la ABO, 1 venta sigue si el retorno es ≥ 2,0;
+    - después de una suba (Madre, ROAS), se vuelve atrás si 2 días juntos dan < 2,0;
+    - no se sube después de un día < 2,0;
+    - en TikTok vale el mismo corte, medido con las ventas de la tienda.
+    - Escalar sigue igual: retorno ≥ 2,3.
