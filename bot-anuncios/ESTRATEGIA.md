@@ -760,3 +760,9 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Escalones:** $317.400 → $365.000 → $419.800 → $482.700.
   - **Próxima posible:** miércoles 30/12 a las 00:00 (a $365.000), si lunes 28 + martes 29 dan ≥ 2,3.
 - **28/12 23:30: chequeo de la Madre (regla de la suba).** Domingo 27 + lunes 28: $695.400 de gasto, 41 ventas, **retorno 2,28** (27: 2,24 · 28: 2,32). Cae entre 1,9 y 2,3: **la Madre se queda en $317.400**, sin volver atrás y sin subir. No hay borrador de la Madre para publicar a las 00:00.
+- **29/12 00:00: publicado y verificado en Meta:**
+  - ROAS 2.0: $34.500. ROAS 2.1: $57.500. ROAS 2.1 – nuevos: $52.900. Los tres activos.
+  - SO–AD86 activo de nuevo, a $10.000, con su anuncio activo.
+  - La Madre sigue en $317.400, sin borrador.
+  - Los 3 anuncios de la Fábrica (CS-20261229-…) figuran ACTIVE en la Madre.
+  - Meta queda en ~$492k por día: Madre $317,4k + ROAS $144,9k + ABO $30k.
