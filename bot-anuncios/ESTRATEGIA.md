@@ -767,3 +767,7 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Los 3 anuncios de la Fábrica (CS-20261229-…) figuran ACTIVE en la Madre.
   - Meta queda en ~$492k por día: Madre $317,4k + ROAS $144,9k + ABO $30k.
 - **29/12 00:01: contenedor TikTok en $34.500** (+15%), aplicado y verificado. La tanda 3 de históricos está activa pero todavía en revisión de TikTok: arranca cuando la aprueben.
+- **29/12: nuevo equilibrio del guante (bot de finanzas):** el proveedor subió el guante de $2.975 a $3.290 desde el 29/12 a las 10:52.
+  - **Retorno de equilibrio ~2,0** (antes 1,9) y **costo por venta de equilibrio ~$20.500** (antes ~$20.800). Ya actualizado en config.json (roas_equilibrio 1,98).
+  - Margen neto según el retorno: 2,0 → ~1% · 2,3 → ~7% · 2,5 → ~11% · 3,0 → ~18%.
+  - **Las reglas de apagado siguen con 1,9 hasta que el dueño apruebe pasarlas a 2,0.**
