@@ -759,3 +759,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - **Volver atrás:** si después de una suba los 2 días siguientes dan menos de 1,9 juntos, se vuelve al monto anterior a las 00:00.
   - **Escalones:** $317.400 → $365.000 → $419.800 → $482.700.
   - **Próxima posible:** miércoles 30/12 a las 00:00 (a $365.000), si lunes 28 + martes 29 dan ≥ 2,3.
+- **28/12 23:30: chequeo de la Madre (regla de la suba).** Domingo 27 + lunes 28: $695.400 de gasto, 41 ventas, **retorno 2,28** (27: 2,24 · 28: 2,32). Cae entre 1,9 y 2,3: **la Madre se queda en $317.400**, sin volver atrás y sin subir. No hay borrador de la Madre para publicar a las 00:00.
