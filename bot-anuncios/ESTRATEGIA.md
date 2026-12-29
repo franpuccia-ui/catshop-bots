@@ -778,3 +778,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - no se sube después de un día < 2,0;
     - en TikTok vale el mismo corte, medido con las ventas de la tienda.
     - Escalar sigue igual: retorno ≥ 2,3.
+- **29/12 12:10: TikTok frenado desde las ~00:57** (aviso del bot de finanzas). Gastó $6.134 en la primera hora y después $0. Todos los conjuntos y las 2 campañas figuran en BUDGET_EXCEED, aunque las campañas tienen presupuesto ilimitado; la cuenta está habilitada y el saldo informado es 0. Probable tope de gasto de la cuenta o problema de pago. Lo tiene que revisar el dueño en Ads Manager → Pagos (el bot no toca pagos).
