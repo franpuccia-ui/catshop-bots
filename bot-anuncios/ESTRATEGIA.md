@@ -752,3 +752,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - El único día flojo fue Navidad (25/12). Meta queda en ~$482k por día.
 - **28/12 noche: SO–AD86 se vuelve a prender a $10.000 a las 00:00** (OK del dueño). Lo pausé a las 17:35 con 1 venta, pero Meta le asignó otra venta tarde y queda con 2 ventas y retorno 4,42 en $21.100: según la regla es ganador. Aprendizaje: antes de pausar por la regla de los $20k, esperar a que cierre el día, porque Meta asigna ventas con atraso.
 - **28/12 noche: Oct-Nov en TikTok queda en $40.000 un día más** (decisión del dueño). Dio 2,10 el 27 y 0,82 el 28 (con $35.800 a las 21:55). Si el 29/12 vuelve a dar menos de 1,9, en el reporte de la noche se propone bajarlo a $30.000. No se apaga: en 7 días tiene retorno ~3.
+- **28/12: regla para escalar la Madre a medida que la Fábrica le suma anuncios ganadores** (pedido del dueño):
+  - **Cuándo:** si los últimos 2 días juntos dan retorno ≥ 2,3 y ninguno de esos días dio menos de 1,9, se propone **+15%** en el reporte de la noche.
+  - **Cada cuánto:** una suba cada 2 días como máximo.
+  - **OK:** **el dueño lo aprueba cada vez** ("pedime el ok cada vez"). Con su OK, sale a las 00:00.
+  - **Volver atrás:** si después de una suba los 2 días siguientes dan menos de 1,9 juntos, se vuelve al monto anterior a las 00:00.
+  - **Escalones:** $317.400 → $365.000 → $419.800 → $482.700.
+  - **Próxima posible:** miércoles 30/12 a las 00:00 (a $365.000), si lunes 28 + martes 29 dan ≥ 2,3.
