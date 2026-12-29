@@ -73,7 +73,7 @@ def f(x):
 
 
 def costo_producto(nombre, fecha=None):
-    """Costo unitario del producto. Si tiene "cambios" [{desde: AAAA-MM-DD, costo}], usa el vigente en `fecha`."""
+    """Costo unitario del producto. Si tiene "cambios" [{desde: AAAA-MM-DD o AAAA-MM-DDTHH:MM (hora argentina), costo}], usa el vigente en `fecha`."""
     n = nombre.lower()
     for clave, c in COSTOS["productos"].items():
         if clave in n:
@@ -113,7 +113,9 @@ def analizar(orders):
     tot = collections.defaultdict(float)
     envio_gratis = 0
     for o in validos:
-        dia = datetime.fromisoformat(o["created_at"].replace("+0000", "+00:00")).astimezone(ART).date().isoformat()
+        local = datetime.fromisoformat(o["created_at"].replace("+0000", "+00:00")).astimezone(ART)
+        dia = local.date().isoformat()
+        momento = local.strftime("%Y-%m-%dT%H:%M")  # para cambios de costo con hora (ej. "2026-12-29T10:52")
         sub, desc, total = f(o["subtotal"]), f(o["discount"]), f(o["total"])
         env_cli, env_owner = f(o.get("shipping_cost_customer")), f(o.get("shipping_cost_owner"))
         pct, metodo, cuotas = comision(o)
@@ -124,7 +126,7 @@ def analizar(orders):
         for p in o.get("products", []):
             q = int(p.get("quantity") or 1)
             unidades += q
-            c, clave = costo_producto(p.get("name", ""), dia)
+            c, clave = costo_producto(p.get("name", ""), momento)
             if c is None:
                 sin_costo[p.get("name", "?")[:50]] += q
                 c, clave = 0, "otro"

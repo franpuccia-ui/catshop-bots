@@ -3,7 +3,14 @@
   "productos": {
     "guante": {
       "costo": 2975,
-      "nombre": "Guante Quitapelos CatShop"
+      "nombre": "Guante Quitapelos CatShop",
+      "cambios": [
+        {
+          "desde": "2026-12-29T10:52",
+          "costo": 3290,
+          "nota": "aumento del proveedor, avisado por el dueño el 29/12"
+        }
+      ]
     },
     "cepillo": {
       "costo": 2700,
