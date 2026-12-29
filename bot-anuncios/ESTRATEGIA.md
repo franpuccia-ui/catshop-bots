@@ -780,3 +780,11 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Escalar sigue igual: retorno ≥ 2,3.
 - **29/12 12:10: TikTok frenado desde las ~00:57** (aviso del bot de finanzas). Gastó $6.134 en la primera hora y después $0. Todos los conjuntos y las 2 campañas figuran en BUDGET_EXCEED, aunque las campañas tienen presupuesto ilimitado; la cuenta está habilitada y el saldo informado es 0. Probable tope de gasto de la cuenta o problema de pago. Lo tiene que revisar el dueño en Ads Manager → Pagos (el bot no toca pagos).
 - **29/12 17:35: comentarios de TikTok, 2 ocultos.** rosario ("lo tengo y no es así") y marisaromanutti2 ("son insistentes para estafar", ahora en los videos de la tanda 3). marisaromanutti2 sigue comentando en cada anuncio nuevo: el dueño tiene que resolver su pedido.
+- **29/12 noche: decisiones del dueño sobre el reporte:**
+  1. **ABO "27/12 Segunda oportunidad" cortada en el momento** ("no sirve"): campaña 120252885139840738 PAUSADA y verificada. No se arman más ABO de testeo.
+  2. **Maximizar ROAS no se baja:** ROAS 2.1 – nuevos sigue en $52.900, aunque el 29/12 dio 0,75.
+  3. **TikTok, Oct-Nov: de $40.000 a $30.000 el 30/12 a las 00:00** (dio 0,92 y 1,20).
+  4. **creen-vs-realidad sigue un día más.** Regla nueva: los anuncios nuevos tienen 2 días antes de juzgarse, porque Meta puede no haber encontrado el público el primer día.
+  5. **Se apaga CS-20261204-arrepentido-01 el 30/12 a las 00:00** ($15.800 en 5 días, 0 ventas).
+  6. **AD69 tiene un día más:** si el 30/12 no vende, se apaga el 31/12 a las 00:00.
+  - Tarea de las 00:00: trig del send_later "00:00: pausar arrepentido-01 y Oct-Nov a 30k".
