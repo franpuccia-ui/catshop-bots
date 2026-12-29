@@ -766,3 +766,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - La Madre sigue en $317.400, sin borrador.
   - Los 3 anuncios de la Fábrica (CS-20261229-…) figuran ACTIVE en la Madre.
   - Meta queda en ~$492k por día: Madre $317,4k + ROAS $144,9k + ABO $30k.
+- **29/12 00:01: contenedor TikTok en $34.500** (+15%), aplicado y verificado. La tanda 3 de históricos está activa pero todavía en revisión de TikTok: arranca cuando la aprueben.
