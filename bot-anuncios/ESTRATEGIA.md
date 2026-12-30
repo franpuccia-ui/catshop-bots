@@ -789,3 +789,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   6. **AD69 tiene un día más:** si el 30/12 no vende, se apaga el 31/12 a las 00:00.
   - Tarea de las 00:00: trig del send_later "00:00: pausar arrepentido-01 y Oct-Nov a 30k".
 - **29/12 noche: 3 comentarios de TikTok ocultos** (pedido del dueño): Michelle Nicole ("compré 2 y no llegó el del video", tanda 3), Lu ("Estafadores", tanda 1) y Marita Fernandez ("no sirve, no saca nada", tanda 1). Michelle Nicole es clienta real: lo resuelve el dueño.
+- **30/12 00:00: aplicado y verificado:** CS-20261204-arrepentido-01 PAUSADO en la Madre y Oct-Nov en TikTok a $30.000. Todos los conjuntos de TikTok activos (guante $120k: Oct-Nov $30k + tandas 1, 2 y 3 a $30k; contenedor $34,5k).
