@@ -791,9 +791,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
 - **29/12 noche: 3 comentarios de TikTok ocultos** (pedido del dueño): Michelle Nicole ("compré 2 y no llegó el del video", tanda 3), Lu ("Estafadores", tanda 1) y Marita Fernandez ("no sirve, no saca nada", tanda 1). Michelle Nicole es clienta real: lo resuelve el dueño.
 - **30/12 00:00: aplicado y verificado:** CS-20261204-arrepentido-01 PAUSADO en la Madre y Oct-Nov en TikTok a $30.000. Todos los conjuntos de TikTok activos (guante $120k: Oct-Nov $30k + tandas 1, 2 y 3 a $30k; contenedor $34,5k).
 - **30/12 17:35: comentarios de TikTok, 1 oculto.** Joni.Villacorta respondió "No" a la pregunta "¿llega el mismo modelo del video?" (tanda 3). La pregunta de Di4B0liK4 queda visible, para que el dueño la responda.
-- **30/12: decisiones del dueño (se aplican el 31/12 a las 00:00):**
+- **30/12 ~19:00: decisiones del dueño, aplicadas EN EL MOMENTO** ("hacé todo ahora, no esperes a las 12"):
   - Se apaga **CS-20261229-creen-vs-realidad-01**: en 2 días gastó $161.400 con 3 ventas, retorno 0,72.
   - Se apaga **todo el conjunto ROAS 2.1 – nuevos** (solo tenía AD103, que dio 0,75 y 0,71). Maximizar ROAS queda en ROAS 2.0 ($34.500) + ROAS 2.1 ($57.500).
   - Se apaga **AD69**: era la regla del 29/12 y el 30/12 tampoco vendió.
-  - Quedaron sin respuesta, y por eso no se hacen: sumar AD01/AD43 a ROAS 2.1 – nuevos (ya no aplica, porque se apaga) y pausar meme-06 y AD85 en la Madre.
+  - meme-06 y AD85 siguen unos días más en la Madre (decisión del dueño).
+  - Los 3 están verificados como PAUSED. Se borró la tarea de las 00:00.
   - Meta pasa a ~$409k por día: Madre $317,4k + ROAS $92k.
