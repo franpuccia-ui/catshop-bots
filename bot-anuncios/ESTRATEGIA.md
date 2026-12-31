@@ -863,7 +863,7 @@ El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de 
 | **≥ 2,8** | **+30%** de presupuesto |
 | **2,4 – 2,8** | **+20%** |
 | 2,1 – 2,4 | Mantener |
-| < equilibrio (~1,94) dos días seguidos | Bajar 20-30% (o apagar si es una tanda de prueba) |
+| < equilibrio (1,97) dos días seguidos | Bajar 20-30% (o apagar si es una tanda de prueba) |
 
 - **Equilibrio** = ticket cobrado ÷ ganancia bruta por pedido (al 31/12/2026: $40.400 ÷ $20.800 ≈ 1,94). Recalcularlo cada semana con `cerebro/tiendanube.py` y actualizar `config.json`.
 - **Freno de mano:** si durante **3 días seguidos sube el gasto total pero no sube la ganancia neta del día** (la del bot de finanzas, `bot-finanzas/historial.md`), frenar la escala aunque los conjuntos se vean bien, y avisarle al dueño.
@@ -881,3 +881,4 @@ El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de 
 - Madre (ABIERTO) mismo período: ROAS 2,58, venta $15.500; últimos 3 días 2,17.
 - **Validados**: 3 semanas, +60 compras cada uno, siempre por encima del equilibrio y mejor que la Madre. Son los más seguros para escalar porque el piso de ROAS frena el gasto si no hay ventas a ese retorno.
 - Al escalar: subir presupuesto según la escalera. Si no gastan más aunque tengan presupuesto, es el piso el que frena: alimentarlos con creativos ganadores nuevos o probar un duplicado con piso 1,9-2,0 (con OK del dueño).
+- **31/12: el dueño confirma el equilibrio del guante en 1,97, no 1,94.** Vale para la escalera y para todo cálculo de equilibrio.
