@@ -30,3 +30,14 @@ El dueño está pidiendo cotizaciones a emprendimientos argentinos.
 
 ## Test
 - 10-20 unidades de un artesano → landing (misma estructura que el guante) → 3-5 videos con la muestra → test con corte si un anuncio gasta ~$25.000 sin vender; éxito: costo por venta ≤ $15.000 con 5+ ventas.
+
+## Corrección 31/12: comisión real por medio de pago (indicación del dueño: hay 3 cuotas sin interés)
+Mezcla real de pagos (Tiendanube, 30 días): 3 cuotas 36,5% (12,6%) · transferencia 30,3% (11,5% con el 10% off) · billetera 17,1% · 1 cuota 11,6% (7,3%) · resto. **Comisión promedio ≈ 10,7%** (no 9%). Peor caso, todos en 3 cuotas: 12,6%.
+
+| Costo del canasto | CPA equilibrio (mezcla real) | ROAS equilibrio | Peor caso (todo 3 cuotas) |
+|---|---|---|---|
+| $10.000 | ~$24.700 | 2,03 | ~$23.700 · 2,11 |
+| **$12.500** | **~$22.200** | **2,26** | ~$21.200 · 2,36 |
+| **$15.000** | **~$19.700** | **2,54** | ~$18.700 · 2,67 |
+| $18.000 | ~$16.700 | 3,0 | ~$15.700 · 3,19 |
+Pack de 2 ($84.990): ~$36.900 (2,30) con costo $12.500 · ~$31.900 (2,66) con $15.000.
