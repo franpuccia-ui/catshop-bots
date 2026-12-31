@@ -11,6 +11,8 @@
 | 02/12/2026 | Sticks de Matatabi | 7 (upsell) | propuesto como upsell | [ficha](fichas/2026-12-02-sticks-matatabi.md) | Idea del dueño (Mascotillas lo vende bien). Ojo con SENASA si se importa |
 | 02/12/2026 | Rascador Interactivo 3 en 1 | 6 | en catálogo ($29.900) — guardar | [ficha](fichas/2026-12-02-rascador-interactivo-3en1.md) | 1 venta en 180 días, sin anuncios. ML ~$13-14k. Testear solo si el costo puesto es ≤ ~$8.000 |
 
+| 31/12/2026 | Relevamiento +50 anuncios (gatos) | — | propuesto | [ficha](fichas/2026-12-31-gatos-50-anuncios.md) | Canasto tejido ~1.270 anuncios (crece) · Beskia rascador ~395 (×6) · Cattasaurus cueva ~1.040 · KittySpout fuente ~3.140 |
+
 Ventas reales de 180 días (al 02/12/2026, 4.818 pedidos): guante 3.852 · contenedor plegable ~1.028 (779 solo, **ya se vendió como producto principal**) · cepillo ~506 · pelota inteligente 193 · huellitas 67 · alfombra piedritas 51 · rascador inteligente 48 · dona 17 · cama cueva 7 · rascador 3 en 1: 1.
 
 Estados: propuesto → elegido → en test → validado / descartado.
