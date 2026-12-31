@@ -807,3 +807,12 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - Propuesta al dueño: apagar la tanda 3.
 - **31/12: tanda 3 de TikTok APAGADA** (OK del dueño): en la tienda dio 0,58 en 2 días. El guante en TikTok queda en $90.000 por día (Oct-Nov + tandas 1 y 2) y el contenedor en $34.500. La tanda 2 se revisa el 2/1 con las ventas de la tienda.
 - **31/12: la Fábrica entregó la tanda del 02/01 (aprobada por el dueño):** CS-20270102-unboxing-cuotas-01 (15 s, sin voz), no-compres-aspiradora-01 (21 s), vs-rodillo-01 (14 s) y unboxing-tira-01 (12 s). Los tres últimos llevan voz "Daniela" (Piper es_AR, libre). Le pedí los archivos a la Fábrica para subirlos a la Madre el 02/01 a las 00:00, si el dueño lo confirma.
+- **31/12: tanda del 02/01 subida a la Madre (ABIERTO) con COPYS NUEVOS** (pedido del dueño: "vamos a testear nuevos copys").
+  - Programados para el **02/01 a las 00:00**. Publicados y en revisión de Meta. Presupuesto de la Madre sin tocar ($317.400).
+  - Título, descripción, botón y link: los mismos que AD100. Todas las mejoras automáticas apagadas. **Cambia solo el texto principal**, uno por video:
+    - **C1 · unboxing-cuotas-01** (anuncio 120252960374150738): lista de beneficios: cuotas, despacho 48 h, garantía 60 días, +6.000 ventas.
+    - **C2 · no-compres-aspiradora-01** (120252960376110738): gancho "no lo compres si te gusta pasar la aspiradora", superficies, sin repuestos.
+    - **C3 · vs-rodillo-01** (120252960377930738): comparación con el rodillo y cierre con la garantía de 60 días.
+    - **C4 · unboxing-tira-01** (120252960379080738): "mirá todo lo que sacó de UNA pasada" y prueba social.
+  - Los copys son cortos y directos; el de AD100 es un testimonio largo. Se juzgan con la regla de los 2 días (03/01 a la noche).
+  - Cómo se lee el test: video y copy cambian juntos, así que es una señal, no una prueba limpia. Si un copy anda, se prueba sobre un video ganador viejo (AD01/AD43).
