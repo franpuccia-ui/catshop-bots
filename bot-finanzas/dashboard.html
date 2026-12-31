@@ -105,7 +105,7 @@
     <div class="cs-card" id="kpi-roas">
       <h2>Retorno real</h2>
       <div class="cs-big dash-skeleton" data-draw="k-roas" data-source="periodo" data-field="retorno" data-where="periodo=actual">—</div>
-      <div class="cs-sub">facturación ÷ publicidad · <span data-draw="c-label">—</span> <span data-draw="a-roas" data-source="periodo" data-field="retorno" data-where="periodo=anterior">—</span></div>
+      <div class="cs-sub">facturación de la tienda ÷ publicidad · <span data-draw="c-label">—</span> <span data-draw="a-roas" data-source="periodo" data-field="retorno" data-where="periodo=anterior">—</span></div>
     </div>
   </section>
 
@@ -117,7 +117,7 @@
         <tbody data-draw="canales"></tbody>
       </table>
     </div>
-    <p class="cs-nota">El canal sale del link por el que entró el cliente a la tienda: con marca de TikTok va a TikTok Ads, con marca de Facebook o Instagram va a Meta Ads, y el resto (directo, link de la bio, Google) a "Directo y otros". <b>Mercado Libre todavía no está conectado:</b> sus ventas no entran en este dashboard.</p>
+    <p class="cs-nota">El canal sale del link por el que entró el cliente a la tienda: con marca de TikTok va a TikTok Ads, con marca de Facebook o Instagram va a Meta Ads, y el resto (directo, link de la bio, Google) a "Directo y otros". Mercado Libre trae sus ventas pagas directo de tu cuenta de ML; su publicidad (si la hay) todavía no se cuenta.</p>
   </section>
 
   <section class="cs-charts">
@@ -145,8 +145,8 @@
 
   <details>
     <summary>Cómo se calcula y qué falta</summary>
-    <p>Ganancia neta = ventas de productos (sin envío) − mercadería − comisiones de Pago Nube − envío gratis − Meta − TikTok − costos fijos del día (plan de Tiendanube, monotributo y contadora ÷ 30). Retorno real = facturación de Tiendanube ÷ publicidad total. El packaging no se calcula.</p>
-    <p>Todavía no incluye: apps de Tiendanube, impuesto al cheque, impuestos de la factura de TikTok, reenvíos y cambios, y Mercado Libre. Por eso la ganancia real es algo menor.</p>
+    <p>Ganancia neta = ventas de productos (sin envío) − mercadería − comisiones de Pago Nube − envío gratis − Meta − TikTok − costos fijos del día (plan de Tiendanube, monotributo y contadora ÷ 30). Mercado Libre suma su ganancia bruta: venta − comisión de ML (cargo por venta, cuotas incluidas) − envío a tu cargo − mercadería. Pedidos, facturación y ticket incluyen Mercado Libre. Retorno real = facturación de la tienda (sin Mercado Libre) ÷ publicidad total. El packaging no se calcula.</p>
+    <p>Todavía no incluye: apps de Tiendanube, impuesto al cheque, impuestos de la factura de TikTok, reenvíos y cambios, retenciones de impuestos de Mercado Libre/Mercado Pago y publicidad dentro de Mercado Libre. Por eso la ganancia real es algo menor.</p>
   </details>
 
   <section class="cs-card cs-op" id="opinion" data-embeddable data-source="opiniones">
@@ -214,9 +214,9 @@
       const suma = (nombre, x, y) => {
         const r = dias.filter((f) => f.fecha >= x && f.fecha <= y);
         const t = {periodo: nombre, desde: x, hasta: y, dias: r.length};
-        for (const k of ['pedidos', 'facturacion', 'ventas_netas', 'ganancia_bruta', 'meta', 'tiktok', 'publicidad', 'fijos', 'ganancia_neta']) t[k] = r.reduce((s, f) => s + (Number(f[k]) || 0), 0);
+        for (const k of ['pedidos', 'facturacion', 'ventas_netas', 'ganancia_bruta', 'meta', 'tiktok', 'publicidad', 'fijos', 'ganancia_neta', 'tienda_facturacion', 'ml_pedidos', 'ml_facturacion', 'ml_ganancia_bruta']) t[k] = r.reduce((s, f) => s + (Number(f[k] ?? (k === 'tienda_facturacion' ? f.facturacion : 0)) || 0), 0);
         t.margen_pct = t.ventas_netas ? Math.round(t.ganancia_neta / t.ventas_netas * 1000) / 10 : 0;
-        t.retorno = t.publicidad ? Math.round(t.facturacion / t.publicidad * 100) / 100 : 0;
+        t.retorno = t.publicidad ? Math.round(t.tienda_facturacion / t.publicidad * 100) / 100 : 0;
         t.ticket = t.pedidos ? Math.round(t.facturacion / t.pedidos) : 0;
         return t;
       };
@@ -226,7 +226,7 @@
 
   dash.calc('canales', {
     title: 'Ventas por canal en el período',
-    description: 'Pedidos y facturación de Tiendanube según el link de entrada (Meta, TikTok, directo y otros), con el gasto de cada plataforma.',
+    description: 'Pedidos y facturación de Tiendanube según el link de entrada (Meta, TikTok, directo y otros), con el gasto de cada plataforma, más las ventas de Mercado Libre.',
     inputs: ['dias'],
     fn: (dias) => {
       const hoy = (dias.find((r) => r.es_hoy) || dias[dias.length - 1] || {}).fecha;
@@ -235,7 +235,7 @@
       const r = dias.filter((f) => f.fecha >= d && f.fecha <= h);
       const sum = (k) => r.reduce((s, f) => s + (Number(f[k]) || 0), 0);
       const total = sum('facturacion');
-      return [['meta', 'Meta Ads', 'meta'], ['tiktok', 'TikTok Ads', 'tiktok'], ['otros', 'Directo y otros', null]].map(([k, nombre, gasto]) => {
+      return [['meta', 'Meta Ads', 'meta'], ['tiktok', 'TikTok Ads', 'tiktok'], ['otros', 'Directo y otros', null], ['ml', 'Mercado Libre', null]].map(([k, nombre, gasto]) => {
         const p = sum(k + '_pedidos'), f = sum(k + '_facturacion'), g = gasto ? sum(gasto) : 0;
         return {canal: nombre, pedidos: p, facturacion: f, participacion: total ? Math.round(f / total * 1000) / 10 : 0, ticket: p ? Math.round(f / p) : 0, publicidad: g, retorno: g ? Math.round(f / g * 100) / 100 : null};
       });
@@ -377,7 +377,6 @@
     if (!r) return;
     const add = (vals, key, cls) => { const tr = document.createElement('tr'); if (key) tr.dataset.key = key; vals.forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.appendChild(td); }); if (cls) tr.className = cls; tb.appendChild(tr); };
     r.forEach((c) => add([c.canal, c.pedidos, $(c.facturacion), c.participacion.toLocaleString('es-AR') + '%', c.pedidos ? $(c.ticket) : '—', c.publicidad ? $(c.publicidad) : '—', c.retorno == null ? '—' : c.retorno.toLocaleString('es-AR')], c.canal));
-    add(['Mercado Libre', '—', 'sin conectar', '—', '—', '—', '—'], null, 'cs-ml');
   });
 
   dash.draw('filas', (tb) => {

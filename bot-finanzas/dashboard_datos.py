@@ -6,7 +6,8 @@ Genera dos archivos JSON {rows, meta} para el dashboard:
                pedidos, facturación, ventas netas, ganancia bruta, Meta, TikTok, fijos, ganancia neta.
   horas.json → pedidos y facturación acumulados hora por hora, hoy vs. ayer.
 
-Fuentes: pedidos pagos de Tiendanube (cerebro/tiendanube.py), gasto de Meta (Graph API, por día),
+Fuentes: pedidos pagos de Tiendanube (cerebro/tiendanube.py), ventas pagas de Mercado Libre (bot-finanzas/ml.py,
+si hay credenciales en .privado/; si ML renueva el acceso imprime "ML: RENOVADO" y hay que subir el token a la base privada), gasto de Meta (Graph API, por día),
 gasto de TikTok (cerebro/tiktok_gasto.json, que se actualiza con bot-finanzas/cargar_tiktok.py),
 costos fijos de cerebro/costos.json prorrateados por día (/30).
 
@@ -37,6 +38,8 @@ from datetime import datetime, timedelta
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "cerebro"))
 import tiendanube as tn  # noqa: E402
+sys.path.insert(0, os.path.join(RAIZ, "bot-finanzas"))
+import ml  # noqa: E402  (Mercado Libre, solo lectura; credenciales en .privado/)
 
 ART = tn.ART
 DIAS = 95  # alcanza para comparar "mes pasado" con el mes anterior
@@ -71,6 +74,13 @@ def main(salida):
         por_dia[t.date().isoformat()].append(o)
     meta = meta_por_dia(ini.date(), hoy.date())
     tt = tiktok_por_dia()
+    ml_dias, ml_estado = {}, "sin conectar"
+    if ml.disponible():
+        try:
+            ml_dias, renovado, _ = ml.por_dia(ini)
+            ml_estado = "RENOVADO" if renovado else "ok"
+        except Exception as e:  # si ML falla, el resto del dashboard sigue
+            ml_estado = "error: " + str(e)[:120]
     fijos_dia = sum(v for v in (tn.COSTOS.get("fijos_mensuales") or {}).values() if isinstance(v, (int, float))) / 30
 
     filas = []
@@ -81,17 +91,23 @@ def main(salida):
         t = a["totales"]
         parte = (ahora - hoy).total_seconds() / 86400 if d == hoy.date() else 1
         m, k_tt = round(meta.get(k, 0)), round(tt.get(k, 0))
-        bruta = t.get("ganancia_bruta", 0)
+        mld = ml_dias.get(k, {})
+        bruta = t.get("ganancia_bruta", 0) + mld.get("ml_ganancia_bruta", 0)
         fijos = round(fijos_dia * parte)
         neta = bruta - m - k_tt - fijos
-        netas = t.get("productos_neto", 0)
+        netas = t.get("productos_neto", 0) + mld.get("ml_facturacion", 0)
         porc = collections.defaultdict(lambda: [0, 0.0])
         for o in por_dia.get(k, []):
             c = canal(o)
             porc[c][0] += 1
             porc[c][1] += tn.f(o["total"])
         extra = {f"{c}_{n}": (round(porc[c][i]) if i else porc[c][i]) for c in ("meta", "tiktok", "otros") for i, n in ((0, "pedidos"), (1, "facturacion"))}
-        filas.append({**extra, "fecha": k, "pedidos": a["pedidos_pagos"], "facturacion": t.get("total_cobrado", 0),
+        for x in ("ml_pedidos", "ml_facturacion", "ml_comision", "ml_envio", "ml_mercaderia", "ml_ganancia_bruta"):
+            extra[x] = mld.get(x, 0)
+        extra["tienda_pedidos"] = a["pedidos_pagos"]
+        extra["tienda_facturacion"] = t.get("total_cobrado", 0)
+        filas.append({**extra, "fecha": k, "pedidos": a["pedidos_pagos"] + mld.get("ml_pedidos", 0),
+                      "facturacion": t.get("total_cobrado", 0) + mld.get("ml_facturacion", 0),
                       "ventas_netas": netas, "ganancia_bruta": bruta, "meta": m, "tiktok": k_tt,
                       "publicidad": m + k_tt, "fijos": fijos, "ganancia_neta": round(neta),
                       "margen_pct": round(neta / netas * 100, 1) if netas else 0,
@@ -122,12 +138,13 @@ def main(salida):
     codigo = open(os.path.abspath(__file__), encoding="utf-8").read()
     actualizado = ahora.isoformat(timespec="seconds")
     info = [{"label": "dashboard_datos.py", "value": codigo, "type": "code", "lang": "python"},
-            {"label": "Fuentes", "value": "Pedidos pagos de Tiendanube · gasto de Meta Ads (por día) · gasto de TikTok Ads · costos de cerebro/costos.json"},
+            {"label": "Fuentes", "value": "Pedidos pagos de Tiendanube · ventas pagas de Mercado Libre (comisión, envío y mercadería por venta) · gasto de Meta Ads (por día) · gasto de TikTok Ads · costos de cerebro/costos.json"},
+            {"label": "Mercado Libre", "value": ml_estado},
             {"label": "Actualizado", "value": actualizado}]
     os.makedirs(salida, exist_ok=True)
     json.dump({"rows": filas, "meta": info}, open(os.path.join(salida, "dias.json"), "w"), ensure_ascii=False)
     json.dump({"rows": horas, "meta": info}, open(os.path.join(salida, "horas.json"), "w"), ensure_ascii=False)
-    print(actualizado, filas[-1])
+    print(actualizado, "ML:", ml_estado, filas[-1])
 
 
 if __name__ == "__main__":
