@@ -854,3 +854,19 @@ Alternativa si el dueño prefiere no abrir otra campaña: conjunto "Testeo" dent
 - **31/12: el guante baja a $2.853 desde el 01/01** (lo informó el bot de finanzas). El ROAS de equilibrio pasa a ~1,92 y el CPA a ~$21.150. Con ROAS 2,0 el margen es ~2%; con 2,5, ~12%; con 3,0, ~19%. **Las reglas de apagado y de vuelta atrás siguen en 2,0**: el 2,0 sigue siendo un buen piso porque el cálculo no incluye los impuestos de las facturas ni el impuesto al cheque. Cambiarlas lo decide el dueño.
   - **Corrección del bot de finanzas, el mismo día:** el equilibrio REAL es **~1,97** y el CPA **~$20.600**. Suma lo que faltaba: impuesto al cheque ~0,9%, apps ~$50k por mes y reenvíos ~1,5%, todo estimado. La publicidad no lleva IVA ni percepciones porque se paga con DolarApp. El piso de 2,0 sigue siendo el correcto.
 - **31/12: el dueño aclara que el breakeven real del guante es ROAS 1,97.** Es solo el dato y no cambia ninguna regla. Foto de 7 días en Meta: todos los anuncios con gasto real están arriba de 1,97 (el más bajo es AD106, con 2,56).
+
+## REGLA DE ESCALA (aprobada por el dueño 31/12/2026) — manda sobre las reglas de escala anteriores
+El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de Meta y en TikTok. En cada charla de las 20 h, mirando el **retorno de los últimos 3 días de cada conjunto**, proponer para las 00:00:
+
+| Retorno 3 días (Meta) | Acción |
+|---|---|
+| **≥ 2,8** | **+30%** de presupuesto |
+| **2,4 – 2,8** | **+20%** |
+| 2,1 – 2,4 | Mantener |
+| < equilibrio (~1,94) dos días seguidos | Bajar 20-30% (o apagar si es una tanda de prueba) |
+
+- **Equilibrio** = ticket cobrado ÷ ganancia bruta por pedido (al 31/12/2026: $40.400 ÷ $20.800 ≈ 1,94). Recalcularlo cada semana con `cerebro/tiendanube.py` y actualizar `config.json`.
+- **Freno de mano:** si durante **3 días seguidos sube el gasto total pero no sube la ganancia neta del día** (la del bot de finanzas, `bot-finanzas/historial.md`), frenar la escala aunque los conjuntos se vean bien, y avisarle al dueño.
+- **TikTok** se atribuye de más (visualizaciones): escalar desde ~2,8 según TikTok, o si suben los pedidos totales en Tiendanube al subirle.
+- Máximo +30% por día por conjunto. La CBO Madre se sube en vertical siguiendo la misma escalera sobre su retorno total.
+- El bot propone; el dueño aprueba en la charla y los cambios se cargan a las 00:00.
