@@ -38,3 +38,9 @@ Riesgos:
 - 1688 está bloqueado en la red del entorno y además pide login y captcha: **no se puede leer automático**. La búsqueda web no devolvió el precio de este canasto.
 - Referencias cercanas en Alibaba (no es el mismo producto): cama colgante tejida de jacinto de agua US$7-15 (mínimo 100) · cama de peluche US$6-7 (mínimo 100).
 - Palabras para buscar en 1688: **棉绳猫窝** (cama de soga de algodón para gato) · **棉绳编织猫窝 带球** (tejida con pelota) · **手工编织猫窝** (tejida a mano). En Alibaba: "cotton rope cat bed with ball" / "woven cat basket".
+
+## Canasto tejido: dónde comprarlo en Argentina y cuánto puede costar (31/12/2026)
+- **No existe hecho en Argentina** (ni importado con este diseño): no encontré mayoristas, importadores ni publicaciones en ML con pelota y colita.
+- Referencias de precio (búsqueda web, minorista): cesto de soga cruda de 30 cm en Easy $24.995 (deco, sin juguetes) · camas/cuchas para gato en ML $31.000-60.000.
+- Opciones: (1) **artesano local** que lo haga a pedido (catálogo de economía social de Mendoza, tiendas de cestos de soga) · (2) **China** (Alibaba/1688; referencias de camas tejidas US$6-15, mínimo ~100 u.; flete aéreo ~2,8 kg cobrables por unidad).
+- **Costo máximo para que deje lo mismo que el guante (~$22.000 por venta antes de publicidad)**, con envío gratis a cargo de Cat Shop (~$9.000) y comisión 9%: a $44.990 → costo ≤ ~$10.000 · a $49.990 → ≤ ~$14.500 · a $54.990 → ≤ ~$19.000.
