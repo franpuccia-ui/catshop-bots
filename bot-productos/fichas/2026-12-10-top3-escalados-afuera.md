@@ -44,3 +44,11 @@ Riesgos:
 - Referencias de precio (búsqueda web, minorista): cesto de soga cruda de 30 cm en Easy $24.995 (deco, sin juguetes) · camas/cuchas para gato en ML $31.000-60.000.
 - Opciones: (1) **artesano local** que lo haga a pedido (catálogo de economía social de Mendoza, tiendas de cestos de soga) · (2) **China** (Alibaba/1688; referencias de camas tejidas US$6-15, mínimo ~100 u.; flete aéreo ~2,8 kg cobrables por unidad).
 - **Costo máximo para que deje lo mismo que el guante (~$22.000 por venta antes de publicidad)**, con envío gratis a cargo de Cat Shop (~$9.000) y comisión 9%: a $44.990 → costo ≤ ~$10.000 · a $49.990 → ≤ ~$14.500 · a $54.990 → ≤ ~$19.000.
+
+## Dónde fabricarlo (relevamiento 31/12/2026, búsqueda web — nada verificado todavía)
+**Argentina (a pedido, artesanal/cooperativas):**
+- Catálogo de Economía Social de Mendoza: productores de cestos de soga de algodón con contacto (cesto de algodón hasta 40 cm, cestería nórdica en cordón de algodón, cestas de soga).
+- "Nuestro catálogo textil" del Gobierno nacional (cooperativas y talleres textiles de la economía popular): para un taller que produzca en cantidad.
+- Tiendas de deco que hacen cestos de soga en Argentina (p. ej. Almacén de Cosillas en ML): consultar si fabrican a pedido.
+- Insumo (soga de algodón) para un taller: Ardur (hilos y sogas desde 1940, tienda oficial ML), Silkum Sogas (ML), mercerías mayoristas (Casa Cumelen).
+**China (OEM, para escalar):** Champwin (HKTDC, "Hand Craft Round Cotton Nature Cat Bed", 25 días de producción) · Tongxiang Yangyang Home Textile (Alibaba, camas para mascotas OEM) · Petstar (petproducts.com.cn, camas OEM; confirmar si hace soga) · categoría "cat bedding" de Made-in-China. Pedir muestra, video de fábrica, mínimo y plazo.
