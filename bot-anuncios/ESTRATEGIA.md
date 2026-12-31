@@ -805,3 +805,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Tanda 3: 0,58 con UTM en 2 días (el píxel dice 2,29).
     - Tanda 1 + Oct-Nov (sin UTM): 2,03 juntas.
   - Propuesta al dueño: apagar la tanda 3.
+- **31/12: tanda 3 de TikTok APAGADA** (OK del dueño): en la tienda dio 0,58 en 2 días. El guante en TikTok queda en $90.000 por día (Oct-Nov + tandas 1 y 2) y el contenedor en $34.500. La tanda 2 se revisa el 2/1 con las ventas de la tienda.
