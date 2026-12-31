@@ -15,7 +15,7 @@ Con el producto y la eficiencia de hoy harían falta ~200 pedidos/día de guante
 ## Las 5 palancas
 1. **Contribución por pedido: de ~$5.000 a ~$9.000-10.000.**
    - Publicidad por pedido de ~$15.000 a ≤ $12.000: volumen de creativos nuevos (fábrica), estructura (Madre + testeo + cost cap), poda de anuncios que pierden.
-   - Ticket y margen: upsells/packs y cross-sell entre productos, plazo de cobro de Pago Nube a 7 días (~$1.000 más por pedido con tarjeta), mejor costo con proveedores al subir volumen.
+   - Ticket y margen: upsells/packs y cross-sell entre productos, mejor costo con proveedores al subir volumen.
    - Conversión de la tienda (cada punto que suba la conversión baja el costo por venta).
 2. **Portafolio: 3-4 productos ganadores además del guante.** Bot de productos → 2 tests por mes → 1 ganador por trimestre. Primero: canasto tejido marca Cat Shop.
 3. **Canales:** TikTok Ads escalado, Mercado Libre recuperado (reputación verde) y creciendo.
@@ -35,7 +35,7 @@ Con el producto y la eficiencia de hoy harían falta ~200 pedidos/día de guante
 ## Hitos por trimestre (ganancia neta promedio por día)
 | Trimestre | Meta | Qué tiene que estar hecho |
 |---|---|---|
-| Q1 (ene-mar) | **$350.000** | Publicidad por pedido ≤ $13.000 · 10+ creativos nuevos por semana · cobro a 7 días · todos los costos cargados · ML verde y conectado a finanzas · canasto lanzado y testeado · email/WhatsApp a clientes andando |
+| Q1 (ene-mar) | **$350.000** | Publicidad por pedido ≤ $13.000 · 10+ creativos nuevos por semana · todos los costos cargados · ML verde y conectado a finanzas · canasto lanzado y testeado · email/WhatsApp a clientes andando |
 | Q2 (abr-jun) | **$550.000** | 2º producto validado · TikTok escalado con retorno sano · bot de atención · 80+ pedidos/día |
 | Q3 (jul-sep) | **$750.000** | 3er producto · cross-sell entre productos · empaquetado resuelto (ayuda o depósito) · 110+ pedidos/día |
 | Q4 (oct-dic) | **$1.000.000** | Temporada alta (Cyber, Black Friday, Navidad) con 4 productos y todos los canales |
@@ -50,3 +50,7 @@ Con el producto y la eficiencia de hoy harían falta ~200 pedidos/día de guante
 | 🛍️ Tienda | Conversión y ticket; landing para cada producto nuevo |
 | 🟡 Mercado Libre | Reputación verde, ventas y ganancia de ML |
 | (pendiente) Atención / CRM | Recompra de clientes actuales |
+
+## Decisiones
+- 31/12/2026: **NO pasar el cobro de Pago Nube a 7 días**: se necesita la caja (decisión del dueño). Se mantiene 1 día.
+- 31/12/2026: el dueño arranca a armar los bots del plan el 02/01/2027.

@@ -816,3 +816,16 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - **C4 · unboxing-tira-01** (120252960379080738): "mirá todo lo que sacó de UNA pasada" y prueba social.
   - Los copys son cortos y directos; el de AD100 es un testimonio largo. Se juzgan con la regla de los 2 días (03/01 a la noche).
   - Cómo se lee el test: video y copy cambian juntos, así que es una señal, no una prueba limpia. Si un copy anda, se prueba sobre un video ganador viejo (AD01/AD43).
+
+## Propuesta de volumen creativo y estructura de testeo/escala (31/12/2026, A CONFIRMAR con el dueño)
+Contexto: objetivo 2027 (`cerebro/objetivo-2027.md`), meta Q1: publicidad por pedido ≤ $13.000. Equilibrio ~1,88 (venta máx. ~$20.500).
+
+**Volumen:** 3 creativos nuevos por día hábil (~15/semana): 1 concepto o ángulo nuevo (material nuevo), 1 variante de gancho de un ganador, 1 remix de formato (meme, UGC, oferta). Se espera que gane ~1 de cada 5-7.
+
+**Meta: 3 campañas**
+1. **Testeo (ABO, ~15% del presupuesto Meta, ~$60-80k/día):** 1 conjunto por tanda diaria (3 anuncios), público amplio. Reglas: si gasta ~$20.000 (1,5× la venta objetivo) sin vender → apagar; con ~$8-10k y CTR < 1% → apagar antes; **ganador** = venta ≤ $13.000 con ≥ 3 compras en 3-5 días.
+2. **Madre (CBO, ~70%):** escala principal, solo ganadores probados (mismo ID de publicación), máximo 8-10 anuncios activos. Se suman ganadores en tandas 1-2 veces por semana. Subir 20-30% por día si el retorno de 3 días ≥ 2,6; viernes → sábado; bajar si 2 días < 1,88.
+3. **Cost cap (~15%, presupuesto amplio):** los 3-5 mejores con tope de costo ~$13.000-14.000; gasta solo cuando consigue ventas a ese precio.
+Alternativa si el dueño prefiere no abrir otra campaña: conjunto "Testeo" dentro de la Madre con gasto mínimo por conjunto.
+
+**TikTok:** 1 campaña (Smart+ o manual) con 3-5 creativos, renovar 2-3 por semana (se gastan más rápido); estilo nativo.
