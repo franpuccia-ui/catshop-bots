@@ -36,3 +36,11 @@ El dueño no conoce TikTok Ads y quiere que el bot de anuncios cree campañas y 
 1. **Dueño:** cuenta de TikTok for Business + Business Center + cuenta publicitaria (Argentina, ARS, medio de pago) y conexión **Tiendanube ↔ TikTok** desde el panel de Tiendanube (píxel + Events API).
 2. **Dueño + bot:** app de desarrollador en el portal de TikTok API for Business (business-api.tiktok.com/portal) con permisos de cuentas, campañas, creatividades, reportes y píxel → aprobación de TikTok (puede tardar días) → autorización → `auth_code` → canje por token (como con Tiendanube, desde PowerShell) → token cargado como secreto de red para `business-api.tiktok.com` (header `Access-Token`).
 3. **Bot:** propone estructura → crea todo **en pausa** → el dueño revisa en TikTok Ads Manager → recién con su OK se activa. Nada sale publicado sin aprobación.
+
+## Bot de atención: arranca el 02/01/2027 (acordado el 31/12/2026)
+Canales: WhatsApp, Instagram y Facebook. Orden propuesto:
+1. Preguntas frecuentes + estado del pedido (Tiendanube, verificando que sea el comprador).
+2. Comentarios en los anuncios (responder dudas, ocultar spam; las quejas reales se pasan al dueño).
+3. Aviso de "paquete en sucursal" (baja las devoluciones del correo).
+4. Recompra a los clientes actuales (palanca del objetivo 2027).
+Arranque supervisado. Para responder en tiempo real hace falta una plataforma siempre prendida (tipo ManyChat) o un servidor, conectado a Tiendanube y a `cerebro/`. Ojo con la regla de 24 h de Meta y el costo de las plantillas de WhatsApp.
