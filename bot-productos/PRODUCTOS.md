@@ -13,6 +13,8 @@
 
 | 31/12/2026 | Relevamiento +50 anuncios (gatos) | — | propuesto | [ficha](fichas/2026-12-31-gatos-50-anuncios.md) | Canasto tejido ~1.270 anuncios (crece) · Beskia rascador ~395 (×6) · Cattasaurus cueva ~1.040 · KittySpout fuente ~3.140 |
 
+| 31/12/2026 | Canasto tejido de algodón con pelota y colita (marca Cat Shop) | 8 | **elegido · cotizando** con emprendimientos argentinos | [estrategia](fichas/2026-12-31-canasto-tejido-estrategia.md) | Validado afuera (Stimulicat ~1.270 anuncios). Fabricación propia con logo. Costo objetivo ≤ $12.500 (máx. $15.000), precio $49.990 |
+
 Ventas reales de 180 días (al 02/12/2026, 4.818 pedidos): guante 3.852 · contenedor plegable ~1.028 (779 solo, **ya se vendió como producto principal**) · cepillo ~506 · pelota inteligente 193 · huellitas 67 · alfombra piedritas 51 · rascador inteligente 48 · dona 17 · cama cueva 7 · rascador 3 en 1: 1.
 
 Estados: propuesto → elegido → en test → validado / descartado.
