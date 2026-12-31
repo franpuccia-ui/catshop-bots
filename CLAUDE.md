@@ -10,6 +10,7 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 - `tienda/` — bot de tienda/landings: código para Tiendanube, vistas previas y medición.
 - `bot-productos/` — búsqueda y validación de productos nuevos del nicho mascotas.
 - `bot-finanzas/` — reportes de rentabilidad (diarios, semanales, mensuales).
+- `bot-mercadolibre/` — cuenta de Mercado Libre: reputación, quejas, despachos, preguntas y publicaciones.
 - `bot-atencion/`, `bot-envios/` — pendientes (ver `ROADMAP.md`).
 
 ## Reglas para todos los bots
