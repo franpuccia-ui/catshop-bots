@@ -1,0 +1,80 @@
+.js-adbar-primary {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  height: 98px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  font-family: Poppins, sans-serif;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  background:
+    linear-gradient(#F3DFA2, #F3DFA2) bottom / 100% 34px no-repeat,
+    radial-gradient(circle, rgba(255,255,255,.22) 1.6px, transparent 2px) 0 0 / 34px 34px,
+    linear-gradient(180deg, #4FA8DA 0%, #2F84BC 100%) top / 100% 64px no-repeat !important;
+}
+.js-adbar-primary .js-adbar-content,
+.js-adbar-primary .js-adbar-messages-container { display: contents !important; }
+.js-adbar-primary .js-adbar-message-container { display: none !important; }
+.js-adbar-primary::before,
+.js-adbar-primary .js-adbar-content::before {
+  order: 1;
+  margin-top: 11px;
+  height: 24px;
+  line-height: 24px;
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  white-space: pre;
+}
+.js-adbar-primary::before { content: "\002600\00fe0f\0000a0OFERTAS\0000a0DE\0000a0"; color: #FFFFFF; }
+.js-adbar-primary .js-adbar-content::before { content: "VERANO"; color: #FBE3A0; }
+.js-adbar-primary .js-adbar-messages-container::before {
+  content: "Hasta\0000a0el\0000a0domingo\0000a028/02";
+  order: 2;
+  flex-basis: 100%;
+  text-align: center;
+  height: 29px;
+  line-height: 20px;
+  padding-top: 2px;
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FBE3A0;
+}
+.js-adbar-primary .js-adbar-messages-container::after,
+.js-adbar-primary .js-adbar-content::after,
+.js-adbar-primary::after {
+  order: 3;
+  height: 34px;
+  line-height: 34px;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1F3A5F;
+  white-space: pre;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.js-adbar-primary .js-adbar-messages-container::after { content: "10%\0000a0OFF\0000a0con\0000a0transferencia"; }
+.js-adbar-primary .js-adbar-content::after { content: "\0000a0\0000a0\002726\0000a0\0000a0"; color: #C9A227; }
+.js-adbar-primary::after { content: "3\0000a0y\0000a06\0000a0cuotas\0000a0sin\0000a0inter\0000e9s"; }
+@media (max-width: 400px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: 4.5vw; }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: 3.3vw; }
+}
+@media (min-width: 768px) {
+  .js-adbar-primary::before,
+  .js-adbar-primary .js-adbar-content::before { font-size: 20px; }
+  .js-adbar-primary .js-adbar-messages-container::after,
+  .js-adbar-primary .js-adbar-content::after,
+  .js-adbar-primary::after { font-size: 14px; }
+}
