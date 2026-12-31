@@ -41,3 +41,13 @@ Todo en español rioplatense (voseo), corto y claro para leer en el celular.
 - Bot de finanzas: `session_01D8EdzsNvxiN2NYfqr2zGUy` (ganancia de ML en el dashboard; tarifa de envío Flex por zona de AMBA pendiente del dueño).
 - Bot de productos: `session_01D8EdzqUci3RXQaEk2dWozi` (productos nuevos para publicar).
 - Fábrica de videos: `session_01D8EdzpjBXnrmutqy2YxLjM` (fotos/videos para publicaciones).
+
+## Recordatorios automáticos (aprobados por el dueño el 31/12/2026)
+Tareas programadas que disparan en este chat (hora Argentina). Script: `python3 bot-mercadolibre/recordatorio.py`.
+| Hora | Días | Qué |
+|---|---|---|
+| ~9:00 | todos | Mañana: despachos (todos), preguntas y reclamos abiertos. Los lunes, además, reputación. |
+| ~12:00 | lun-sáb | **Despachos Flex** (el dueño pidió Flex al mediodía). |
+| ~13:30 | lun-sáb | Despachos de agencia/colecta (límite 17 h). |
+| ~14:00 y ~20:00 | todos | Preguntas sin responder (con respuesta propuesta) y reclamos abiertos. |
+Mensaje corto para el celular: primero lo que vence hoy o ya venció. Nunca responder ni tocar nada en ML sin OK.
