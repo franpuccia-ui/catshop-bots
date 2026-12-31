@@ -870,3 +870,14 @@ El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de 
 - **TikTok** se atribuye de más (visualizaciones): escalar desde ~2,8 según TikTok, o si suben los pedidos totales en Tiendanube al subirle.
 - Máximo +30% por día por conjunto. La CBO Madre se sube en vertical siguiendo la misma escalera sobre su retorno total.
 - El bot propone; el dueño aprueba en la charla y los cambios se cargan a las 00:00.
+
+## Excepción de fiestas (dueño, 31/12/2026)
+- **No escalar nada para el 01/01** (la noche del 31/12 no se suben presupuestos): es un día raro.
+- El 01/01 **no cuenta** en la ventana de 3 días de la escalera: el 02/01 y el 03/01 decidir con los días previos al 31/12 + los días normales que haya.
+
+## Puja por ROAS mínimo ("M. ROAS Guantes – Escala", al 31/12/2026)
+- Conjunto **ROAS 2.0** (piso de ROAS 2,0): 10-30/12 gasto $756k, 61 compras, **ROAS 3,27, venta $12.400**; últimos 7 días ROAS 4,84 (venta $8.800). Gasta ~$30-37k/día.
+- Conjunto **ROAS 2.1** (piso 2,1): 10-30/12 gasto $990k, 74 compras, **ROAS 3,02, venta $13.400**; últimos 7 días 3,41. Gasta ~$50-62k/día.
+- Madre (ABIERTO) mismo período: ROAS 2,58, venta $15.500; últimos 3 días 2,17.
+- **Validados**: 3 semanas, +60 compras cada uno, siempre por encima del equilibrio y mejor que la Madre. Son los más seguros para escalar porque el piso de ROAS frena el gasto si no hay ventas a ese retorno.
+- Al escalar: subir presupuesto según la escalera. Si no gastan más aunque tengan presupuesto, es el piso el que frena: alimentarlos con creativos ganadores nuevos o probar un duplicado con piso 1,9-2,0 (con OK del dueño).
