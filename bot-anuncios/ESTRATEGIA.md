@@ -798,3 +798,10 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
   - meme-06 y AD85 siguen unos días más en la Madre (decisión del dueño).
   - Los 3 están verificados como PAUSED. Se borró la tarea de las 00:00.
   - Meta pasa a ~$409k por día: Madre $317,4k + ROAS $92k.
+- **30/12 noche: TikTok cruzado con la tienda, 27-30/12** (pedido del bot de finanzas).
+  - **Contenedor:** 22 pedidos, $1.448.000, con $127.900 de gasto. Retorno 11,3.
+  - **Guante en total:** 19 pedidos, $742.600, con $446.300 de gasto. **Retorno 1,66, debajo del equilibrio (2,0).**
+    - Tanda 2: 1,37 con UTM (el píxel dice 2,86).
+    - Tanda 3: 0,58 con UTM en 2 días (el píxel dice 2,29).
+    - Tanda 1 + Oct-Nov (sin UTM): 2,03 juntas.
+  - Propuesta al dueño: apagar la tanda 3.
