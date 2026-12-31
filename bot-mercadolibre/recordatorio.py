@@ -7,10 +7,13 @@ Uso:
   python3 bot-mercadolibre/recordatorio.py preguntas
   python3 bot-mercadolibre/recordatorio.py reclamos
   python3 bot-mercadolibre/recordatorio.py reputacion
+  python3 bot-mercadolibre/recordatorio.py bienvenida [--enviar]   # mensaje post-venta a ventas nuevas (sin --enviar solo muestra)
   python3 bot-mercadolibre/recordatorio.py novedades   # solo lo nuevo desde el último aviso (estado en .privado/ml_avisos.json)
 """
 import json
 import os
+import urllib.error
+import urllib.request
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
@@ -184,9 +187,67 @@ def novedades():
     print("\n".join(out) if out else "SIN NOVEDADES")
 
 
+MSJ_GUANTE = ("¡Hola! Gracias por tu compra en Cat Shop. Tu guante es negro con tira amarilla y palma gris, y viene en "
+              "bolsita sin logo impreso. Para que junte más pelo, pasalo sobre la tela siempre en una misma dirección y "
+              "retirá el pelo con la mano. Si algo no te convence, escribinos por acá antes de abrir un reclamo y lo "
+              "resolvemos rápido.")
+MSJ_OTRO = ("¡Hola! Gracias por tu compra en Cat Shop. Ya estamos preparando tu pedido y te avisamos cuando salga. Si tenés "
+            "cualquier duda o algo no te convence cuando lo recibas, escribinos por acá antes de abrir un reclamo y lo "
+            "resolvemos rápido.")
+BIENV = os.path.join(ml.PRIV, "ml_bienvenida.json")
+DESDE_BIENV = "2026-12-31T15:00:00-03:00"  # solo ventas posteriores a la activación
+
+
+def bienvenida(enviar=False):
+    """Un mensaje por venta (opción OTHER de ML, máximo 1 por venta), antes del despacho."""
+    hechos = set(json.load(open(BIENV))) if os.path.exists(BIENV) else set()
+    r = g("/orders/search", seller=YO, sort="date_desc", limit=50, **{"order.status": "paid",
+          "order.date_created.from": DESDE_BIENV.replace("-03:00", ".000-03:00")})
+    tok = TOK
+    n = 0
+    for o in r.get("results", []):
+        pack = str(o.get("pack_id") or o["id"])
+        if pack in hechos:
+            continue
+        sid = (o.get("shipping") or {}).get("id")
+        if sid and g(f"/shipments/{sid}").get("status") not in ("ready_to_ship", "pending", "handling"):
+            hechos.add(pack)
+            continue
+        m = g(f"/messages/packs/{pack}/sellers/{YO}", tag="post_sale", mark_as_read="false")
+        if any(str(x["from"]["user_id"]) == str(YO) for x in (m.get("messages") or [])):
+            hechos.add(pack)  # ya le escribimos
+            continue
+        caps = g(f"/messages/action_guide/packs/{pack}/caps_available", tag="post_sale")
+        if not any(c.get("option_id") == "OTHER" and c.get("cap_available", 0) > 0 for c in (caps or [])):
+            hechos.add(pack)
+            continue
+        guante = any("guante" in i["item"]["title"].lower() for i in o["order_items"])
+        texto = MSJ_GUANTE if guante else MSJ_OTRO
+        prods = ", ".join(i["item"]["title"][:35] for i in o["order_items"])
+        if not enviar:
+            print(f"(simulación) venta {o['id']} · {prods} · {'guante' if guante else 'otro'}")
+            continue
+        req = urllib.request.Request(f"{ml.API}/messages/action_guide/packs/{pack}/option?tag=post_sale",
+                                     data=json.dumps({"option_id": "OTHER", "text": texto}).encode(), method="POST",
+                                     headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as x:
+                x.read()
+            print(f"ENVIADO venta {o['id']} · {prods}")
+            hechos.add(pack)
+            n += 1
+        except urllib.error.HTTPError as e:
+            print(f"ERROR venta {o['id']}: {e.code} {e.read().decode()[:200]}")
+    json.dump(sorted(hechos), open(BIENV, "w"))
+    if enviar and not n:
+        print("BIENVENIDA: nada para enviar")
+
+
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "despachos"
-    if modo == "despachos":
+    if modo == "bienvenida":
+        bienvenida("--enviar" in sys.argv)
+    elif modo == "despachos":
         despachos(sys.argv[2] if len(sys.argv) > 2 else "todo")
     else:
         {"preguntas": preguntas, "reclamos": reclamos, "reputacion": reputacion, "novedades": novedades}[modo]()

@@ -1,0 +1,114 @@
+{
+ "category_id": "MLA432229",
+ "price": 54990,
+ "currency_id": "ARS",
+ "available_quantity": 30,
+ "buying_mode": "buy_it_now",
+ "condition": "new",
+ "listing_type_id": "gold_pro",
+ "sale_terms": [
+  {
+   "id": "WARRANTY_TYPE",
+   "value_name": "Garantía del vendedor"
+  },
+  {
+   "id": "WARRANTY_TIME",
+   "value_name": "10 días"
+  }
+ ],
+ "pictures": [
+  {
+   "id": "675391-MLA122944598342_122026"
+  },
+  {
+   "id": "838022-MLA122943879068_122026"
+  },
+  {
+   "id": "737514-MLA122944196544_122026"
+  },
+  {
+   "id": "965935-MLA117756235802_102026"
+  },
+  {
+   "id": "811021-MLA122944367330_122026"
+  },
+  {
+   "id": "803035-MLA120184100439_102026"
+  }
+ ],
+ "attributes": [
+  {
+   "id": "BRISTLES_MATERIAL",
+   "value_name": "Electroestaticas"
+  },
+  {
+   "id": "BRUSH_FORMAT",
+   "value_name": "Guante"
+  },
+  {
+   "id": "IS_DESHEDDER_BRUSH",
+   "value_name": "Sí"
+  },
+  {
+   "id": "IS_MASSAGING_BRUSH",
+   "value_name": "No"
+  },
+  {
+   "id": "RECOMMENDED_PETS",
+   "value_name": "Perro/Gato"
+  },
+  {
+   "id": "BRAND",
+   "value_name": "CAT SHOP"
+  },
+  {
+   "id": "COLOR",
+   "value_name": "Negro"
+  },
+  {
+   "id": "ITEM_CONDITION",
+   "value_name": "Nuevo"
+  },
+  {
+   "id": "MODEL",
+   "value_name": "Guante Sacapelusa"
+  },
+  {
+   "id": "SALE_FORMAT",
+   "value_name": "Pack"
+  },
+  {
+   "id": "SELLER_PACKAGE_HEIGHT",
+   "value_name": "25 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_LENGTH",
+   "value_name": "4 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WEIGHT",
+   "value_name": "450 g"
+  },
+  {
+   "id": "SELLER_PACKAGE_WIDTH",
+   "value_name": "18 cm"
+  },
+  {
+   "id": "UNITS_PER_PACK",
+   "value_name": "3"
+  },
+  {
+   "id": "WITH_ADHESIVE",
+   "value_name": "No"
+  }
+ ],
+ "shipping": {
+  "mode": "me2",
+  "local_pick_up": false,
+  "free_shipping": true
+ },
+ "description": {
+  "plain_text": "PACK X3 GUANTES QUITAPELOS CATSHOP – ¡DECILE CHAU A LOS PELOS DE TUS MASCOTAS!\n\n¿Tenés perros o gatos y encontrás pelos en el sillón, la cama, la ropa y el auto? Con el PACK X3 tenés un guante para cada lugar de la casa.\n\n¿POR QUÉ ELEGIR NUESTROS GUANTES QUITAPELOS?\n\n• REMOVÉ LOS PELOS FÁCILMENTE: su malla recoge los pelos de perros y gatos adheridos a superficies de tela.\n• REUTILIZABLES, SIN REPUESTOS: olvidate de los rodillos adhesivos descartables.\n• PARA DISTINTAS SUPERFICIES: sillones, ropa, camas, frazadas, asientos del auto y almohadones.\n• FÁCILES DE LIMPIAR: retirás los pelos juntados con la mano y lo volvés a usar.\n\n¿POR QUÉ CONVIENE EL PACK X3?\n\n- Uno para el living, otro para el dormitorio y otro para el auto.\n- Regalale uno a alguien que también tenga mascotas.\n- Siempre vas a tener uno a mano.\n\n¿CÓMO SE USAN?\n\n1. Colocá el guante sobre tu mano.\n2. Deslizalo sobre la tela con pelos, siempre en una misma dirección.\n3. Juntá y retirá los pelos acumulados.\n4. ¡Listo! Volvé a usarlo cuando lo necesites.\n\n¿QUÉ INCLUYE TU COMPRA?\n\n- 3 Guantes Quitapelos CatShop.\n- Color: negro con tira amarilla. Palma de tejido gris.\n- Cada guante viene en bolsita transparente, sin logo impreso.\n\n¿Dudas? Escribinos por preguntas: respondemos rápido.\n\nCATSHOP – PRODUCTOS PENSADOS PARA VOS Y TUS MASCOTAS"
+ },
+ "family_name": "Pack X3 Guante Saca Pelos Mascotas Ropa Sillón Catshop"
+}
