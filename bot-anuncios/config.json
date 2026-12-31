@@ -2,7 +2,7 @@
   "api_version": "v21.0",
   "ad_account_id": "act_1387768889073714",
   "criterios": {
-    "roas_equilibrio": 1.98,
+    "roas_equilibrio": 1.97,
     "roas_objetivo": 2.3,
     "roas_escalar": 2.6,
     "cpa_objetivo": 16400,
@@ -20,8 +20,8 @@
       "lunes"
     ],
     "dia_para_escalar": "viernes (programado para las 00:00 del sábado)",
-    "bidcap_gasto_min": 150000
+    "bidcap_gasto_min": 150000,
+    "roas_apagar": 1.97
   },
-  "_nota_umbrales": "Actualizado 30/11/2026 con datos reales de Tiendanube: el valor de compra de Meta INCLUYE el envío; ganancia bruta por pedido ~$21.959; ROAS de equilibrio 1,72. Objetivo/escala provisorios hasta que el dueño defina la ganancia por pedido deseada. | 09/12/2026: comisiones reales de Pago Nube verificadas (3 cuotas = 20%, no 12,6%) → ROAS de equilibrio 1.88 (ganancia bruta/pedido ~$20,528, ticket ~$38,547). | 29/12/2026: el proveedor subió el guante de $2.975 a $3.290 → el bot de finanzas recalcula ROAS de equilibrio 1,98 y CPA de equilibrio ~$20.500 por pedido (semana 21-27/12; incluye fijos, no incluye impuestos de las facturas de Meta/TikTok). | 31/12/2026: desde el 01/01/2027 el guante cuesta $2.853 (antes $3.290). Con eso, el ROAS de equilibrio queda en 1,92 y el CPA de equilibrio en ~$21.150 (datos del bot de finanzas). Las reglas de apagado siguen en 2,0 hasta que el dueño decida otra cosa. | 31/12/2026 (corrección del bot de finanzas): el equilibrio REAL es 1,97 y el CPA ~$20.600. Ya suma el impuesto al cheque (~0,9%), las apps (~$50k por mes) y los reenvíos (~1,5%). La publicidad se paga con DolarApp y no lleva IVA ni percepciones. El piso práctico sigue en 2,0.",
-  "roas_equilibrio": 1.97
+  "_nota_umbrales": "Actualizado 30/11/2026 con datos reales de Tiendanube: el valor de compra de Meta INCLUYE el envío; ganancia bruta por pedido ~$21.959; ROAS de equilibrio 1,72. Objetivo/escala provisorios hasta que el dueño defina la ganancia por pedido deseada. | 09/12/2026: comisiones reales de Pago Nube verificadas (3 cuotas = 20%, no 12,6%) → ROAS de equilibrio 1.88 (ganancia bruta/pedido ~$20,528, ticket ~$38,547). | 29/12/2026: el proveedor subió el guante de $2.975 a $3.290 → el bot de finanzas recalcula ROAS de equilibrio 1,98 y CPA de equilibrio ~$20.500 por pedido (semana 21-27/12; incluye fijos, no incluye impuestos de las facturas de Meta/TikTok). | 31/12/2026: desde el 01/01/2027 el guante cuesta $2.853 (antes $3.290). Con eso, el ROAS de equilibrio queda en 1,92 y el CPA de equilibrio en ~$21.150 (datos del bot de finanzas). Las reglas de apagado siguen en 2,0 hasta que el dueño decida otra cosa. | 31/12/2026 (corrección del bot de finanzas): el equilibrio REAL es 1,97 y el CPA ~$20.600. Ya suma el impuesto al cheque (~0,9%), las apps (~$50k por mes) y los reenvíos (~1,5%). La publicidad se paga con DolarApp y no lleva IVA ni percepciones. El piso práctico sigue en 2,0. | 31/12/2026: el dueño fijó 1,97 como breakeven. Se apaga todo lo que esté debajo de 1,97 (antes, 2,0). Las vueltas atrás y el freno a las subidas también usan 1,97."
 }
