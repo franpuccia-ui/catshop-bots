@@ -3,3 +3,4 @@ __pycache__/
 .env
 fabrica-videos/salidas/
 fabrica-videos/banco-libre/
+.privado/
