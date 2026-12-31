@@ -806,3 +806,4 @@ El dueño prefiere **mantener todo en la CBO Madre, un solo conjunto, sin campa�
     - Tanda 1 + Oct-Nov (sin UTM): 2,03 juntas.
   - Propuesta al dueño: apagar la tanda 3.
 - **31/12: tanda 3 de TikTok APAGADA** (OK del dueño): en la tienda dio 0,58 en 2 días. El guante en TikTok queda en $90.000 por día (Oct-Nov + tandas 1 y 2) y el contenedor en $34.500. La tanda 2 se revisa el 2/1 con las ventas de la tienda.
+- **31/12: la Fábrica entregó la tanda del 02/01 (aprobada por el dueño):** CS-20270102-unboxing-cuotas-01 (15 s, sin voz), no-compres-aspiradora-01 (21 s), vs-rodillo-01 (14 s) y unboxing-tira-01 (12 s). Los tres últimos llevan voz "Daniela" (Piper es_AR, libre). Le pedí los archivos a la Fábrica para subirlos a la Madre el 02/01 a las 00:00, si el dueño lo confirma.
