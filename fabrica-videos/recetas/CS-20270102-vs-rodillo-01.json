@@ -1,0 +1,169 @@
+{
+  "nombre": "CS-20270102-vs-rodillo-01",
+  "clips": [
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 13.0,
+      "hasta": 14.3
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 10.0,
+      "hasta": 11.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 29.4,
+      "hasta": 31.7
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.4
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 1.0,
+      "hasta": 1.4
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.4,
+      "hasta": 4.8,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.6,
+      "hasta": 7.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 32.4
+    }
+  ],
+  "voz": {
+    "src": "../voces/daniela-20270102-vs-rodillo.mp3",
+    "retraso": 0.2
+  },
+  "subtitulos": [
+    [
+      0.2,
+      0.56,
+      "rollito"
+    ],
+    [
+      0.58,
+      0.95,
+      "rollito"
+    ],
+    [
+      0.97,
+      1.33,
+      "rollito"
+    ],
+    [
+      1.35,
+      1.88,
+      "y el pelo"
+    ],
+    [
+      1.9,
+      2.39,
+      "sigue ahí"
+    ],
+    [
+      2.41,
+      3.03,
+      "con esto"
+    ],
+    [
+      3.05,
+      3.59,
+      "una pasada"
+    ],
+    [
+      3.61,
+      4.42,
+      "y sale todo"
+    ],
+    [
+      4.44,
+      5.27,
+      "no usa repuestos"
+    ],
+    [
+      5.29,
+      5.82,
+      "lo limpiás"
+    ],
+    [
+      5.84,
+      6.46,
+      "y lo volvés"
+    ],
+    [
+      6.48,
+      7.01,
+      "a usar"
+    ],
+    [
+      7.03,
+      7.35,
+      "sillón"
+    ],
+    [
+      7.37,
+      7.61,
+      "ropa"
+    ],
+    [
+      7.63,
+      8.44,
+      "cama y auto"
+    ],
+    [
+      8.46,
+      9.03,
+      "3 cuotas"
+    ],
+    [
+      9.05,
+      9.78,
+      "sin interés"
+    ],
+    [
+      9.8,
+      9.6,
+      "link abajo"
+    ]
+  ],
+  "estilo": "ref",
+  "altura_subtitulos": 960,
+  "carteles": [
+    {
+      "texto": "¿seguís gastando rollitos?",
+      "emoji": "🧻",
+      "estilo": "blanco",
+      "tam": 34,
+      "altura": 290,
+      "tipo": "gancho",
+      "desde": 0,
+      "hasta": 3.0
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-01-happy-gr0za-569345.mp3",
+    "desde": 20,
+    "volumen": 0.15
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}

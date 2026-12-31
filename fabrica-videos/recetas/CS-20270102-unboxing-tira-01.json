@@ -1,0 +1,152 @@
+{
+  "nombre": "CS-20270102-unboxing-tira-01",
+  "clips": [
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 13.0,
+      "hasta": 14.6,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-005-ugc-chica-remera-negra-gato.mp4",
+      "desde": 0.0,
+      "hasta": 2.5,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 8.0,
+      "hasta": 8.5
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.5
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 6.5,
+      "hasta": 7.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.5,
+      "hasta": 20.3
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 32.9
+    }
+  ],
+  "voz": {
+    "src": "../voces/daniela-20270102-unboxing-tira.mp3",
+    "retraso": 0.2
+  },
+  "subtitulos": [
+    [
+      0.2,
+      0.57,
+      "mirá lo"
+    ],
+    [
+      0.59,
+      1.0,
+      "que saca"
+    ],
+    [
+      1.02,
+      1.58,
+      "en una sola"
+    ],
+    [
+      1.6,
+      2.1,
+      "pasada"
+    ],
+    [
+      2.12,
+      2.72,
+      "está en tres"
+    ],
+    [
+      2.74,
+      3.57,
+      "cuotas sin interés"
+    ],
+    [
+      3.59,
+      4.12,
+      "y te llega"
+    ],
+    [
+      4.14,
+      4.84,
+      "a tu casa"
+    ],
+    [
+      4.86,
+      5.07,
+      "ropa"
+    ],
+    [
+      5.09,
+      5.38,
+      "sillón"
+    ],
+    [
+      5.4,
+      5.62,
+      "cama"
+    ],
+    [
+      5.64,
+      6.26,
+      "sale todo"
+    ],
+    [
+      6.28,
+      6.8,
+      "3 cuotas"
+    ],
+    [
+      6.82,
+      7.35,
+      "sin interés"
+    ],
+    [
+      7.37,
+      8.01,
+      "entrá al link"
+    ],
+    [
+      8.03,
+      8.36,
+      "y pedí"
+    ],
+    [
+      8.38,
+      8.77,
+      "el tuyo"
+    ]
+  ],
+  "estilo": "ref",
+  "altura_subtitulos": 960,
+  "cartel": {
+    "texto": "3 cuotas sin interés",
+    "emoji": "💳",
+    "estilo": "celeste",
+    "tam": 34,
+    "altura": 290,
+    "tipo": "oferta"
+  },
+  "musica": {
+    "src": "../musica/tema-04-lofi-midnight-alexmorgan-568164.mp3",
+    "desde": 40,
+    "volumen": 0.15
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}

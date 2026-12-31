@@ -1,0 +1,239 @@
+{
+  "nombre": "CS-20270102-no-compres-aspiradora-01",
+  "clips": [
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.4
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 5.0,
+      "hasta": 6.4
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 10.0,
+      "hasta": 10.5
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 12.0,
+      "hasta": 13.1
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.5
+    },
+    {
+      "src": "../clips/clip-003-proveedor-guante-en-mano-asiento-pelo-naranja.mp4",
+      "desde": 6.6,
+      "hasta": 7.05
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 1.0,
+      "hasta": 1.55
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.3,
+      "hasta": 5.3,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 4.0,
+      "hasta": 4.9
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 29.6,
+      "hasta": 31.5
+    },
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 16.5,
+      "hasta": 18.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 13.0,
+      "hasta": 14.2
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 34.0
+    }
+  ],
+  "voz": {
+    "src": "../voces/daniela-20270102-no-compres-aspiradora.mp3",
+    "retraso": 0.2
+  },
+  "subtitulos": [
+    [
+      0.2,
+      0.95,
+      "no compres este"
+    ],
+    [
+      0.97,
+      1.6,
+      "guante si te"
+    ],
+    [
+      1.62,
+      2.16,
+      "gusta pasar"
+    ],
+    [
+      2.18,
+      3.09,
+      "la aspiradora cinco"
+    ],
+    [
+      3.11,
+      3.58,
+      "veces por"
+    ],
+    [
+      3.6,
+      4.31,
+      "el mismo lugar"
+    ],
+    [
+      4.33,
+      4.95,
+      "esto saca"
+    ],
+    [
+      4.97,
+      5.35,
+      "el pelo"
+    ],
+    [
+      5.37,
+      5.88,
+      "del sillón"
+    ],
+    [
+      5.9,
+      6.33,
+      "del auto"
+    ],
+    [
+      6.35,
+      6.89,
+      "de la ropa"
+    ],
+    [
+      6.91,
+      7.42,
+      "y de todo"
+    ],
+    [
+      7.44,
+      7.86,
+      "lo demás"
+    ],
+    [
+      7.88,
+      8.47,
+      "en una sola"
+    ],
+    [
+      8.49,
+      8.79,
+      "pasada"
+    ],
+    [
+      8.81,
+      9.47,
+      "sin ruido"
+    ],
+    [
+      9.49,
+      10.0,
+      "sin cables"
+    ],
+    [
+      10.02,
+      10.65,
+      "sin repuestos"
+    ],
+    [
+      10.67,
+      11.56,
+      "pasalo una vez"
+    ],
+    [
+      11.58,
+      12.16,
+      "y mirá cómo"
+    ],
+    [
+      12.18,
+      12.69,
+      "se levanta"
+    ],
+    [
+      12.71,
+      13.58,
+      "el pelo incrustado"
+    ],
+    [
+      13.6,
+      14.34,
+      "3 cuotas"
+    ],
+    [
+      14.36,
+      14.91,
+      "sin interés"
+    ],
+    [
+      14.93,
+      15.43,
+      "te vas"
+    ],
+    [
+      15.45,
+      16.03,
+      "a arrepentir"
+    ],
+    [
+      16.05,
+      16.72,
+      "de no haberlo"
+    ],
+    [
+      16.74,
+      17.43,
+      "comprado antes"
+    ]
+  ],
+  "estilo": "ref",
+  "altura_subtitulos": 960,
+  "carteles": [
+    {
+      "texto": "no lo compres si te gusta\npasar la aspiradora 5 veces",
+      "emoji": "🙅",
+      "estilo": "azul-oscuro",
+      "tam": 34,
+      "altura": 290,
+      "tipo": "gancho",
+      "desde": 0,
+      "hasta": 3.0
+    }
+  ],
+  "musica": {
+    "src": "../musica/tema-03-lofi-tokyo-zephiramusic-604786.mp3",
+    "desde": 30,
+    "volumen": 0.15
+  },
+  "volumen_fondo": 0.0,
+  "placa": true
+}
