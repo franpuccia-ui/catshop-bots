@@ -7,6 +7,7 @@ Uso:
   python3 bot-mercadolibre/recordatorio.py preguntas
   python3 bot-mercadolibre/recordatorio.py reclamos
   python3 bot-mercadolibre/recordatorio.py reputacion
+  python3 bot-mercadolibre/recordatorio.py novedades   # solo lo nuevo desde el último aviso (estado en .privado/ml_avisos.json)
 """
 import json
 import os
@@ -99,9 +100,93 @@ def reputacion():
         print(f"- {k}: {x['rate']*100:.2f}% ({x['value']}) · tope verde aprox. {tope*100:.1f}%")
 
 
+ESTADO = os.path.join(ml.PRIV, "ml_avisos.json")
+
+
+def novedades():
+    """Mensajes post-venta, preguntas, reclamos y ventas nuevas desde el último aviso."""
+    nuevo_estado = not os.path.exists(ESTADO)
+    st = {} if nuevo_estado else json.load(open(ESTADO))
+    vq, vc, vm, vo = set(st.get("q", [])), dict(st.get("c", {})), dict(st.get("m", {})), set(st.get("o", []))
+    corte = ahora() - timedelta(hours=2)  # primera vez: solo lo de las últimas 2 h
+
+    def viejo(fecha):
+        return nuevo_estado and datetime.fromisoformat(fecha.replace("Z", "+00:00")) < corte
+    out = []
+    # preguntas
+    qs = g("/questions/search", seller_id=YO, status="UNANSWERED", api_version=4, limit=50).get("questions", [])
+    for q in qs:
+        if str(q["id"]) in vq:
+            continue
+        vq.add(str(q["id"]))
+        if viejo(q["date_created"]):
+            continue
+        tit = g(f"/items/{q['item_id']}").get("title", q["item_id"])[:45]
+        out.append(f"❓ PREGUNTA · {tit} · id {q['id']} · \"{q['text'][:250]}\"")
+    # reclamos (nuevos o con mensajes nuevos)
+    cs = g("/post-purchase/v1/claims/search", player_role="respondent", player_user_id=YO, status="opened",
+           limit=50, sort="date_created:desc").get("data", [])
+    for c in cs:
+        cid = str(c["id"])
+        msgs = g(f"/post-purchase/v1/claims/{cid}/messages")
+        n = len(msgs) if isinstance(msgs, list) else 0
+        if cid not in vc:
+            if not viejo(c["date_created"]):
+                motivo = g(f"/post-purchase/v1/claims/reasons/{c['reason_id']}").get("detail", c["reason_id"])
+                a = g(f"/post-purchase/v1/claims/{cid}/affects-reputation").get("affects_reputation")
+                out.append(f"⚠️ RECLAMO NUEVO · {motivo} · {c['resource']} · reputación: {a} · id {cid}")
+        elif n > vc[cid]:
+            ult = sorted(msgs, key=lambda x: x.get("date_created", ""))[-1]
+            out.append(f"💬 RECLAMO {cid} · mensaje nuevo de {ult.get('sender_role')}: \"{(ult.get('message') or '')[:250]}\"")
+        vc[cid] = n
+    # ventas de los últimos 10 días: ventas nuevas y mensajes post-venta del comprador
+    desde = (ahora() - timedelta(days=10)).strftime("%Y-%m-%dT%H:%M:%S.000-03:00")
+    ords = []
+    off = 0
+    while True:
+        r = g("/orders/search", seller=YO, sort="date_desc", limit=50, offset=off, **{"order.date_created.from": desde})
+        ords += r.get("results", [])
+        off += 50
+        if off >= r.get("paging", {}).get("total", 0):
+            break
+    ventas = []
+    for o in ords:
+        if str(o["id"]) not in vo:
+            vo.add(str(o["id"]))
+            if o["status"] == "paid" and not viejo(o["date_created"]):
+                ventas.append(", ".join(f"{i['quantity']}x {i['item']['title'][:35]}" for i in o["order_items"]))
+
+    def msgs_de(o):
+        pack = str(o.get("pack_id") or o["id"])
+        m = g(f"/messages/packs/{pack}/sellers/{YO}", tag="post_sale", mark_as_read="false")
+        return pack, o, (m.get("messages") or []) if isinstance(m, dict) else []
+
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(msgs_de, ords))
+    for pack, o, msgs in res:
+        if not msgs:
+            continue
+        msgs = sorted(msgs, key=lambda x: x["message_date"]["created"])
+        ult = msgs[-1]
+        if vm.get(pack) == ult["id"]:
+            continue
+        vm[pack] = ult["id"]
+        if str(ult["from"]["user_id"]) == str(YO):
+            continue
+        if viejo(ult["message_date"]["created"]):
+            continue
+        prod = ", ".join(i["item"]["title"][:35] for i in o["order_items"])
+        adj = len(ult.get("message_attachments") or [])
+        out.append(f"📩 MENSAJE DE COMPRADOR · venta {o['id']} ({prod}) · \"{ult['text'][:300]}\"" + (f" · {adj} adjunto(s)" if adj else ""))
+    if ventas:
+        out.append(f"🛒 {len(ventas)} VENTA(S) NUEVA(S): " + " | ".join(ventas))
+    json.dump({"q": sorted(vq), "c": vc, "m": vm, "o": sorted(vo)[-2000:]}, open(ESTADO, "w"))
+    print("\n".join(out) if out else "SIN NOVEDADES")
+
+
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "despachos"
     if modo == "despachos":
         despachos(sys.argv[2] if len(sys.argv) > 2 else "todo")
     else:
-        {"preguntas": preguntas, "reclamos": reclamos, "reputacion": reputacion}[modo]()
+        {"preguntas": preguntas, "reclamos": reclamos, "reputacion": reputacion, "novedades": novedades}[modo]()
