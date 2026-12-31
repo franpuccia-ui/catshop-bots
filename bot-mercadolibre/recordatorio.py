@@ -195,7 +195,7 @@ MSJ_OTRO = ("¡Hola! Gracias por tu compra en Cat Shop. Ya estamos preparando tu
             "cualquier duda o algo no te convence cuando lo recibas, escribinos por acá antes de abrir un reclamo y lo "
             "resolvemos rápido.")
 BIENV = os.path.join(ml.PRIV, "ml_bienvenida.json")
-DESDE_BIENV = "2026-12-31T15:00:00-03:00"  # solo ventas posteriores a la activación
+DESDE_BIENV = "2026-12-31T14:00:00-03:00"  # solo ventas posteriores a la activación
 
 
 def bienvenida(enviar=False):
