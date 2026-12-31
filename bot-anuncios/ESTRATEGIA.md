@@ -829,3 +829,12 @@ Contexto: objetivo 2027 (`cerebro/objetivo-2027.md`), meta Q1: publicidad por pe
 Alternativa si el dueño prefiere no abrir otra campaña: conjunto "Testeo" dentro de la Madre con gasto mínimo por conjunto.
 
 **TikTok:** 1 campaña (Smart+ o manual) con 3-5 creativos, renovar 2-3 por semana (se gastan más rápido); estilo nativo.
+
+## Estructura confirmada por el dueño (31/12/2026) — reemplaza la propuesta de arriba
+1. **CBO Madre** con dos conjuntos:
+   - **Conjunto "Testeo"** (ya está funcionando bien): ahí entran los creativos nuevos. **Gasto mínimo del conjunto: $20.000/día** (≈ venta de equilibrio).
+   - **Conjunto activo** (el de siempre): se le suman los ganadores del testeo (mismo ID de publicación).
+   - La Madre se **escala verticalmente** (subir presupuesto), con las reglas de escala de este archivo.
+2. **Cost cap**: campaña aparte **en la misma cuenta publicitaria** (recomendado: comparte el píxel y el aprendizaje, y Meta no hace competir anuncios de la misma cuenta en la misma subasta). Tope ~$13.000-14.000 por venta, con los 3-5 mejores. Darle 3-5 días antes de juzgar: al principio puede gastar poco.
+3. Ojo con el testeo: con $20.000/día compartidos entre todos los anuncios del conjunto, cada uno tarda más en juntar datos. Mantener **~6 anuncios activos como máximo** en Testeo (apagar rápido los que no arrancan) o subir el mínimo cuando se sumen más tandas. La suma de los mínimos de los conjuntos no puede pasar el presupuesto de la CBO.
+4. Cuenta publicitaria de respaldo (opcional): como casi todas las ventas dependen de una sola cuenta, conviene tener una segunda cuenta "calentada" con poco gasto, solo como seguro por si restringen la principal.
