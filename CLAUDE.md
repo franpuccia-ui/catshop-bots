@@ -5,6 +5,7 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 
 ## Estructura
 - `cerebro/` — información del negocio que comparten todos los bots (productos, costos, comisiones, políticas). Leer `cerebro/negocio.md` antes de cualquier tarea.
+- **Objetivo común: `cerebro/objetivo-2027.md`** ($1.000.000 de ganancia neta por día a fin de 2027). Cada bot sabe qué número le toca mover.
 - `bot-anuncios/` — analista de Meta Ads (etapa 1: solo lectura + reporte diario).
 - `fabrica-videos/` — edición de anuncios (ver su INSTRUCCIONES.md).
 - `tienda/` — bot de tienda/landings: código para Tiendanube, vistas previas y medición.

@@ -76,3 +76,6 @@ Leer ventas de ML requiere una **app de Mercado Libre** del dueño (developers.m
 - Copia local (no versionada): `.privado/` (está en .gitignore).
 - Renovar: POST https://api.mercadolibre.com/oauth/token con grant_type=refresh_token, client_id, client_secret y refresh_token en el cuerpo (el proxy no inyecta credenciales para ML).
 - Pedidos: GET /orders/search?seller=47326466&order.status=paid&order.date_created.from=...
+
+## Objetivo 2027 (termómetro)
+Leé `cerebro/objetivo-2027.md`. En cada reporte agregá una línea: **"Objetivo: $X/día de ganancia neta (meta del trimestre) · vamos $Y (Z%)"**, usando el promedio de los últimos 7 días contra la meta del trimestre en curso. En el semanal y el mensual, decí qué palanca se movió y cuál falta.
