@@ -1,0 +1,101 @@
+{
+ "family_name": "Pelota Inteligente Perro Gato Se Mueve Sola Catshop",
+ "category_id": "MLA457249",
+ "price": 32990,
+ "currency_id": "ARS",
+ "available_quantity": 20,
+ "buying_mode": "buy_it_now",
+ "condition": "new",
+ "listing_type_id": "gold_pro",
+ "sale_terms": [
+  {
+   "id": "WARRANTY_TYPE",
+   "value_name": "Garantía del vendedor"
+  },
+  {
+   "id": "WARRANTY_TIME",
+   "value_name": "10 días"
+  }
+ ],
+ "pictures": [
+  {
+   "id": "759408-MLA122945534846_122026"
+  },
+  {
+   "id": "850802-MLA122945301576_122026"
+  },
+  {
+   "id": "988479-MLA124842176997_122026"
+  },
+  {
+   "id": "885306-MLA122945478386_122026"
+  },
+  {
+   "id": "742331-MLA122944925810_122026"
+  },
+  {
+   "id": "866237-MLA122945301636_122026"
+  }
+ ],
+ "attributes": [
+  {
+   "id": "BRAND",
+   "value_name": "CAT SHOP"
+  },
+  {
+   "id": "MODEL",
+   "value_name": "Pelota inteligente"
+  },
+  {
+   "id": "UNITS_PER_PACK",
+   "value_name": "1"
+  },
+  {
+   "id": "MATERIAL",
+   "value_name": "Plástico"
+  },
+  {
+   "id": "COLOR",
+   "value_name": "Rojo"
+  },
+  {
+   "id": "VALUE_ADDED_TAX",
+   "value_name": "21 %"
+  },
+  {
+   "id": "IMPORT_DUTY",
+   "value_name": "0 %"
+  },
+  {
+   "id": "EMPTY_GTIN_REASON",
+   "value_name": "El producto no tiene código registrado"
+  },
+  {
+   "id": "SELLER_PACKAGE_HEIGHT",
+   "value_name": "15 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WIDTH",
+   "value_name": "12 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_LENGTH",
+   "value_name": "12 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WEIGHT",
+   "value_name": "300 g"
+  },
+  {
+   "id": "ITEM_CONDITION",
+   "value_name": "Nuevo"
+  }
+ ],
+ "shipping": {
+  "mode": "me2",
+  "local_pick_up": false
+ },
+ "description": {
+  "plain_text": "PELOTA INTELIGENTE CATSHOP – SE MUEVE SOLA Y LOS MANTIENE ENTRETENIDOS\n\nMuchas mascotas se aburren cuando están solas o no tienen suficiente estímulo. Esta pelota se mueve sola y despierta su instinto de juego y persecución.\n\n¿POR QUÉ ELEGIRLA?\n\n• MOVIMIENTO AUTOMÁTICO: rueda y cambia de dirección para mantener su atención.\n• CUERDA RESISTENTE: para que la persiga, tire y juegue.\n• PARA PERROS Y GATOS: ideal para mascotas con mucha energía.\n• FÁCIL DE LIMPIAR: se desarma, se limpia y se vuelve a armar.\n\n¿CÓMO FUNCIONA?\n\n1. La encendés.\n2. Se mueve sola y cambia de dirección.\n3. Tu mascota juega, libera energía y no se aburre tan rápido.\n\n¿QUÉ INCLUYE TU COMPRA?\n- 1 Pelota inteligente CatShop color rojo con cuerda.\n\n¿Dudas? Escribinos por preguntas: respondemos rápido.\n\nCATSHOP – PRODUCTOS PENSADOS PARA VOS Y TUS MASCOTAS"
+ }
+}

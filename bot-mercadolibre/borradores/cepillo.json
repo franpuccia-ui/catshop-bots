@@ -1,0 +1,105 @@
+{
+ "family_name": "Cepillo A Vapor Gato Perro Quita Pelo Silicona Catshop",
+ "category_id": "MLA458037",
+ "price": 27990,
+ "currency_id": "ARS",
+ "available_quantity": 20,
+ "buying_mode": "buy_it_now",
+ "condition": "new",
+ "listing_type_id": "gold_pro",
+ "sale_terms": [
+  {
+   "id": "WARRANTY_TYPE",
+   "value_name": "Garantía del vendedor"
+  },
+  {
+   "id": "WARRANTY_TIME",
+   "value_name": "10 días"
+  }
+ ],
+ "pictures": [
+  {
+   "id": "733898-MLA122945389632_122026"
+  },
+  {
+   "id": "801862-MLA124842087881_122026"
+  },
+  {
+   "id": "962245-MLA124841627291_122026"
+  },
+  {
+   "id": "967580-MLA120185469701_102026"
+  },
+  {
+   "id": "790043-MLA122945389674_122026"
+  },
+  {
+   "id": "937154-MLA120185469705_102026"
+  }
+ ],
+ "attributes": [
+  {
+   "id": "BRAND",
+   "value_name": "CAT SHOP"
+  },
+  {
+   "id": "MODEL",
+   "value_name": "Cepillo a vapor"
+  },
+  {
+   "id": "COLOR",
+   "value_name": "Blanco"
+  },
+  {
+   "id": "UNITS_PER_PACK",
+   "value_name": "1"
+  },
+  {
+   "id": "RECOMMENDED_PETS",
+   "value_name": "Perro/Gato"
+  },
+  {
+   "id": "BRUSH_FORMAT",
+   "value_name": "Cepillo"
+  },
+  {
+   "id": "VALUE_ADDED_TAX",
+   "value_name": "21 %"
+  },
+  {
+   "id": "IMPORT_DUTY",
+   "value_name": "0 %"
+  },
+  {
+   "id": "EMPTY_GTIN_REASON",
+   "value_name": "El producto no tiene código registrado"
+  },
+  {
+   "id": "SELLER_PACKAGE_HEIGHT",
+   "value_name": "20 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WIDTH",
+   "value_name": "10 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_LENGTH",
+   "value_name": "8 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WEIGHT",
+   "value_name": "250 g"
+  },
+  {
+   "id": "ITEM_CONDITION",
+   "value_name": "Nuevo"
+  }
+ ],
+ "shipping": {
+  "mode": "me2",
+  "local_pick_up": false
+ },
+ "description": {
+  "plain_text": "CEPILLO A VAPOR CATSHOP – MENOS PELOS SUELTOS, MÁS MIMOS PARA TU MASCOTA\n\nLos pelos sueltos terminan en el sillón, la ropa y toda la casa. Este cepillo los retira directamente de tu perro o gato antes de que se caigan, mientras desenreda el pelaje y le da un masaje suave.\n\n¿POR QUÉ ELEGIRLO?\n\n• VAPORIZADOR INTEGRADO: una bruma de agua humedece suavemente el pelaje y evita que el pelo vuele.\n• PÚAS DE SILICONA: suaves con la piel y cómodas para el uso diario.\n• RETIRA EL PELO MUERTO: lo junta antes de que termine en tus muebles.\n• MASAJE RELAJANTE: el cepillado se vuelve un momento agradable.\n• FÁCIL DE LIMPIAR: sacás el pelo acumulado en segundos.\n\n¿CÓMO SE USA?\n\n1. Llená el depósito con agua limpia.\n2. Activá el rociado y cepillá suave, a favor del pelo.\n3. Retirá el pelo juntado de las púas y listo.\n\nIDEAL PARA: perros y gatos, pelo corto y largo.\n\n¿QUÉ INCLUYE TU COMPRA?\n- 1 Cepillo a vapor CatShop, color blanco.\n\n¿Dudas? Escribinos por preguntas: respondemos rápido.\n\nCATSHOP – PRODUCTOS PENSADOS PARA VOS Y TUS MASCOTAS"
+ }
+}

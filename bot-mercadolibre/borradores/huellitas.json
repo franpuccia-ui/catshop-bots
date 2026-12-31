@@ -1,0 +1,97 @@
+{
+ "family_name": "Atrapa Pelos Lavarropas X2 Mascotas Reutilizable Catshop",
+ "category_id": "MLA416968",
+ "price": 17990,
+ "currency_id": "ARS",
+ "available_quantity": 20,
+ "buying_mode": "buy_it_now",
+ "condition": "new",
+ "listing_type_id": "gold_pro",
+ "sale_terms": [
+  {
+   "id": "WARRANTY_TYPE",
+   "value_name": "Garantía del vendedor"
+  },
+  {
+   "id": "WARRANTY_TIME",
+   "value_name": "10 días"
+  }
+ ],
+ "pictures": [
+  {
+   "id": "931826-MLA124842176887_122026"
+  },
+  {
+   "id": "729283-MLA124841715679_122026"
+  },
+  {
+   "id": "709793-MLA122945478290_122026"
+  },
+  {
+   "id": "918036-MLA124842147149_122026"
+  },
+  {
+   "id": "866975-MLA124842176929_122026"
+  },
+  {
+   "id": "987328-MLA124841627389_122026"
+  }
+ ],
+ "attributes": [
+  {
+   "id": "BRAND",
+   "value_name": "CAT SHOP"
+  },
+  {
+   "id": "MODEL",
+   "value_name": "Huellitas quitapelos"
+  },
+  {
+   "id": "UNITS_PER_PACK",
+   "value_name": "2"
+  },
+  {
+   "id": "VALUE_ADDED_TAX",
+   "value_name": "21 %"
+  },
+  {
+   "id": "IMPORT_DUTY",
+   "value_name": "0 %"
+  },
+  {
+   "id": "EMPTY_GTIN_REASON",
+   "value_name": "El producto no tiene código registrado"
+  },
+  {
+   "id": "SELLER_PACKAGE_HEIGHT",
+   "value_name": "15 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WIDTH",
+   "value_name": "10 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_LENGTH",
+   "value_name": "3 cm"
+  },
+  {
+   "id": "SELLER_PACKAGE_WEIGHT",
+   "value_name": "80 g"
+  },
+  {
+   "id": "ITEM_CONDITION",
+   "value_name": "Nuevo"
+  },
+  {
+   "id": "RECOMMENDED_USES",
+   "value_name": "Lavarropa"
+  }
+ ],
+ "shipping": {
+  "mode": "me2",
+  "local_pick_up": false
+ },
+ "description": {
+  "plain_text": "X2 HUELLITAS QUITAPELOS PARA LAVARROPAS CATSHOP – ROPA SIN PELOS DE MASCOTA\n\n¿Sacás la ropa del lavarropas y sigue llena de pelos de tu perro o gato? Las huellitas atrapan el pelo durante el lavado para que no vuelva a pegarse en la ropa.\n\n¿POR QUÉ ELEGIRLAS?\n\n• ATRAPAN EL PELO: su diseño y material hacen que el pelo se adhiera durante el lavado.\n• REUTILIZABLES: se enjuagan con agua y se vuelven a usar en cada lavado.\n• FÁCILES DE USAR: las ponés en el tambor junto con la ropa y listo.\n\n¿CÓMO SE USAN?\n\n1. Poné las 2 huellitas en el tambor junto con la ropa.\n2. Lavá como siempre.\n3. Sacalas, enjuagalas y quedan listas para el próximo lavado.\n\n¿QUÉ INCLUYE TU COMPRA?\n- 2 huellitas quitapelos: 1 verde y 1 naranja.\n- Medida: 7 x 7 cm, 1 cm de alto.\n\n¿Dudas? Escribinos por preguntas: respondemos rápido.\n\nCATSHOP – PRODUCTOS PENSADOS PARA VOS Y TUS MASCOTAS"
+ }
+}
