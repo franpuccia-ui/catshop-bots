@@ -50,5 +50,5 @@ Tareas programadas que disparan en este chat (hora Argentina). Script: `python3 
 | ~12:00 | lun-sáb | **Despachos Flex** (el dueño pidió Flex al mediodía). |
 | ~13:30 | lun-sáb | Despachos de agencia/colecta (límite 17 h). |
 | ~14:00 y ~20:00 | todos | Preguntas sin responder (con respuesta propuesta) y reclamos abiertos. |
-| cada hora (:26), 8 a 23 h | todos | **Novedades** (`recordatorio.py novedades`): mensajes de compradores, preguntas, reclamos nuevos o con mensajes nuevos, ventas nuevas. Si hay algo: aviso en el chat + notificación push + respuesta propuesta. Si no hay nada: una línea. Antes corre `recordatorio.py bienvenida --enviar` (mensaje post-venta aprobado, 1 por venta). |
+| cada hora (:26), 8 a 23 h | todos | **Novedades** (`recordatorio.py novedades`): mensajes de compradores, preguntas, reclamos nuevos o con mensajes nuevos, ventas nuevas. Si hay algo: aviso en el chat + notificación push + respuesta propuesta. Si no hay nada: una línea. Antes corre `recordatorio.py bienvenida --enviar` (mensaje post-venta aprobado, 1 por venta) y `promos.py` (reintenta promos ya aprobadas). |
 Mensaje corto para el celular: primero lo que vence hoy o ya venció. Nunca responder ni tocar nada en ML sin OK.
