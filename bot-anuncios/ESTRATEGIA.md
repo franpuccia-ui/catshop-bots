@@ -838,3 +838,15 @@ Alternativa si el dueño prefiere no abrir otra campaña: conjunto "Testeo" dent
 2. **Cost cap**: campaña aparte **en la misma cuenta publicitaria** (recomendado: comparte el píxel y el aprendizaje, y Meta no hace competir anuncios de la misma cuenta en la misma subasta). Tope ~$13.000-14.000 por venta, con los 3-5 mejores. Darle 3-5 días antes de juzgar: al principio puede gastar poco.
 3. Ojo con el testeo: con $20.000/día compartidos entre todos los anuncios del conjunto, cada uno tarda más en juntar datos. Mantener **~6 anuncios activos como máximo** en Testeo (apagar rápido los que no arrancan) o subir el mínimo cuando se sumen más tandas. La suma de los mínimos de los conjuntos no puede pasar el presupuesto de la CBO.
 4. Cuenta publicitaria de respaldo (opcional): como casi todas las ventas dependen de una sola cuenta, conviene tener una segunda cuenta "calentada" con poco gasto, solo como seguro por si restringen la principal.
+
+## Ajuste del dueño (31/12/2026): un conjunto nuevo por día — reemplaza el "conjunto Testeo" fijo
+- **CBO Madre** = conjunto **principal** (ganadores) + **un conjunto nuevo por día** con **5 anuncios nuevos** y **gasto mínimo** del conjunto. La Madre se sube en vertical.
+- Nombre del conjunto: `T-AAAAMMDD` (tanda del día). Anuncios: `CS-AAAAMMDD-angulo-NN` (fábrica).
+- **Parámetros recomendados:**
+  - Gasto mínimo por tanda: **~$25.000-30.000/día** para 5 anuncios ($20.000 alcanza para 3).
+  - Vida de cada tanda: **3 días** (4 como máximo) y se decide en la revisión de las 20 h.
+  - **Gana** si la tanda vende a ≤ $13.000 con ≥ 3 compras → o se deja prendido ese conjunto (sin tocarlo) o sus ganadores pasan al principal con el mismo ID de publicación.
+  - **Se apaga** si gastó ≥ 2× la venta objetivo sin llegar al equilibrio (venta > ~$20.500).
+  - **Máximo ~4 tandas vivas a la vez** (~$100-120k/día de prueba). La suma de los mínimos tiene que dejar margen al principal dentro del presupuesto de la CBO.
+  - Los 5 anuncios de cada tanda tienen que ser **bien distintos** (ángulo, toma de arranque, formato): si se parecen, Meta gasta en uno solo y los otros no se prueban.
+- Lectura: Meta suele concentrar el gasto en 1-2 anuncios por conjunto. Los que casi no reciben gasto en 3 días se cuentan como "no elegidos" (señal floja), no como "sin probar".
