@@ -9,6 +9,11 @@
           "desde": "2026-12-29T10:52",
           "costo": 3290,
           "nota": "aumento del proveedor, avisado por el dueño el 29/12"
+        },
+        {
+          "desde": "2027-01-01",
+          "costo": 2853,
+          "nota": "nuevo proveedor/precio, avisado por el dueño el 31/12"
         }
       ]
     },
