@@ -133,13 +133,75 @@ def unidades(titulo, cantidad):
     return lleva
 
 
+# Envíos Flex (logistic_type "self_service"): el costo real es lo que cobra el repartidor por zona
+# (tabla del dueño, 31/12/2026). Reemplaza el costo que informa ML para esos envíos.
+FLEX_TARIFA = {"CABA": 4500, "Cordón 1": 5500, "Cordón 2": 6000, "Cordón 3": 7500}
+_FLEX_PARTIDOS = {
+    "Cordón 1": ["san isidro", "vicente lopez", "san martin", "general san martin", "tres de febrero", "hurlingham",
+                 "ituzaingo", "moron", "lomas de zamora", "lanus", "avellaneda",
+                 # localidades de esos partidos
+                 "martinez", "acassuso", "beccar", "boulogne", "villa adelina", "florida", "olivos", "munro",
+                 "la lucila", "carapachay", "villa martelli", "villa ballester", "san andres", "jose leon suarez",
+                 "caseros", "ciudadela", "santos lugares", "saenz pena", "villa bosch", "el palomar", "martin coronado",
+                 "villa tesei", "william morris", "castelar", "haedo", "villa sarmiento", "banfield", "temperley",
+                 "turdera", "llavallol", "remedios de escalada", "gerli", "valentin alsina", "monte chingolo",
+                 "wilde", "villa dominico", "sarandi", "dock sud", "pineyro", "san justo", "ramos mejia",
+                 "villa luzuriaga", "lomas del mirador", "la tablada", "tapiales", "aldo bonzi", "villa madero",
+                 "isidro casanova", "ciudad evita", "villa lynch", "villa maipu", "billinghurst", "villa centenario",
+                 "villa fiorito", "ingeniero budge", "villa insuperable", "lomas del palomar", "ciudad jardin",
+                 "villa raffo", "loma hermosa", "pablo podesta", ],
+    "Cordón 2": ["tigre", "san fernando", "malvinas argentinas", "jose c. paz", "jose c paz", "san miguel", "moreno",
+                 "merlo", "ezeiza", "esteban echeverria", "almirante brown", "quilmes", "florencio varela",
+                 "berazategui",
+                 "don torcuato", "general pacheco", "benavidez", "el talar", "victoria", "virreyes", "grand bourg",
+                 "los polvorines", "tortuguitas", "bella vista", "muniz", "paso del rey", "padua", "ituzaingo sur",
+                 "monte grande", "luis guillon", "canning", "adrogue", "burzaco", "longchamps", "rafael calzada",
+                 "jose marmol", "claypole", "bernal", "bernal este", "bernal oeste", "ezpeleta", "san francisco solano",
+                 "gonzalez catan", "gregorio de laferrere", "laferrere", "virrey del pino", "rafael castillo",
+                 "20 de junio", "veinte de junio"],
+    "Cordón 3": ["zarate", "campana", "escobar", "pilar", "lujan", "general rodriguez", "marcos paz", "canuelas",
+                 "san vicente", "guernica", "presidente peron", "la plata", "ensenada", "berisso",
+                 "pte. derqui", "presidente derqui", "del viso", "garin", "ingeniero maschwitz", "belen de escobar",
+                 "city bell", "gonnet", "tolosa", "los hornos", "villa elisa"],
+}
+_FLEX_ZONA = {loc: z for z, locs in _FLEX_PARTIDOS.items() for loc in locs}
+_MATANZA_SUR_CP = {"1755", "1757", "1759", "1761", "1763", "1764"}
+
+
+def _sin_tildes(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", (t or "").lower().strip()) if unicodedata.category(c) != "Mn")
+
+
+def zona_flex(direccion):
+    """Zona de la tabla Flex según la dirección de entrega (solo se usa en memoria, no se guarda)."""
+    provincia = _sin_tildes((direccion.get("state") or {}).get("name"))
+    ciudad = _sin_tildes((direccion.get("city") or {}).get("name"))
+    cp = "".join(ch for ch in str(direccion.get("zip_code") or "") if ch.isdigit())[:4]
+    if "capital federal" in provincia or provincia == "caba" or ciudad in ("caba", "capital federal"):
+        return "CABA"
+    if ciudad == "la matanza":
+        return "Cordón 2" if cp in _MATANZA_SUR_CP else "Cordón 1"
+    return _FLEX_ZONA.get(ciudad)
+
+
 def costo_envio(tok, envio_id, cache):
-    k = str(envio_id)
+    """Costo del envío para el vendedor. En la caché solo se guarda el costo por shipment id (nada del comprador)."""
+    k = "v2:" + str(envio_id)
     if k in cache:
         return cache[k]
-    c = _get(tok, f"/shipments/{envio_id}/costs")
-    yo = json.load(open(TOKEN))["user_id"]
-    costo = sum(float(s.get("cost") or 0) for s in c.get("senders", []) if s.get("user_id") == yo)
+    costo = None
+    s = _get(tok, f"/shipments/{envio_id}")
+    if s.get("logistic_type") == "self_service":
+        zona = zona_flex(s.get("receiver_address") or {})
+        if zona:
+            costo = FLEX_TARIFA[zona]
+        else:
+            print("ML: envío Flex sin zona en la tabla, uso el costo de ML (shipment", envio_id, ")", file=sys.stderr)
+    if costo is None:
+        c = _get(tok, f"/shipments/{envio_id}/costs")
+        yo = json.load(open(TOKEN))["user_id"]
+        costo = sum(float(x.get("cost") or 0) for x in c.get("senders", []) if x.get("user_id") == yo)
     cache[k] = costo
     return costo
 
@@ -177,6 +239,7 @@ def por_dia(desde, hasta=None):
             envios_vistos.add(env)
             d["ml_envio"] += costo_envio(tok, env, cache)
     os.makedirs(PRIV, exist_ok=True)
+    cache = {k: v for k, v in cache.items() if k.startswith("v2:")}
     json.dump(cache, open(ENVIOS, "w"))
     salida = {}
     for k, d in dias.items():
