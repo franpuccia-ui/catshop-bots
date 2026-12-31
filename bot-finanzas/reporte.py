@@ -94,8 +94,8 @@ def periodo(nombre, ini, fin, dias_equiv):
     hay_tiktok = (fin - timedelta(seconds=1)).date() >= TIKTOK_INICIO
     if tt_sin:
         faltan.append("gasto de TikTok Ads sin cargar para: " + ", ".join(tt_sin))
-    if hay_tiktok:
-        faltan.append("impuestos sobre la factura de TikTok (IVA/percepciones)")
+    # 31/12/2026: el dueño confirma que la publicidad (Meta y TikTok) no paga IVA ni percepciones:
+    # la paga con DolarApp (cuentas en pesos, ~$1.749 por dólar). No se lista como faltante.
     pub = m["gasto"] + tt
     pct_imp_pub = imp.get("publicidad_pct")
     imp_pub = m["gasto"] * pct_imp_pub / 100 if pct_imp_pub is not None else 0

@@ -76,7 +76,7 @@
     "publicidad_pct": 0,
     "ventas_pct": null,
     "_nota": "null = no se sabe todavía. publicidad_pct: IVA 21% + percepciones que vienen en la factura de Meta (si no se recuperan). ventas_pct: monotributo/IIBB/IVA neto + impuesto al cheque, como % de las ventas netas.",
-    "_nota_publicidad": "El dueño pidió NO contar el IVA de Meta (09/12/2026).",
+    "_nota_publicidad": "El dueño confirma (31/12/2026) que la publicidad de Meta y TikTok NO paga IVA ni percepciones: la paga con DolarApp (cuentas publicitarias en ARS, dólar ~$1.749). publicidad_pct = 0.",
     "_nota_ventas": "Monotributo en fijos. En ventas por Pago Nube, la retención de IIBB ya viene dentro de la tasa ('Tasa Pago Nube + IVA + IIBB'), así que se cubre con la comisión. Queda pendiente: impuesto al cheque/bancos y ventas fuera de Pago Nube."
   },
   "fijos_mensuales": {
