@@ -29,7 +29,7 @@ El dueño lo considera **fundamental**: ver la ganancia real por venta y sacar b
 | 🛍️ Bot de tienda (landings) | `session_01D8EdzqJdgvGptp45Xwkbsx` | Código para Tiendanube en `tienda/`, mide conversión antes/después |
 | 🔎 Bot de productos | `session_01D8EdzqUci3RXQaEk2dWozi` | Busca ~3 productos por semana; circuito de test con tienda, fábrica y anuncios |
 | 💰 Bot de finanzas | `session_01D8EdzsNvxiN2NYfqr2zGUy` | Reportes de rentabilidad: diario 12/18/22:30, semanal lunes, mensual día 1 |
-| 🛒 Bot de Mercado Libre | (se crea el 31/12/2026) | Reputación, quejas, despachos, preguntas y publicaciones de ML |
+| 🛒 Bot de Mercado Libre | `session_01D8EdzrkAd6MrXSFBqPoLhP` | Reputación, quejas, despachos, preguntas y publicaciones de ML |
 
 ## TikTok Ads (pedido del dueño, 01/12/2026)
 El dueño no conoce TikTok Ads y quiere que el bot de anuncios cree campañas y suba anuncios.
