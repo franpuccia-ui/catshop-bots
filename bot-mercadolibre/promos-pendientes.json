@@ -26,5 +26,29 @@
   "start": "2026-12-31T15:00:00",
   "finish": "2027-01-30T23:59:59",
   "nota": "pelota"
+ },
+ {
+  "item": "MLA2191943733",
+  "deal_price": 24990,
+  "start": "2027-01-01T00:00:00",
+  "finish": "2027-01-30T23:59:59",
+  "nota": "renovaci\u00f3n guante",
+  "no_antes": "2027-01-01T00:00:30"
+ },
+ {
+  "item": "MLA2234427531",
+  "deal_price": 34990,
+  "start": "2027-01-01T00:00:00",
+  "finish": "2027-01-30T23:59:59",
+  "nota": "renovaci\u00f3n X2",
+  "no_antes": "2027-01-01T00:00:30"
+ },
+ {
+  "item": "MLA4049751888",
+  "deal_price": 24990,
+  "start": "2027-01-01T00:00:00",
+  "finish": "2027-01-30T23:59:59",
+  "nota": "renovaci\u00f3n guante cat\u00e1logo",
+  "no_antes": "2027-01-01T00:00:30"
  }
 ]
