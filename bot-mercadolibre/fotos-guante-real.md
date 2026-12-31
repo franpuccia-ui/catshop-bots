@@ -38,4 +38,4 @@ H: --excluir "230,405,775,935,140" --dil 40 --margen 50 --extra 60
 ## Subida a ML (31/12/2026, con OK del dueño)
 - Fotos A-H subidas y reemplazadas en MLA2191943733, MLA2234427531, MLA2234494817 y MLA4049726658. IDs originales guardados en `fotos-nuevas/backup-fotos-originales-2026-12-31.json` (para volver atrás).
 - 3 publicaciones quedaron activas.
-- **MLA4049726658 quedó pausada por moderación** (infracción 8328100178: "El título y/o las fotos no coinciden con el producto"). Esa publicación está asociada al producto de catálogo MLA75780262, que es de **otra marca ("Craco")**: ML compara contra ese catálogo. Pendiente: decisión del dueño (dejarla pausada o volver a las fotos originales).
+- **MLA4049726658 quedó pausada por moderación** (infracción 8328100178: "El título y/o las fotos no coinciden con el producto"). Esa publicación está asociada al producto de catálogo MLA75780262, que es de **otra marca ("Craco")**: ML compara contra ese catálogo. **Decisión del dueño (31/12): dejarla pausada.** No reactivar ni editar sin nuevo OK.
