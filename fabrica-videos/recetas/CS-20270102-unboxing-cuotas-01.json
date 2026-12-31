@@ -1,0 +1,107 @@
+{
+  "nombre": "CS-20270102-unboxing-cuotas-01",
+  "clips": [
+    {
+      "src": "../clips/clip-001-proveedor-jean-remera-manta-zanahoria-shiba-canilla.mp4",
+      "desde": 1.0,
+      "hasta": 4.0
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 19.0,
+      "hasta": 21.5
+    },
+    {
+      "src": "../clips/clip-006-ugc-hombre-gato-persa-a-camara.mp4",
+      "desde": 18.5,
+      "hasta": 19.3
+    },
+    {
+      "src": "../clips/clip-002-proveedor-alfombra-sillon-cortina-rodillo-llama-casita.mp4",
+      "desde": 4.0,
+      "hasta": 4.8
+    },
+    {
+      "src": "../clips/clip-007-ugc-mama-gatuna-cama.mp4",
+      "desde": 4.4,
+      "hasta": 5.2,
+      "zoom": 1.35,
+      "foco_y": 1.0
+    },
+    {
+      "src": "../clips/clip-005-ugc-chica-remera-negra-gato.mp4",
+      "desde": 12.0,
+      "hasta": 12.9
+    },
+    {
+      "src": "../clips/clip-004-proveedor-remera-bordo-almohadon-azul.mp4",
+      "desde": 30.0,
+      "hasta": 33.0
+    }
+  ],
+  "subtitulos": [
+    [
+      0.3,
+      1.5,
+      "mirá lo que saca"
+    ],
+    [
+      1.5,
+      3.0,
+      "en una sola pasada"
+    ],
+    [
+      3.1,
+      5.4,
+      "sale en tira"
+    ],
+    [
+      5.5,
+      6.3,
+      "ropa"
+    ],
+    [
+      6.3,
+      7.1,
+      "sillón"
+    ],
+    [
+      7.1,
+      7.9,
+      "cama"
+    ],
+    [
+      8.0,
+      8.9,
+      "3 cuotas sin interés"
+    ],
+    [
+      9.0,
+      10.4,
+      "entrá al link"
+    ],
+    [
+      10.4,
+      11.8,
+      "y pedí el tuyo"
+    ]
+  ],
+  "estilo": "ref",
+  "altura_subtitulos": 960,
+  "cartel": {
+    "texto": "3 cuotas sin interés",
+    "emoji": "💳",
+    "estilo": "celeste",
+    "tam": 34,
+    "altura": 290,
+    "tipo": "oferta"
+  },
+  "musica": {
+    "src": "../musica/tema-02-happy-nastelbom-513419.mp3",
+    "desde": 5,
+    "volumen": 0.8
+  },
+  "volumen_fondo": 0.0,
+  "placa": true,
+  "placa_desde": 11.8
+}
