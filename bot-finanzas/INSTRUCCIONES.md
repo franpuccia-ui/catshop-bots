@@ -66,3 +66,13 @@ Leer ventas de ML requiere una **app de Mercado Libre** del dueño (developers.m
 - Página: https://claude.ai/artifact/3u9App9MeyNaiAtwrPvqVQ (tipo Data/Dashboard). Copia del HTML en `bot-finanzas/dashboard.html`.
 - Datos: dos archivos JSON que genera `python3 bot-finanzas/dashboard_datos.py CARPETA` (`dias.json` → dataset `dias`, `horas.json` → dataset `horas`).
 - Una tarea programada (cada hora, 9 a 23 h) actualiza TikTok, regenera los archivos, los sube como asset, apunta `datasets/dias` y `datasets/horas` al nuevo `/_blob/…` (con `updated.at`) y borra el asset anterior.
+
+## Mercado Libre (conectado 31/12/2026)
+- Cuenta ML: BETOCLA (user_id 47326466). App "Cat Shop Reportes" (client_id 6570962400409293), con flujo Refresh Token habilitado.
+- Acceso de solo lectura para finanzas: nunca publicar, editar ni responder en ML sin OK explícito del dueño.
+- La Secret Key y los tokens NO van al repo ni al chat. Viven en la base privada del dashboard (solo los ve el dueño):
+  - `data/users/u_1ezKAhrEPjhuuPvw417PaA/mlsecret` → {client_id, secret}
+  - `data/users/u_1ezKAhrEPjhuuPvw417PaA/mltoken` → respuesta de /oauth/token (access_token dura 6 h; refresh_token es de un solo uso: cada renovación devuelve uno nuevo y hay que guardarlo enseguida, con ifVersion).
+- Copia local (no versionada): `.privado/` (está en .gitignore).
+- Renovar: POST https://api.mercadolibre.com/oauth/token con grant_type=refresh_token, client_id, client_secret y refresh_token en el cuerpo (el proxy no inyecta credenciales para ML).
+- Pedidos: GET /orders/search?seller=47326466&order.status=paid&order.date_created.from=...
