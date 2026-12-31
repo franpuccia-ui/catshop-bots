@@ -850,3 +850,4 @@ Alternativa si el dueño prefiere no abrir otra campaña: conjunto "Testeo" dent
   - **Máximo ~4 tandas vivas a la vez** (~$100-120k/día de prueba). La suma de los mínimos tiene que dejar margen al principal dentro del presupuesto de la CBO.
   - Los 5 anuncios de cada tanda tienen que ser **bien distintos** (ángulo, toma de arranque, formato): si se parecen, Meta gasta en uno solo y los otros no se prueban.
 - Lectura: Meta suele concentrar el gasto en 1-2 anuncios por conjunto. Los que casi no reciben gasto en 3 días se cuentan como "no elegidos" (señal floja), no como "sin probar".
+- **31/12 17:35: revisión de comentarios de TikTok.** Se ocultó 1: Monita, "me mandaron uno que no es el original". Es un posible reclamo real y se le pasó al dueño. Quedaron visibles 2 preguntas sobre pelo corto, "precio??", "sirve para la ropa?!", un comentario mixto (julia) y un chiste (Carola).
