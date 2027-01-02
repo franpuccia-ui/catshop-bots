@@ -19,7 +19,9 @@ Atender a los clientes de Cat Shop en **Instagram y Facebook (mensajes y comenta
 - Mercado Libre lo atiende `bot-mercadolibre/`, no este bot.
 - Cada corrección del dueño → `aprendizajes.md` o `CONOCIMIENTO.md`, con commit y push.
 
-## Cómo conectarse (a definir con el dueño el 02/01)
+## Cómo conectarse — DECIDIDO 02/01/2027: API directa de Meta (opción B)
+
+Plan y pasos en `acceso-meta.md`. Lo que sigue es el análisis original.
 - **Opción A — plataforma de mensajería ya aprobada por Meta (tipo ManyChat, ~US$30-40/mes):** responde al instante IG, FB y WhatsApp, con IA entrenada con `CONOCIMIENTO.md`. Es lo más rápido para tener algo andando el lunes. Para consultar pedidos en tiempo real necesita además un pequeño servicio conectado a Tiendanube.
 - **Opción B — API de Meta directa desde este chat:** leer mensajes y comentarios con el token de la página y preparar respuestas para aprobar. Responder a clientes reales por API suele requerir que Meta apruebe permisos de la app (revisión), que puede tardar. Probar qué se puede con el acceso actual antes de prometer.
 - Recomendación: A para el lunes (IG/FB) y, en paralelo, armar la consulta de pedidos para WhatsApp.
