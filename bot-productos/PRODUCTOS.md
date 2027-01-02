@@ -18,3 +18,5 @@
 Ventas reales de 180 días (al 02/12/2026, 4.818 pedidos): guante 3.852 · contenedor plegable ~1.028 (779 solo, **ya se vendió como producto principal**) · cepillo ~506 · pelota inteligente 193 · huellitas 67 · alfombra piedritas 51 · rascador inteligente 48 · dona 17 · cama cueva 7 · rascador 3 en 1: 1.
 
 Estados: propuesto → elegido → en test → validado / descartado.
+
+| 02/01/2027 | **Cama cuna (marca Cat Shop)** — producto muy escalado afuera | — | **en charla con una fábrica** (el dueño) | — | Fabricación con marca propia. Novedades del dueño el 03/01. Confirmar si es el mismo que el canasto tejido. |

@@ -12,7 +12,9 @@ Cada carpeta es un bot con sus instrucciones, su memoria y sus scripts. Todo se 
 - `bot-productos/` — búsqueda y validación de productos nuevos del nicho mascotas.
 - `bot-finanzas/` — reportes de rentabilidad (diarios, semanales, mensuales).
 - `bot-mercadolibre/` — cuenta de Mercado Libre: reputación, quejas, despachos, preguntas y publicaciones.
-- `bot-atencion/`, `bot-envios/` — pendientes (ver `ROADMAP.md`).
+- `bot-atencion/` — atención al cliente: IG y FB (mensajes y comentarios), después WhatsApp.
+- `ceo/` — tablero y diario del CEO (sesión principal): prioridades y tareas del día.
+- `bot-envios/` — pendiente (ver `ROADMAP.md`).
 
 ## Reglas para todos los bots
 1. **Leé primero las instrucciones del bot** (`<bot>/INSTRUCCIONES.md`) y su memoria (`<bot>/aprendizajes.md`).
