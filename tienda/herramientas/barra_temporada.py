@@ -133,10 +133,10 @@ if __name__ == '__main__':
     os.makedirs(SALIDA, exist_ok=True)
     guardar('anio-nuevo-02-al-11-01-PEGAR.css',
             css('\U0001f389 OFERTAS DE', 'A\u00d1O NUEVO', 'Hasta el 11/01', ANIO_NUEVO))
-    dia = dt.date(2027, 1, 17)
+    dia = dt.date(2027, 1, 3)
     while dia <= dt.date(2027, 2, 28):
         lunes = dia - dt.timedelta(days=6)
-        desde = max(lunes, dt.date(2027, 1, 12))
+        desde = max(lunes, dt.date(2027, 1, 2))  # el dueño adelantó el verano al 02/01
         nombre = f'verano-{desde:%d-%m}-al-{dia:%d-%m}-PEGAR.css'
         guardar(nombre, css('\u2600\ufe0f OFERTAS DE', 'VERANO',
                             f'Hasta el domingo {dia:%d/%m}', VERANO))
