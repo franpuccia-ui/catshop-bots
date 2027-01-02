@@ -884,3 +884,7 @@ El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de 
 - **31/12: el dueño confirma el equilibrio del guante en 1,97, no 1,94.** Vale para la escalera y para todo cálculo de equilibrio.
 - **31/12 20 h: el dueño aprueba 3 cambios en TikTok para las 00:00 del 01/01.** Apagar la tanda 2; Oct-Nov y Tanda 1 de $30.000 a $22.500; contenedor de $34.500 a $30.000. Base: el guante dio 1,57 en la tienda del 27 al 31/12. Hay una tarea programada para las 00:00 (trig_01PncBS2n6GAsdx4TUWXLkSG). El dueño: "vemos mañana qué hacemos pasado en TikTok. Hay que remontarla" → el 01/01 armar un plan para el guante en TikTok a partir del 02/01.
 - **01/01 00:00: los 3 cambios de TikTok están aplicados y verificados.** Tanda 2 apagada; Oct-Nov y Tanda 1 a $22.500; contenedor a $30.000. TikTok queda en ~$75.000 por día.
+- **01/01 noche, decisiones del dueño:** "no escales hoy en Meta, veamos cómo reacciona mañana sábado"; en TikTok, renovar.
+  - **Meta:** no se toca (ni ROAS 2.0/2.1 ni la Madre). Se vuelve a mirar la escalera el sábado a la noche.
+  - **TikTok tanda 4 creada:** conjunto 1886231465604114, anuncio 1886231506028738. Videos AD99, AD95 y AD86, a $22.500, con UTM, sin mejoras automáticas. Arranca programada el 02/01 a las 00:00. AD60 quedó afuera: en Meta solo está en 360p y TikTok lo rechaza por baja resolución.
+  - **TikTok queda en ~$97.500 por día:** Oct-Nov $22.500 + Tanda 1 $22.500 + Tanda 4 $22.500 + Contenedor $30.000.
