@@ -888,3 +888,4 @@ El dueño quiere **escalar fuerte**, todos los días, en todos los conjuntos de 
   - **Meta:** no se toca (ni ROAS 2.0/2.1 ni la Madre). Se vuelve a mirar la escalera el sábado a la noche.
   - **TikTok tanda 4 creada:** conjunto 1886231465604114, anuncio 1886231506028738. Videos AD99, AD95 y AD86, a $22.500, con UTM, sin mejoras automáticas. Arranca programada el 02/01 a las 00:00. AD60 quedó afuera: en Meta solo está en 360p y TikTok lo rechaza por baja resolución.
   - **TikTok queda en ~$97.500 por día:** Oct-Nov $22.500 + Tanda 1 $22.500 + Tanda 4 $22.500 + Contenedor $30.000.
+- **01/01: AD105 (Madre, 120252820742590738) queda en observación.** Del 29/12 al 01/01 dio 1,87 (incluye el 01/01 parcial, con $21.700 y 0 ventas); en 7 días, 3,33. Decisión del dueño: esperar. El sábado 02/01 a la noche, si tampoco vende o el acumulado sigue debajo de 1,97, proponer apagarlo a las 00:00 del domingo.
